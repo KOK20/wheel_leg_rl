@@ -1,0 +1,337 @@
+{
+  "mujoco": "4.1.0",
+  "controller_Hz": 300,
+  "physics_Hz": 1800,
+  "mass_kg": 3.442,
+  "trials": [
+    {
+      "initial_pitch_deg": 0.0,
+      "jump_no": 1,
+      "pitch_at_1s_deg": -3.0086727123179897e-05,
+      "airtime_ms": 201.66667,
+      "wheel_clearance_mm": 109.69273,
+      "com_rise_from_stand_mm": 77.5283,
+      "com_rise_from_liftoff_mm": 50.87092,
+      "flight_accel_m_s2": -9.80665,
+      "min_leg_mm": 62.42526,
+      "max_leg_mm": 129.18616,
+      "max_abs_pitch_deg": 3.7063,
+      "max_abs_roll_deg": 0.0,
+      "max_x_excursion_mm": 51.40177,
+      "final_pitch_deg": -3e-05,
+      "final_leg_mm": 99.99999,
+      "final_path_error_mm": 0.12164,
+      "final_xy_displacement_mm": 0.33919
+    },
+    {
+      "initial_pitch_deg": 0.0,
+      "jump_no": 2,
+      "pitch_at_1s_deg": -3.0086727123179897e-05,
+      "airtime_ms": 201.66667,
+      "wheel_clearance_mm": 109.68382,
+      "com_rise_from_stand_mm": 77.51996,
+      "com_rise_from_liftoff_mm": 50.86643,
+      "flight_accel_m_s2": -9.80665,
+      "min_leg_mm": 62.42519,
+      "max_leg_mm": 129.18616,
+      "max_abs_pitch_deg": 3.70746,
+      "max_abs_roll_deg": 0.0,
+      "max_x_excursion_mm": 51.11046,
+      "final_pitch_deg": -3e-05,
+      "final_leg_mm": 99.99999,
+      "final_path_error_mm": 0.12176,
+      "final_xy_displacement_mm": 0.00012
+    },
+    {
+      "initial_pitch_deg": 0.0,
+      "jump_no": 3,
+      "pitch_at_1s_deg": -3.0086727123179897e-05,
+      "airtime_ms": 201.66667,
+      "wheel_clearance_mm": 109.68381,
+      "com_rise_from_stand_mm": 77.51994,
+      "com_rise_from_liftoff_mm": 50.86643,
+      "flight_accel_m_s2": -9.80665,
+      "min_leg_mm": 62.42519,
+      "max_leg_mm": 129.18616,
+      "max_abs_pitch_deg": 3.70746,
+      "max_abs_roll_deg": 0.0,
+      "max_x_excursion_mm": 51.11037,
+      "final_pitch_deg": -3e-05,
+      "final_leg_mm": 99.99999,
+      "final_path_error_mm": 0.12176,
+      "final_xy_displacement_mm": 0.0
+    },
+    {
+      "initial_pitch_deg": 5.0,
+      "jump_no": 1,
+      "pitch_at_1s_deg": -0.0010093137595376498,
+      "airtime_ms": 201.66667,
+      "wheel_clearance_mm": 109.75752,
+      "com_rise_from_stand_mm": 77.58889,
+      "com_rise_from_liftoff_mm": 50.90328,
+      "flight_accel_m_s2": -9.80665,
+      "min_leg_mm": 62.42628,
+      "max_leg_mm": 129.18615,
+      "max_abs_pitch_deg": 3.70035,
+      "max_abs_roll_deg": 0.0,
+      "max_x_excursion_mm": 52.83317,
+      "final_pitch_deg": -3e-05,
+      "final_leg_mm": 99.99999,
+      "final_path_error_mm": 0.12102,
+      "final_xy_displacement_mm": 2.01477
+    },
+    {
+      "initial_pitch_deg": -5.0,
+      "jump_no": 1,
+      "pitch_at_1s_deg": 0.0009567524120485508,
+      "airtime_ms": 201.66667,
+      "wheel_clearance_mm": 109.62935,
+      "com_rise_from_stand_mm": 77.46919,
+      "com_rise_from_liftoff_mm": 50.83922,
+      "flight_accel_m_s2": -9.80665,
+      "min_leg_mm": 62.42432,
+      "max_leg_mm": 129.18617,
+      "max_abs_pitch_deg": 3.71255,
+      "max_abs_roll_deg": 0.0,
+      "max_x_excursion_mm": 49.92238,
+      "final_pitch_deg": -3e-05,
+      "final_leg_mm": 99.99999,
+      "final_path_error_mm": 0.12228,
+      "final_xy_displacement_mm": 1.3889
+    }
+  ],
+  "speed_test": "pass",
+  "loads_left_right": {
+    "stance_100mm": {
+      "hip_load_N": [
+        8.90444,
+        8.90444
+      ],
+      "hip_drive_Nm": [
+        -0.0,
+        -0.0
+      ],
+      "knee_load_N": [
+        14.70015,
+        14.70015
+      ],
+      "knee_drive_Nm": [
+        0.67265,
+        0.67265
+      ],
+      "knee_spring_Nm": [
+        0.79286,
+        0.79286
+      ],
+      "hub_load_N": [
+        16.53401,
+        16.53401
+      ],
+      "hub_drive_Nm": [
+        1e-05,
+        1e-05
+      ],
+      "rim_equiv_N": [
+        0.00015,
+        0.00015
+      ],
+      "ground_longitudinal_N": [
+        0.00014,
+        0.00014
+      ],
+      "ground_normal_N": [
+        16.87724,
+        16.87724
+      ]
+    },
+    "jump_abs_peak": {
+      "hip_load_N": [
+        21.95208,
+        21.95208
+      ],
+      "hip_drive_Nm": [
+        1.0,
+        1.0
+      ],
+      "knee_load_N": [
+        31.66658,
+        31.66658
+      ],
+      "knee_drive_Nm": [
+        2.0,
+        2.0
+      ],
+      "knee_spring_Nm": [
+        1.1768,
+        1.1768
+      ],
+      "hub_load_N": [
+        38.08688,
+        38.08688
+      ],
+      "hub_drive_Nm": [
+        0.44466,
+        0.44466
+      ],
+      "rim_equiv_N": [
+        12.50801,
+        12.50801
+      ],
+      "ground_longitudinal_N": [
+        9.60288,
+        9.60288
+      ],
+      "ground_normal_N": [
+        40.91269,
+        40.91269
+      ]
+    }
+  },
+  "moving_jumps": [
+    {
+      "leg_mm": 65,
+      "command_m_s": 1.5,
+      "cruise_m_s": 1.50001,
+      "flight_dx_mm": 285.69,
+      "airtime_ms": 195.55556,
+      "clearance_mm": 105.76121,
+      "after_m_s": 1.5
+    },
+    {
+      "leg_mm": 65,
+      "command_m_s": -1.5,
+      "cruise_m_s": -1.50001,
+      "flight_dx_mm": -279.83,
+      "airtime_ms": 196.11111,
+      "clearance_mm": 105.85318,
+      "after_m_s": -1.5
+    },
+    {
+      "leg_mm": 100,
+      "command_m_s": 1.08,
+      "cruise_m_s": 1.08001,
+      "flight_dx_mm": 220.03,
+      "airtime_ms": 201.66667,
+      "clearance_mm": 109.79934,
+      "after_m_s": 1.08
+    },
+    {
+      "leg_mm": 100,
+      "command_m_s": -1.08,
+      "cruise_m_s": -1.08001,
+      "flight_dx_mm": -198.03,
+      "airtime_ms": 202.77778,
+      "clearance_mm": 109.97845,
+      "after_m_s": -1.08
+    },
+    {
+      "leg_mm": 140,
+      "command_m_s": 0.6,
+      "cruise_m_s": 0.60001,
+      "flight_dx_mm": 125.07,
+      "airtime_ms": 198.88889,
+      "clearance_mm": 107.73801,
+      "after_m_s": 0.6
+    },
+    {
+      "leg_mm": 140,
+      "command_m_s": -0.6,
+      "cruise_m_s": -0.60001,
+      "flight_dx_mm": -103.19,
+      "airtime_ms": 199.44444,
+      "clearance_mm": 107.83125,
+      "after_m_s": -0.6
+    }
+  ],
+  "fast_turns": [
+    {
+      "leg_mm": 65,
+      "steady_rad_s": -8.99984,
+      "peak_abs_rad_s": 8.99992
+    },
+    {
+      "leg_mm": 100,
+      "steady_rad_s": 8.99979,
+      "peak_abs_rad_s": 8.99992
+    },
+    {
+      "leg_mm": 140,
+      "steady_rad_s": -9.00066,
+      "peak_abs_rad_s": 9.00377
+    }
+  ],
+  "track_mm": 184.0,
+  "steering": [
+    {
+      "maneuver": "pivot_left",
+      "target_deg": 90.0,
+      "measured_deg": 90.0,
+      "max_xy_excursion_mm": 2.051,
+      "max_roll_deg": 0.029,
+      "max_leg_angle_difference_deg": 0.1115,
+      "forward_after_turn_mm": [
+        -0.0,
+        225.091
+      ],
+      "jump_after_turn_clearance_mm": 109.69148
+    },
+    {
+      "maneuver": "pivot_right",
+      "target_deg": -90.0,
+      "measured_deg": -90.0,
+      "max_xy_excursion_mm": 2.051,
+      "max_roll_deg": 0.029,
+      "max_leg_angle_difference_deg": 0.1115
+    },
+    {
+      "maneuver": "full_turn",
+      "target_deg": 360.0,
+      "measured_deg": 360.0,
+      "max_xy_excursion_mm": 2.57,
+      "max_roll_deg": 0.029,
+      "max_leg_angle_difference_deg": 0.1115
+    },
+    {
+      "maneuver": "forward_right",
+      "target_deg": -90.0,
+      "measured_deg": -90.0,
+      "max_xy_excursion_mm": 142.251,
+      "max_roll_deg": 0.0624,
+      "max_leg_angle_difference_deg": 0.1274
+    },
+    {
+      "maneuver": "reverse_left",
+      "target_deg": 90.0,
+      "measured_deg": 90.0,
+      "max_xy_excursion_mm": 135.77,
+      "max_roll_deg": 0.0299,
+      "max_leg_angle_difference_deg": 0.1131
+    }
+  ],
+  "leg_adjustment": [
+    {
+      "target_mm": 65,
+      "max_roll_deg": 0.087,
+      "peak_stance_knee_Nm": 0.9006,
+      "jump_clearance_mm": 105.72054,
+      "after_jump_mm": 65.0
+    },
+    {
+      "target_mm": 140,
+      "max_roll_deg": 0.289,
+      "peak_stance_knee_Nm": 1.3401,
+      "jump_clearance_mm": 107.7846,
+      "after_jump_mm": 139.99998
+    },
+    {
+      "target_mm": 100,
+      "max_roll_deg": 0.0,
+      "peak_stance_knee_Nm": 0.8724,
+      "jump_clearance_mm": 109.69453,
+      "after_jump_mm": 99.99999
+    }
+  ],
+  "unexpected_contacts": 0,
+  "joint_limit_violations": 0,
+  "warnings": 0
+}

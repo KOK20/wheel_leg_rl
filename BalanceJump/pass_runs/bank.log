@@ -1,0 +1,13 @@
+bash: warning: setlocale: LC_ALL: cannot change locale (en_US.UTF-8)
+200 1920 stored 158
+400 1920 stored 315
+600 1920 stored 468
+800 1920 stored 622
+1000 1920 stored 782
+1200 1920 stored 937
+1400 1920 stored 1098
+1600 1920 stored 1259
+1800 1920 stored 1418
+1920 1920 stored 1509
+action pass fractions [0.75745527 0.66600398 0.70974155 0.75347913 0.59973492 0.66732936
+ 0.51159708 0.7554672 ]

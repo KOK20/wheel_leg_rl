@@ -1,0 +1,5 @@
+bash: warning: setlocale: LC_ALL: cannot change locale (en_US.UTF-8)
+40 train successes 207 selections tensor([ 43, 110,  80, 151])
+80 train successes 215 selections tensor([ 23, 107,  92, 162])
+120 train successes 216 selections tensor([ 32, 134,  70, 148])
+160 train successes 222 selections tensor([ 31, 127,  76, 150])

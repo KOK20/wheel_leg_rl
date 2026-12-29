@@ -1,0 +1,20 @@
+bash: warning: setlocale: LC_ALL: cannot change locale (en_US.UTF-8)
+60 / 384
+120 / 384
+180 / 384
+240 / 384
+300 / 384
+360 / 384
+384 / 384
+all select/select_40.npz {'pass_ok': 54, 'fall': 3, 'edge': 26, 'unstable': 10, 'timeout': 3} 4.912 0.368 0.495 1.5
+all select/select_80.npz {'pass_ok': 56, 'fall': 3, 'edge': 29, 'unstable': 8} 4.477 0.354 0.488 1.406
+all select/select_120.npz {'pass_ok': 53, 'fall': 3, 'edge': 30, 'unstable': 9, 'timeout': 1} 4.76 0.367 0.494 1.406
+all select/select_160.npz {'pass_ok': 49, 'fall': 7, 'edge': 31, 'unstable': 8, 'timeout': 1} 5.152 0.371 0.506 1.427
+single select/select_40.npz {'pass_ok': 32, 'fall': 3, 'edge': 10, 'unstable': 1, 'timeout': 2} 5.484 0.305 0.532 1.354
+single select/select_80.npz {'pass_ok': 33, 'fall': 3, 'edge': 12} 4.99 0.286 0.515 1.271
+single select/select_120.npz {'pass_ok': 31, 'fall': 3, 'edge': 13, 'timeout': 1} 5.19 0.298 0.533 1.292
+single select/select_160.npz {'pass_ok': 29, 'fall': 6, 'edge': 12, 'timeout': 1} 5.672 0.298 0.543 1.354
+angle select/select_40.npz {'pass_ok': 22, 'edge': 16, 'unstable': 9, 'timeout': 1} 4.34 0.431 0.459 1.646
+angle select/select_80.npz {'pass_ok': 23, 'edge': 17, 'unstable': 8} 3.964 0.422 0.462 1.542
+angle select/select_120.npz {'pass_ok': 22, 'edge': 17, 'unstable': 9} 4.33 0.437 0.454 1.521
+angle select/select_160.npz {'pass_ok': 20, 'edge': 19, 'unstable': 8, 'fall': 1} 4.633 0.443 0.468 1.5

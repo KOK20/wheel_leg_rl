@@ -1,0 +1,61 @@
+%%{init: {'theme': 'base', 'flowchart': {'curve': 'stepBefore', 'nodeSpacing': 36, 'rankSpacing': 52}, 'themeVariables': {'fontFamily':'Microsoft YaHei, sans-serif','lineColor':'#a4a5a9','edgeLabelBackground':'#fafafa'}}}%%
+flowchart TB
+    operator("键盘输入")
+    command("目标速度、转向角速度、跳跃请求")
+    manager("PPO 策略调度（180 Hz）")
+    impactGate("越坎分类网络（3 帧）")
+    balance("平衡与行驶策略")
+    jumpInit("跳跃策略（保持速度指令）")
+    diffSelect("差动策略选择")
+    rollOver("低坎直接滚越")
+    climb("高坎支撑 → 收轮 → 起身")
+    jump("下蹲 → 蹬伸 → 落地缓冲")
+    defaultDiff("基础差动策略")
+    turn("行驶转弯 / 原地旋转 / 制动")
+    common("三路共模动作")
+    differential("三路差动动作")
+    mix("左右动作合成与 PPO 目标修正")
+    legTarget("左右髋、膝目标角度（4 路）")
+    wheelTarget("左右轮毂目标转速（2 路）")
+    pd("关节 PD 控制（1800 Hz）")
+    motorTorque("六路电机力矩与限幅")
+    robot("MuJoCo 机器人（1800 Hz）")
+    imu("IMU（10 路）")
+    motors("六个电机反馈（18 路）")
+    feedback("28 路传感器反馈")
+    history("观测编码与历史帧缓存")
+    operator --> command
+    command --> manager
+    manager -->|检测到冲击| impactGate
+    manager -->|正常行驶| balance
+    manager -->|通过起跳检查| jumpInit
+    manager -->|并行差动控制| diffSelect
+    impactGate --> rollOver
+    impactGate --> climb
+    jumpInit --> jump
+    diffSelect --> defaultDiff
+    diffSelect --> turn
+    rollOver --> common
+    climb --> common
+    balance --> common
+    jump --> common
+    defaultDiff --> differential
+    turn --> differential
+    common --> mix
+    differential --> mix
+    mix --> legTarget
+    mix --> wheelTarget
+    legTarget --> pd
+    wheelTarget --> pd
+    pd --> motorTorque
+    motors -->|电机角度与角速度| pd
+    motorTorque --> robot
+    robot --> imu
+    robot --> motors
+    imu --> feedback
+    motors --> feedback
+    feedback --> history
+    history --> manager
+    classDef default fill:#f2f2f2,stroke:#ddd,color:#232323,stroke-width:1px,rx:14,ry:14
+    style manager fill:#fafafa,stroke:#ddd,stroke-dasharray:4 3
+    linkStyle default stroke:#a4a5a9,stroke-width:1.5px

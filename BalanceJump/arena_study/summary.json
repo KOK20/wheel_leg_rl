@@ -1,0 +1,3058 @@
+{
+  "route": {
+    "total": {
+      "lqr": {
+        "n": 60,
+        "passed": 31,
+        "reasons": {
+          "pass_ok": 31,
+          "unstable": 8,
+          "fall": 14,
+          "halt": 4,
+          "missed": 1,
+          "timeout": 1,
+          "edge": 1
+        },
+        "elapsed_s": {
+          "mean": 14.213668,
+          "median": 14.88
+        },
+        "rms_tilt_deg": {
+          "mean": 6.769942,
+          "median": 6.12055
+        },
+        "peak_tilt_deg": {
+          "mean": 28.137832,
+          "median": 20.1502
+        },
+        "path_m": {
+          "mean": 7.366343,
+          "median": 7.7447
+        },
+        "speed_rmse": {
+          "mean": 0.29587,
+          "median": 0.200105
+        },
+        "yaw_rmse": {
+          "mean": 0.797323,
+          "median": 0.388505
+        },
+        "work_j": {
+          "mean": 1454.699353,
+          "median": 23.10112
+        },
+        "cot": {
+          "mean": 7.499715,
+          "median": 0.075565
+        },
+        "goals": {
+          "mean": 2.366667,
+          "median": 3.0
+        },
+        "blocks": {
+          "mean": 0.65,
+          "median": 0.0
+        },
+        "jump_accepted": {
+          "mean": 0.0,
+          "median": 0.0
+        },
+        "jump_mm": {
+          "mean": 0.0,
+          "median": 0.0
+        },
+        "flight_s": {
+          "mean": 0.0,
+          "median": 0.0
+        }
+      },
+      "prior": {
+        "n": 60,
+        "passed": 34,
+        "reasons": {
+          "pass_ok": 34,
+          "timeout": 8,
+          "missed": 1,
+          "fall": 17
+        },
+        "elapsed_s": {
+          "mean": 14.412033,
+          "median": 14.44165
+        },
+        "rms_tilt_deg": {
+          "mean": 8.919117,
+          "median": 1.42205
+        },
+        "peak_tilt_deg": {
+          "mean": 25.319612,
+          "median": 3.368
+        },
+        "path_m": {
+          "mean": 7.795938,
+          "median": 7.89545
+        },
+        "speed_rmse": {
+          "mean": 0.262066,
+          "median": 0.190355
+        },
+        "yaw_rmse": {
+          "mean": 1.148762,
+          "median": 0.257075
+        },
+        "work_j": {
+          "mean": 309.472456,
+          "median": 25.034185
+        },
+        "cot": {
+          "mean": 1.423746,
+          "median": 0.081555
+        },
+        "goals": {
+          "mean": 2.066667,
+          "median": 3.0
+        },
+        "blocks": {
+          "mean": 0.566667,
+          "median": 0.0
+        },
+        "jump_accepted": {
+          "mean": 0.0,
+          "median": 0.0
+        },
+        "jump_mm": {
+          "mean": 0.0,
+          "median": 0.0
+        },
+        "flight_s": {
+          "mean": 0.0,
+          "median": 0.0
+        }
+      },
+      "ppo_pd": {
+        "n": 60,
+        "passed": 38,
+        "reasons": {
+          "pass_ok": 38,
+          "edge": 1,
+          "timeout": 3,
+          "fall": 18
+        },
+        "elapsed_s": {
+          "mean": 13.283523,
+          "median": 14.1528
+        },
+        "rms_tilt_deg": {
+          "mean": 7.461545,
+          "median": 1.09675
+        },
+        "peak_tilt_deg": {
+          "mean": 23.145635,
+          "median": 2.94395
+        },
+        "path_m": {
+          "mean": 7.844928,
+          "median": 8.0356
+        },
+        "speed_rmse": {
+          "mean": 0.324694,
+          "median": 0.18857
+        },
+        "yaw_rmse": {
+          "mean": 0.868883,
+          "median": 0.22009
+        },
+        "work_j": {
+          "mean": 202.573093,
+          "median": 22.638235
+        },
+        "cot": {
+          "mean": 0.85329,
+          "median": 0.080575
+        },
+        "goals": {
+          "mean": 2.166667,
+          "median": 3.0
+        },
+        "blocks": {
+          "mean": 0.666667,
+          "median": 0.0
+        },
+        "jump_accepted": {
+          "mean": 0.0,
+          "median": 0.0
+        },
+        "jump_mm": {
+          "mean": 0.0,
+          "median": 0.0
+        },
+        "flight_s": {
+          "mean": 0.0,
+          "median": 0.0
+        }
+      }
+    },
+    "both": {
+      "lqr": {
+        "n": 30,
+        "passed": 30,
+        "reasons": {
+          "pass_ok": 30
+        },
+        "elapsed_s": {
+          "mean": 15.921443,
+          "median": 15.97
+        },
+        "rms_tilt_deg": {
+          "mean": 3.26339,
+          "median": 2.71345
+        },
+        "peak_tilt_deg": {
+          "mean": 13.805557,
+          "median": 11.58925
+        },
+        "path_m": {
+          "mean": 8.489713,
+          "median": 8.67085
+        },
+        "speed_rmse": {
+          "mean": 0.195198,
+          "median": 0.183305
+        },
+        "yaw_rmse": {
+          "mean": 0.386213,
+          "median": 0.336395
+        },
+        "work_j": {
+          "mean": 23.527511,
+          "median": 19.919975
+        },
+        "cot": {
+          "mean": 0.083266,
+          "median": 0.071975
+        },
+        "goals": {
+          "mean": 3.0,
+          "median": 3.0
+        },
+        "blocks": {
+          "mean": 0.1,
+          "median": 0.0
+        },
+        "jump_accepted": {
+          "mean": 0.0,
+          "median": 0.0
+        },
+        "jump_mm": {
+          "mean": 0.0,
+          "median": 0.0
+        },
+        "flight_s": {
+          "mean": 0.0,
+          "median": 0.0
+        }
+      },
+      "ppo_pd": {
+        "n": 30,
+        "passed": 30,
+        "reasons": {
+          "pass_ok": 30
+        },
+        "elapsed_s": {
+          "mean": 14.979817,
+          "median": 15.05555
+        },
+        "rms_tilt_deg": {
+          "mean": 0.952687,
+          "median": 0.9235
+        },
+        "peak_tilt_deg": {
+          "mean": 2.617043,
+          "median": 2.3796
+        },
+        "path_m": {
+          "mean": 8.584243,
+          "median": 8.66965
+        },
+        "speed_rmse": {
+          "mean": 0.171499,
+          "median": 0.17031
+        },
+        "yaw_rmse": {
+          "mean": 0.204317,
+          "median": 0.19906
+        },
+        "work_j": {
+          "mean": 20.101418,
+          "median": 19.127335
+        },
+        "cot": {
+          "mean": 0.06899,
+          "median": 0.064195
+        },
+        "goals": {
+          "mean": 3.0,
+          "median": 3.0
+        },
+        "blocks": {
+          "mean": 0.066667,
+          "median": 0.0
+        },
+        "jump_accepted": {
+          "mean": 0.0,
+          "median": 0.0
+        },
+        "jump_mm": {
+          "mean": 0.0,
+          "median": 0.0
+        },
+        "flight_s": {
+          "mean": 0.0,
+          "median": 0.0
+        }
+      }
+    },
+    "vs": {
+      "lqr": {
+        "pp": 11.667,
+        "lower": 0.0,
+        "upper": 25.0,
+        "p": 0.25,
+        "wins": 4,
+        "ties": 5,
+        "losses": 1
+      },
+      "prior": {
+        "pp": 6.667,
+        "lower": 1.667,
+        "upper": 11.667,
+        "p": 0.125,
+        "wins": 4,
+        "ties": 6,
+        "losses": 0
+      }
+    }
+  },
+  "wind": {
+    "total": {
+      "lqr": {
+        "n": 60,
+        "passed": 30,
+        "reasons": {
+          "pass_ok": 30,
+          "unstable": 9,
+          "halt": 9,
+          "fall": 12
+        },
+        "elapsed_s": {
+          "mean": 13.07511,
+          "median": 14.19
+        },
+        "rms_tilt_deg": {
+          "mean": 6.534455,
+          "median": 6.0449
+        },
+        "peak_tilt_deg": {
+          "mean": 26.761587,
+          "median": 19.00195
+        },
+        "path_m": {
+          "mean": 6.890062,
+          "median": 7.4986
+        },
+        "speed_rmse": {
+          "mean": 0.264866,
+          "median": 0.2004
+        },
+        "yaw_rmse": {
+          "mean": 0.694916,
+          "median": 0.37322
+        },
+        "work_j": {
+          "mean": 494.313888,
+          "median": 20.23459
+        },
+        "cot": {
+          "mean": 4.569532,
+          "median": 0.07298
+        },
+        "goals": {
+          "mean": 2.266667,
+          "median": 3.0
+        },
+        "blocks": {
+          "mean": 0.55,
+          "median": 0.0
+        },
+        "jump_accepted": {
+          "mean": 0.0,
+          "median": 0.0
+        },
+        "jump_mm": {
+          "mean": 0.0,
+          "median": 0.0
+        },
+        "flight_s": {
+          "mean": 0.0,
+          "median": 0.0
+        }
+      },
+      "prior": {
+        "n": 60,
+        "passed": 33,
+        "reasons": {
+          "pass_ok": 33,
+          "fall": 17,
+          "timeout": 10
+        },
+        "elapsed_s": {
+          "mean": 15.12028,
+          "median": 14.65835
+        },
+        "rms_tilt_deg": {
+          "mean": 11.192562,
+          "median": 1.71485
+        },
+        "peak_tilt_deg": {
+          "mean": 26.58799,
+          "median": 4.8652
+        },
+        "path_m": {
+          "mean": 8.648203,
+          "median": 8.8025
+        },
+        "speed_rmse": {
+          "mean": 0.296839,
+          "median": 0.196725
+        },
+        "yaw_rmse": {
+          "mean": 1.366214,
+          "median": 0.278495
+        },
+        "work_j": {
+          "mean": 431.753403,
+          "median": 26.208055
+        },
+        "cot": {
+          "mean": 1.587269,
+          "median": 0.08457
+        },
+        "goals": {
+          "mean": 2.016667,
+          "median": 3.0
+        },
+        "blocks": {
+          "mean": 0.533333,
+          "median": 0.0
+        },
+        "jump_accepted": {
+          "mean": 0.0,
+          "median": 0.0
+        },
+        "jump_mm": {
+          "mean": 0.0,
+          "median": 0.0
+        },
+        "flight_s": {
+          "mean": 0.0,
+          "median": 0.0
+        }
+      },
+      "ppo_pd": {
+        "n": 60,
+        "passed": 38,
+        "reasons": {
+          "pass_ok": 38,
+          "timeout": 2,
+          "fall": 17,
+          "edge": 3
+        },
+        "elapsed_s": {
+          "mean": 13.074632,
+          "median": 14.0861
+        },
+        "rms_tilt_deg": {
+          "mean": 7.181965,
+          "median": 1.16475
+        },
+        "peak_tilt_deg": {
+          "mean": 22.771423,
+          "median": 3.4063
+        },
+        "path_m": {
+          "mean": 7.529757,
+          "median": 7.90835
+        },
+        "speed_rmse": {
+          "mean": 0.311429,
+          "median": 0.18834
+        },
+        "yaw_rmse": {
+          "mean": 0.830516,
+          "median": 0.226015
+        },
+        "work_j": {
+          "mean": 170.175249,
+          "median": 22.840865
+        },
+        "cot": {
+          "mean": 0.895283,
+          "median": 0.081045
+        },
+        "goals": {
+          "mean": 2.15,
+          "median": 3.0
+        },
+        "blocks": {
+          "mean": 0.7,
+          "median": 0.0
+        },
+        "jump_accepted": {
+          "mean": 0.0,
+          "median": 0.0
+        },
+        "jump_mm": {
+          "mean": 0.0,
+          "median": 0.0
+        },
+        "flight_s": {
+          "mean": 0.0,
+          "median": 0.0
+        }
+      }
+    },
+    "both": {
+      "lqr": {
+        "n": 29,
+        "passed": 29,
+        "reasons": {
+          "pass_ok": 29
+        },
+        "elapsed_s": {
+          "mean": 15.720455,
+          "median": 15.71
+        },
+        "rms_tilt_deg": {
+          "mean": 3.522655,
+          "median": 3.0274
+        },
+        "peak_tilt_deg": {
+          "mean": 12.451466,
+          "median": 11.6903
+        },
+        "path_m": {
+          "mean": 8.538679,
+          "median": 8.719
+        },
+        "speed_rmse": {
+          "mean": 0.18981,
+          "median": 0.18436
+        },
+        "yaw_rmse": {
+          "mean": 0.355206,
+          "median": 0.33007
+        },
+        "work_j": {
+          "mean": 19.891957,
+          "median": 19.43941
+        },
+        "cot": {
+          "mean": 0.068852,
+          "median": 0.06972
+        },
+        "goals": {
+          "mean": 3.0,
+          "median": 3.0
+        },
+        "blocks": {
+          "mean": 0.034483,
+          "median": 0.0
+        },
+        "jump_accepted": {
+          "mean": 0.0,
+          "median": 0.0
+        },
+        "jump_mm": {
+          "mean": 0.0,
+          "median": 0.0
+        },
+        "flight_s": {
+          "mean": 0.0,
+          "median": 0.0
+        }
+      },
+      "ppo_pd": {
+        "n": 29,
+        "passed": 29,
+        "reasons": {
+          "pass_ok": 29
+        },
+        "elapsed_s": {
+          "mean": 15.044828,
+          "median": 15.1056
+        },
+        "rms_tilt_deg": {
+          "mean": 0.98131,
+          "median": 0.9697
+        },
+        "peak_tilt_deg": {
+          "mean": 2.649507,
+          "median": 2.5782
+        },
+        "path_m": {
+          "mean": 8.649279,
+          "median": 8.7109
+        },
+        "speed_rmse": {
+          "mean": 0.173236,
+          "median": 0.173
+        },
+        "yaw_rmse": {
+          "mean": 0.204252,
+          "median": 0.19917
+        },
+        "work_j": {
+          "mean": 19.950253,
+          "median": 18.83121
+        },
+        "cot": {
+          "mean": 0.067744,
+          "median": 0.06321
+        },
+        "goals": {
+          "mean": 3.0,
+          "median": 3.0
+        },
+        "blocks": {
+          "mean": 0.0,
+          "median": 0.0
+        },
+        "jump_accepted": {
+          "mean": 0.0,
+          "median": 0.0
+        },
+        "jump_mm": {
+          "mean": 0.0,
+          "median": 0.0
+        },
+        "flight_s": {
+          "mean": 0.0,
+          "median": 0.0
+        }
+      }
+    },
+    "vs": {
+      "lqr": {
+        "pp": 13.333,
+        "lower": 0.0,
+        "upper": 30.0,
+        "p": 0.25,
+        "wins": 4,
+        "ties": 5,
+        "losses": 1
+      },
+      "prior": {
+        "pp": 8.333,
+        "lower": 1.667,
+        "upper": 15.0,
+        "p": 0.125,
+        "wins": 4,
+        "ties": 6,
+        "losses": 0
+      }
+    }
+  },
+  "track": {
+    "total": {
+      "lqr": {
+        "n": 40,
+        "passed": 20,
+        "reasons": {
+          "pass_ok": 20,
+          "unstable": 6,
+          "fall": 9,
+          "halt": 4,
+          "error": 1
+        },
+        "elapsed_s": {
+          "mean": 10.141835,
+          "median": 12.2
+        },
+        "rms_tilt_deg": {
+          "mean": 5.853203,
+          "median": 5.26425
+        },
+        "peak_tilt_deg": {
+          "mean": 25.771182,
+          "median": 18.46225
+        },
+        "path_m": {
+          "mean": 4.203545,
+          "median": 4.4438
+        },
+        "speed_rmse": {
+          "mean": 0.32305,
+          "median": 0.240745
+        },
+        "yaw_rmse": {
+          "mean": 0.851569,
+          "median": 0.42845
+        },
+        "work_j": {
+          "mean": 246.192567,
+          "median": 13.090685
+        },
+        "cot": {
+          "mean": 2.192203,
+          "median": 0.076365
+        },
+        "goals": {
+          "mean": 0.0,
+          "median": 0.0
+        },
+        "blocks": {
+          "mean": 0.45,
+          "median": 0.0
+        },
+        "jump_accepted": {
+          "mean": 0.0,
+          "median": 0.0
+        },
+        "jump_mm": {
+          "mean": 0.0,
+          "median": 0.0
+        },
+        "flight_s": {
+          "mean": 0.0,
+          "median": 0.0
+        }
+      },
+      "prior": {
+        "n": 40,
+        "passed": 23,
+        "reasons": {
+          "pass_ok": 23,
+          "unstable": 7,
+          "fall": 8,
+          "error": 1,
+          "edge": 1
+        },
+        "elapsed_s": {
+          "mean": 11.130837,
+          "median": 12.2
+        },
+        "rms_tilt_deg": {
+          "mean": 8.842938,
+          "median": 1.8934
+        },
+        "peak_tilt_deg": {
+          "mean": 24.95081,
+          "median": 5.6871
+        },
+        "path_m": {
+          "mean": 5.175985,
+          "median": 5.21825
+        },
+        "speed_rmse": {
+          "mean": 0.316782,
+          "median": 0.231785
+        },
+        "yaw_rmse": {
+          "mean": 0.944932,
+          "median": 0.23533
+        },
+        "work_j": {
+          "mean": 195.440483,
+          "median": 16.143705
+        },
+        "cot": {
+          "mean": 1.237683,
+          "median": 0.08882
+        },
+        "goals": {
+          "mean": 0.0,
+          "median": 0.0
+        },
+        "blocks": {
+          "mean": 0.575,
+          "median": 0.0
+        },
+        "jump_accepted": {
+          "mean": 0.0,
+          "median": 0.0
+        },
+        "jump_mm": {
+          "mean": 0.0,
+          "median": 0.0
+        },
+        "flight_s": {
+          "mean": 0.0,
+          "median": 0.0
+        }
+      },
+      "ppo_pd": {
+        "n": 40,
+        "passed": 27,
+        "reasons": {
+          "pass_ok": 27,
+          "unstable": 1,
+          "fall": 11,
+          "edge": 1
+        },
+        "elapsed_s": {
+          "mean": 10.796943,
+          "median": 12.2
+        },
+        "rms_tilt_deg": {
+          "mean": 6.966853,
+          "median": 1.35735
+        },
+        "peak_tilt_deg": {
+          "mean": 21.759965,
+          "median": 3.71145
+        },
+        "path_m": {
+          "mean": 5.159488,
+          "median": 5.0384
+        },
+        "speed_rmse": {
+          "mean": 0.345602,
+          "median": 0.21493
+        },
+        "yaw_rmse": {
+          "mean": 0.626357,
+          "median": 0.1757
+        },
+        "work_j": {
+          "mean": 116.686492,
+          "median": 14.92721
+        },
+        "cot": {
+          "mean": 0.646172,
+          "median": 0.083365
+        },
+        "goals": {
+          "mean": 0.0,
+          "median": 0.0
+        },
+        "blocks": {
+          "mean": 0.525,
+          "median": 0.0
+        },
+        "jump_accepted": {
+          "mean": 0.0,
+          "median": 0.0
+        },
+        "jump_mm": {
+          "mean": 0.0,
+          "median": 0.0
+        },
+        "flight_s": {
+          "mean": 0.0,
+          "median": 0.0
+        }
+      }
+    },
+    "both": {
+      "lqr": {
+        "n": 20,
+        "passed": 20,
+        "reasons": {
+          "pass_ok": 20
+        },
+        "elapsed_s": {
+          "mean": 12.2,
+          "median": 12.2
+        },
+        "rms_tilt_deg": {
+          "mean": 2.791525,
+          "median": 1.70625
+        },
+        "peak_tilt_deg": {
+          "mean": 9.648665,
+          "median": 5.9264
+        },
+        "path_m": {
+          "mean": 4.76393,
+          "median": 4.8094
+        },
+        "speed_rmse": {
+          "mean": 0.229081,
+          "median": 0.23387
+        },
+        "yaw_rmse": {
+          "mean": 0.429779,
+          "median": 0.41236
+        },
+        "work_j": {
+          "mean": 11.502407,
+          "median": 11.289505
+        },
+        "cot": {
+          "mean": 0.071684,
+          "median": 0.069745
+        },
+        "goals": {
+          "mean": 0.0,
+          "median": 0.0
+        },
+        "blocks": {
+          "mean": 0.05,
+          "median": 0.0
+        },
+        "jump_accepted": {
+          "mean": 0.0,
+          "median": 0.0
+        },
+        "jump_mm": {
+          "mean": 0.0,
+          "median": 0.0
+        },
+        "flight_s": {
+          "mean": 0.0,
+          "median": 0.0
+        }
+      },
+      "ppo_pd": {
+        "n": 20,
+        "passed": 20,
+        "reasons": {
+          "pass_ok": 20
+        },
+        "elapsed_s": {
+          "mean": 12.2,
+          "median": 12.2
+        },
+        "rms_tilt_deg": {
+          "mean": 1.44494,
+          "median": 1.08135
+        },
+        "peak_tilt_deg": {
+          "mean": 4.270105,
+          "median": 3.10975
+        },
+        "path_m": {
+          "mean": 5.25984,
+          "median": 5.4119
+        },
+        "speed_rmse": {
+          "mean": 0.203964,
+          "median": 0.19998
+        },
+        "yaw_rmse": {
+          "mean": 0.181273,
+          "median": 0.16299
+        },
+        "work_j": {
+          "mean": 13.80741,
+          "median": 12.936145
+        },
+        "cot": {
+          "mean": 0.077002,
+          "median": 0.072305
+        },
+        "goals": {
+          "mean": 0.0,
+          "median": 0.0
+        },
+        "blocks": {
+          "mean": 0.05,
+          "median": 0.0
+        },
+        "jump_accepted": {
+          "mean": 0.0,
+          "median": 0.0
+        },
+        "jump_mm": {
+          "mean": 0.0,
+          "median": 0.0
+        },
+        "flight_s": {
+          "mean": 0.0,
+          "median": 0.0
+        }
+      }
+    },
+    "vs": {
+      "lqr": {
+        "pp": 17.5,
+        "lower": 5.0,
+        "upper": 30.0,
+        "p": 0.0625,
+        "wins": 5,
+        "ties": 5,
+        "losses": 0
+      },
+      "prior": {
+        "pp": 10.0,
+        "lower": 0.0,
+        "upper": 22.5,
+        "p": 0.25,
+        "wins": 3,
+        "ties": 7,
+        "losses": 0
+      }
+    }
+  },
+  "push": {
+    "total": {
+      "lqr": {
+        "n": 60,
+        "passed": 60,
+        "reasons": {
+          "pass_ok": 60
+        },
+        "elapsed_s": {
+          "mean": 4.5,
+          "median": 4.5
+        },
+        "rms_tilt_deg": {
+          "mean": 1.990178,
+          "median": 0.4603
+        },
+        "peak_tilt_deg": {
+          "mean": 4.326248,
+          "median": 1.81
+        },
+        "path_m": {
+          "mean": 0.085778,
+          "median": 0.05825
+        },
+        "speed_rmse": {
+          "mean": 0.036154,
+          "median": 0.01913
+        },
+        "yaw_rmse": {
+          "mean": 0.017066,
+          "median": 0.01696
+        },
+        "work_j": {
+          "mean": 0.218839,
+          "median": 0.17944
+        },
+        "goals": {
+          "mean": 0.0,
+          "median": 0.0
+        },
+        "blocks": {
+          "mean": 0.0,
+          "median": 0.0
+        },
+        "jump_accepted": {
+          "mean": 0.0,
+          "median": 0.0
+        },
+        "jump_mm": {
+          "mean": 0.0,
+          "median": 0.0
+        },
+        "flight_s": {
+          "mean": 0.0,
+          "median": 0.0
+        },
+        "recovery_s": {
+          "mean": 0.479507,
+          "median": 0.42
+        }
+      },
+      "prior": {
+        "n": 60,
+        "passed": 60,
+        "reasons": {
+          "pass_ok": 60
+        },
+        "elapsed_s": {
+          "mean": 4.5,
+          "median": 4.5
+        },
+        "rms_tilt_deg": {
+          "mean": 0.75131,
+          "median": 0.7195
+        },
+        "peak_tilt_deg": {
+          "mean": 3.276987,
+          "median": 2.67185
+        },
+        "path_m": {
+          "mean": 0.076228,
+          "median": 0.05185
+        },
+        "speed_rmse": {
+          "mean": 0.040958,
+          "median": 0.021585
+        },
+        "yaw_rmse": {
+          "mean": 0.017415,
+          "median": 0.017255
+        },
+        "work_j": {
+          "mean": 0.14681,
+          "median": 0.12471
+        },
+        "goals": {
+          "mean": 0.0,
+          "median": 0.0
+        },
+        "blocks": {
+          "mean": 0.0,
+          "median": 0.0
+        },
+        "jump_accepted": {
+          "mean": 0.0,
+          "median": 0.0
+        },
+        "jump_mm": {
+          "mean": 0.0,
+          "median": 0.0
+        },
+        "flight_s": {
+          "mean": 0.0,
+          "median": 0.0
+        },
+        "recovery_s": {
+          "mean": 0.384325,
+          "median": 0.2944
+        }
+      },
+      "ppo_pd": {
+        "n": 60,
+        "passed": 60,
+        "reasons": {
+          "pass_ok": 60
+        },
+        "elapsed_s": {
+          "mean": 4.5,
+          "median": 4.5
+        },
+        "rms_tilt_deg": {
+          "mean": 0.75131,
+          "median": 0.7195
+        },
+        "peak_tilt_deg": {
+          "mean": 3.276987,
+          "median": 2.67185
+        },
+        "path_m": {
+          "mean": 0.076228,
+          "median": 0.05185
+        },
+        "speed_rmse": {
+          "mean": 0.040958,
+          "median": 0.021585
+        },
+        "yaw_rmse": {
+          "mean": 0.017415,
+          "median": 0.017255
+        },
+        "work_j": {
+          "mean": 0.14681,
+          "median": 0.12471
+        },
+        "goals": {
+          "mean": 0.0,
+          "median": 0.0
+        },
+        "blocks": {
+          "mean": 0.0,
+          "median": 0.0
+        },
+        "jump_accepted": {
+          "mean": 0.0,
+          "median": 0.0
+        },
+        "jump_mm": {
+          "mean": 0.0,
+          "median": 0.0
+        },
+        "flight_s": {
+          "mean": 0.0,
+          "median": 0.0
+        },
+        "recovery_s": {
+          "mean": 0.384325,
+          "median": 0.2944
+        }
+      }
+    },
+    "both": {
+      "lqr": {
+        "n": 60,
+        "passed": 60,
+        "reasons": {
+          "pass_ok": 60
+        },
+        "elapsed_s": {
+          "mean": 4.5,
+          "median": 4.5
+        },
+        "rms_tilt_deg": {
+          "mean": 1.990178,
+          "median": 0.4603
+        },
+        "peak_tilt_deg": {
+          "mean": 4.326248,
+          "median": 1.81
+        },
+        "path_m": {
+          "mean": 0.085778,
+          "median": 0.05825
+        },
+        "speed_rmse": {
+          "mean": 0.036154,
+          "median": 0.01913
+        },
+        "yaw_rmse": {
+          "mean": 0.017066,
+          "median": 0.01696
+        },
+        "work_j": {
+          "mean": 0.218839,
+          "median": 0.17944
+        },
+        "goals": {
+          "mean": 0.0,
+          "median": 0.0
+        },
+        "blocks": {
+          "mean": 0.0,
+          "median": 0.0
+        },
+        "jump_accepted": {
+          "mean": 0.0,
+          "median": 0.0
+        },
+        "jump_mm": {
+          "mean": 0.0,
+          "median": 0.0
+        },
+        "flight_s": {
+          "mean": 0.0,
+          "median": 0.0
+        },
+        "recovery_s": {
+          "mean": 0.479507,
+          "median": 0.42
+        }
+      },
+      "ppo_pd": {
+        "n": 60,
+        "passed": 60,
+        "reasons": {
+          "pass_ok": 60
+        },
+        "elapsed_s": {
+          "mean": 4.5,
+          "median": 4.5
+        },
+        "rms_tilt_deg": {
+          "mean": 0.75131,
+          "median": 0.7195
+        },
+        "peak_tilt_deg": {
+          "mean": 3.276987,
+          "median": 2.67185
+        },
+        "path_m": {
+          "mean": 0.076228,
+          "median": 0.05185
+        },
+        "speed_rmse": {
+          "mean": 0.040958,
+          "median": 0.021585
+        },
+        "yaw_rmse": {
+          "mean": 0.017415,
+          "median": 0.017255
+        },
+        "work_j": {
+          "mean": 0.14681,
+          "median": 0.12471
+        },
+        "goals": {
+          "mean": 0.0,
+          "median": 0.0
+        },
+        "blocks": {
+          "mean": 0.0,
+          "median": 0.0
+        },
+        "jump_accepted": {
+          "mean": 0.0,
+          "median": 0.0
+        },
+        "jump_mm": {
+          "mean": 0.0,
+          "median": 0.0
+        },
+        "flight_s": {
+          "mean": 0.0,
+          "median": 0.0
+        },
+        "recovery_s": {
+          "mean": 0.384325,
+          "median": 0.2944
+        }
+      }
+    },
+    "vs": {
+      "lqr": {
+        "pp": 0.0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "p": 1.0,
+        "wins": 0,
+        "ties": 10,
+        "losses": 0
+      },
+      "prior": {
+        "pp": 0.0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "p": 1.0,
+        "wins": 0,
+        "ties": 10,
+        "losses": 0
+      }
+    }
+  },
+  "jump": {
+    "total": {
+      "lqr": {
+        "n": 40,
+        "passed": 32,
+        "reasons": {
+          "pass_ok": 32,
+          "unstable": 7,
+          "low": 1
+        },
+        "elapsed_s": {
+          "mean": 5.25,
+          "median": 5.25
+        },
+        "rms_tilt_deg": {
+          "mean": 2.95536,
+          "median": 1.05375
+        },
+        "peak_tilt_deg": {
+          "mean": 8.695237,
+          "median": 4.31525
+        },
+        "path_m": {
+          "mean": 1.2203,
+          "median": 1.3277
+        },
+        "speed_rmse": {
+          "mean": 0.192703,
+          "median": 0.191395
+        },
+        "yaw_rmse": {
+          "mean": 0.115297,
+          "median": 0.078825
+        },
+        "work_j": {
+          "mean": 189.670824,
+          "median": 7.1354
+        },
+        "cot": {
+          "mean": 7.798303,
+          "median": 0.161105
+        },
+        "goals": {
+          "mean": 0.0,
+          "median": 0.0
+        },
+        "blocks": {
+          "mean": 0.075,
+          "median": 0.0
+        },
+        "jump_accepted": {
+          "mean": 0.95,
+          "median": 1.0
+        },
+        "jump_mm": {
+          "mean": 100.200775,
+          "median": 108.9735
+        },
+        "flight_s": {
+          "mean": 0.17392,
+          "median": 0.19
+        }
+      },
+      "prior": {
+        "n": 40,
+        "passed": 13,
+        "reasons": {
+          "pass_ok": 13,
+          "unstable": 21,
+          "fall": 6
+        },
+        "elapsed_s": {
+          "mean": 5.022222,
+          "median": 5.25
+        },
+        "rms_tilt_deg": {
+          "mean": 12.69185,
+          "median": 16.40525
+        },
+        "peak_tilt_deg": {
+          "mean": 33.70542,
+          "median": 39.58395
+        },
+        "path_m": {
+          "mean": 1.440223,
+          "median": 1.6773
+        },
+        "speed_rmse": {
+          "mean": 0.210564,
+          "median": 0.221715
+        },
+        "yaw_rmse": {
+          "mean": 2.736763,
+          "median": 3.272165
+        },
+        "work_j": {
+          "mean": 83.743366,
+          "median": 91.43377
+        },
+        "cot": {
+          "mean": 1.803303,
+          "median": 1.67896
+        },
+        "goals": {
+          "mean": 0.0,
+          "median": 0.0
+        },
+        "blocks": {
+          "mean": 0.15,
+          "median": 0.0
+        },
+        "jump_accepted": {
+          "mean": 1.0,
+          "median": 1.0
+        },
+        "jump_mm": {
+          "mean": 123.12555,
+          "median": 125.89
+        },
+        "flight_s": {
+          "mean": 0.199995,
+          "median": 0.2
+        }
+      },
+      "ppo_pd": {
+        "n": 40,
+        "passed": 13,
+        "reasons": {
+          "pass_ok": 13,
+          "unstable": 21,
+          "fall": 6
+        },
+        "elapsed_s": {
+          "mean": 5.022222,
+          "median": 5.25
+        },
+        "rms_tilt_deg": {
+          "mean": 12.69185,
+          "median": 16.40525
+        },
+        "peak_tilt_deg": {
+          "mean": 33.70542,
+          "median": 39.58395
+        },
+        "path_m": {
+          "mean": 1.440223,
+          "median": 1.6773
+        },
+        "speed_rmse": {
+          "mean": 0.210564,
+          "median": 0.221715
+        },
+        "yaw_rmse": {
+          "mean": 2.736763,
+          "median": 3.272165
+        },
+        "work_j": {
+          "mean": 83.743366,
+          "median": 91.43377
+        },
+        "cot": {
+          "mean": 1.803303,
+          "median": 1.67896
+        },
+        "goals": {
+          "mean": 0.0,
+          "median": 0.0
+        },
+        "blocks": {
+          "mean": 0.15,
+          "median": 0.0
+        },
+        "jump_accepted": {
+          "mean": 1.0,
+          "median": 1.0
+        },
+        "jump_mm": {
+          "mean": 123.12555,
+          "median": 125.89
+        },
+        "flight_s": {
+          "mean": 0.199995,
+          "median": 0.2
+        }
+      }
+    },
+    "both": {
+      "lqr": {
+        "n": 12,
+        "passed": 12,
+        "reasons": {
+          "pass_ok": 12
+        },
+        "elapsed_s": {
+          "mean": 5.25,
+          "median": 5.25
+        },
+        "rms_tilt_deg": {
+          "mean": 0.8672,
+          "median": 0.60755
+        },
+        "peak_tilt_deg": {
+          "mean": 4.0745,
+          "median": 3.7735
+        },
+        "path_m": {
+          "mean": 0.728892,
+          "median": 0.11355
+        },
+        "speed_rmse": {
+          "mean": 0.120154,
+          "median": 0.041015
+        },
+        "yaw_rmse": {
+          "mean": 0.066006,
+          "median": 0.043825
+        },
+        "work_j": {
+          "mean": 6.331193,
+          "median": 5.181105
+        },
+        "cot": {
+          "mean": 0.151842,
+          "median": 0.14688
+        },
+        "goals": {
+          "mean": 0.0,
+          "median": 0.0
+        },
+        "blocks": {
+          "mean": 0.0,
+          "median": 0.0
+        },
+        "jump_accepted": {
+          "mean": 1.0,
+          "median": 1.0
+        },
+        "jump_mm": {
+          "mean": 108.6895,
+          "median": 109.563
+        },
+        "flight_s": {
+          "mean": 0.189167,
+          "median": 0.19
+        }
+      },
+      "ppo_pd": {
+        "n": 12,
+        "passed": 12,
+        "reasons": {
+          "pass_ok": 12
+        },
+        "elapsed_s": {
+          "mean": 5.25,
+          "median": 5.25
+        },
+        "rms_tilt_deg": {
+          "mean": 1.4369,
+          "median": 1.20625
+        },
+        "peak_tilt_deg": {
+          "mean": 5.848383,
+          "median": 6.26835
+        },
+        "path_m": {
+          "mean": 0.739833,
+          "median": 0.19185
+        },
+        "speed_rmse": {
+          "mean": 0.130492,
+          "median": 0.084965
+        },
+        "yaw_rmse": {
+          "mean": 0.178985,
+          "median": 0.16276
+        },
+        "work_j": {
+          "mean": 10.917952,
+          "median": 9.83645
+        },
+        "cot": {
+          "mean": 0.25546,
+          "median": 0.27189
+        },
+        "goals": {
+          "mean": 0.0,
+          "median": 0.0
+        },
+        "blocks": {
+          "mean": 0.0,
+          "median": 0.0
+        },
+        "jump_accepted": {
+          "mean": 1.0,
+          "median": 1.0
+        },
+        "jump_mm": {
+          "mean": 129.159917,
+          "median": 130.5835
+        },
+        "flight_s": {
+          "mean": 0.205092,
+          "median": 0.2056
+        }
+      }
+    },
+    "vs": {
+      "lqr": {
+        "pp": -47.5,
+        "lower": -67.5,
+        "upper": -25.0,
+        "p": 0.0078125,
+        "wins": 1,
+        "ties": 1,
+        "losses": 8
+      },
+      "prior": {
+        "pp": 0.0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "p": 1.0,
+        "wins": 0,
+        "ties": 10,
+        "losses": 0
+      }
+    }
+  },
+  "patrol": {
+    "total": {
+      "lqr": {
+        "n": 120,
+        "passed": 61,
+        "reasons": {
+          "pass_ok": 61,
+          "unstable": 17,
+          "fall": 26,
+          "halt": 13,
+          "missed": 1,
+          "timeout": 1,
+          "edge": 1
+        },
+        "elapsed_s": {
+          "mean": 13.644389,
+          "median": 14.5683
+        },
+        "rms_tilt_deg": {
+          "mean": 6.652198,
+          "median": 6.12055
+        },
+        "peak_tilt_deg": {
+          "mean": 27.449709,
+          "median": 19.067
+        },
+        "path_m": {
+          "mean": 7.128203,
+          "median": 7.6797
+        },
+        "speed_rmse": {
+          "mean": 0.280368,
+          "median": 0.200105
+        },
+        "yaw_rmse": {
+          "mean": 0.74612,
+          "median": 0.37987
+        },
+        "work_j": {
+          "mean": 974.50662,
+          "median": 21.10199
+        },
+        "cot": {
+          "mean": 6.034623,
+          "median": 0.073915
+        },
+        "goals": {
+          "mean": 2.316667,
+          "median": 3.0
+        },
+        "blocks": {
+          "mean": 0.6,
+          "median": 0.0
+        },
+        "jump_accepted": {
+          "mean": 0.0,
+          "median": 0.0
+        },
+        "jump_mm": {
+          "mean": 0.0,
+          "median": 0.0
+        },
+        "flight_s": {
+          "mean": 0.0,
+          "median": 0.0
+        }
+      },
+      "prior": {
+        "n": 120,
+        "passed": 67,
+        "reasons": {
+          "pass_ok": 67,
+          "timeout": 18,
+          "missed": 1,
+          "fall": 34
+        },
+        "elapsed_s": {
+          "mean": 14.766157,
+          "median": 14.44165
+        },
+        "rms_tilt_deg": {
+          "mean": 10.055839,
+          "median": 1.5187
+        },
+        "peak_tilt_deg": {
+          "mean": 25.953801,
+          "median": 3.7095
+        },
+        "path_m": {
+          "mean": 8.222071,
+          "median": 8.2651
+        },
+        "speed_rmse": {
+          "mean": 0.279453,
+          "median": 0.193685
+        },
+        "yaw_rmse": {
+          "mean": 1.257488,
+          "median": 0.27141
+        },
+        "work_j": {
+          "mean": 370.61293,
+          "median": 25.83688
+        },
+        "cot": {
+          "mean": 1.505508,
+          "median": 0.08313
+        },
+        "goals": {
+          "mean": 2.041667,
+          "median": 3.0
+        },
+        "blocks": {
+          "mean": 0.55,
+          "median": 0.0
+        },
+        "jump_accepted": {
+          "mean": 0.0,
+          "median": 0.0
+        },
+        "jump_mm": {
+          "mean": 0.0,
+          "median": 0.0
+        },
+        "flight_s": {
+          "mean": 0.0,
+          "median": 0.0
+        }
+      },
+      "ppo_pd": {
+        "n": 120,
+        "passed": 76,
+        "reasons": {
+          "pass_ok": 76,
+          "edge": 4,
+          "timeout": 5,
+          "fall": 35
+        },
+        "elapsed_s": {
+          "mean": 13.179078,
+          "median": 14.11945
+        },
+        "rms_tilt_deg": {
+          "mean": 7.321755,
+          "median": 1.11375
+        },
+        "peak_tilt_deg": {
+          "mean": 22.958529,
+          "median": 3.2581
+        },
+        "path_m": {
+          "mean": 7.687342,
+          "median": 7.9238
+        },
+        "speed_rmse": {
+          "mean": 0.318062,
+          "median": 0.18841
+        },
+        "yaw_rmse": {
+          "mean": 0.8497,
+          "median": 0.225055
+        },
+        "work_j": {
+          "mean": 186.374171,
+          "median": 22.756715
+        },
+        "cot": {
+          "mean": 0.874287,
+          "median": 0.081045
+        },
+        "goals": {
+          "mean": 2.158333,
+          "median": 3.0
+        },
+        "blocks": {
+          "mean": 0.683333,
+          "median": 0.0
+        },
+        "jump_accepted": {
+          "mean": 0.0,
+          "median": 0.0
+        },
+        "jump_mm": {
+          "mean": 0.0,
+          "median": 0.0
+        },
+        "flight_s": {
+          "mean": 0.0,
+          "median": 0.0
+        }
+      }
+    },
+    "both": {
+      "lqr": {
+        "n": 59,
+        "passed": 59,
+        "reasons": {
+          "pass_ok": 59
+        },
+        "elapsed_s": {
+          "mean": 15.822653,
+          "median": 15.8333
+        },
+        "rms_tilt_deg": {
+          "mean": 3.390825,
+          "median": 2.9734
+        },
+        "peak_tilt_deg": {
+          "mean": 13.139986,
+          "median": 11.6903
+        },
+        "path_m": {
+          "mean": 8.513781,
+          "median": 8.7187
+        },
+        "speed_rmse": {
+          "mean": 0.19255,
+          "median": 0.18395
+        },
+        "yaw_rmse": {
+          "mean": 0.370972,
+          "median": 0.33073
+        },
+        "work_j": {
+          "mean": 21.740544,
+          "median": 19.52827
+        },
+        "cot": {
+          "mean": 0.076181,
+          "median": 0.07089
+        },
+        "goals": {
+          "mean": 3.0,
+          "median": 3.0
+        },
+        "blocks": {
+          "mean": 0.067797,
+          "median": 0.0
+        },
+        "jump_accepted": {
+          "mean": 0.0,
+          "median": 0.0
+        },
+        "jump_mm": {
+          "mean": 0.0,
+          "median": 0.0
+        },
+        "flight_s": {
+          "mean": 0.0,
+          "median": 0.0
+        }
+      },
+      "ppo_pd": {
+        "n": 59,
+        "passed": 59,
+        "reasons": {
+          "pass_ok": 59
+        },
+        "elapsed_s": {
+          "mean": 15.011771,
+          "median": 15.1056
+        },
+        "rms_tilt_deg": {
+          "mean": 0.966756,
+          "median": 0.9412
+        },
+        "peak_tilt_deg": {
+          "mean": 2.633,
+          "median": 2.4217
+        },
+        "path_m": {
+          "mean": 8.61621,
+          "median": 8.6863
+        },
+        "speed_rmse": {
+          "mean": 0.172353,
+          "median": 0.17243
+        },
+        "yaw_rmse": {
+          "mean": 0.204285,
+          "median": 0.19916
+        },
+        "work_j": {
+          "mean": 20.027117,
+          "median": 18.92695
+        },
+        "cot": {
+          "mean": 0.068377,
+          "median": 0.06389
+        },
+        "goals": {
+          "mean": 3.0,
+          "median": 3.0
+        },
+        "blocks": {
+          "mean": 0.033898,
+          "median": 0.0
+        },
+        "jump_accepted": {
+          "mean": 0.0,
+          "median": 0.0
+        },
+        "jump_mm": {
+          "mean": 0.0,
+          "median": 0.0
+        },
+        "flight_s": {
+          "mean": 0.0,
+          "median": 0.0
+        }
+      }
+    },
+    "vs": {
+      "lqr": {
+        "pp": 12.5,
+        "lower": 0.0,
+        "upper": 27.5,
+        "p": 0.1875,
+        "wins": 5,
+        "ties": 4,
+        "losses": 1
+      },
+      "prior": {
+        "pp": 7.5,
+        "lower": 2.5,
+        "upper": 12.5,
+        "p": 0.0625,
+        "wins": 5,
+        "ties": 5,
+        "losses": 0
+      }
+    }
+  },
+  "mobile": {
+    "total": {
+      "lqr": {
+        "n": 160,
+        "passed": 81,
+        "reasons": {
+          "pass_ok": 81,
+          "unstable": 23,
+          "fall": 35,
+          "halt": 17,
+          "error": 1,
+          "missed": 1,
+          "timeout": 1,
+          "edge": 1
+        },
+        "elapsed_s": {
+          "mean": 12.768751,
+          "median": 13.04335
+        },
+        "rms_tilt_deg": {
+          "mean": 6.452449,
+          "median": 5.97505
+        },
+        "peak_tilt_deg": {
+          "mean": 27.030078,
+          "median": 19.067
+        },
+        "path_m": {
+          "mean": 6.397038,
+          "median": 6.73995
+        },
+        "speed_rmse": {
+          "mean": 0.291039,
+          "median": 0.209755
+        },
+        "yaw_rmse": {
+          "mean": 0.772482,
+          "median": 0.41236
+        },
+        "work_j": {
+          "mean": 792.428107,
+          "median": 19.96563
+        },
+        "cot": {
+          "mean": 5.074018,
+          "median": 0.07524
+        },
+        "goals": {
+          "mean": 1.7375,
+          "median": 2.0
+        },
+        "blocks": {
+          "mean": 0.5625,
+          "median": 0.0
+        },
+        "jump_accepted": {
+          "mean": 0.0,
+          "median": 0.0
+        },
+        "jump_mm": {
+          "mean": 0.0,
+          "median": 0.0
+        },
+        "flight_s": {
+          "mean": 0.0,
+          "median": 0.0
+        }
+      },
+      "prior": {
+        "n": 160,
+        "passed": 90,
+        "reasons": {
+          "pass_ok": 90,
+          "timeout": 18,
+          "missed": 1,
+          "fall": 42,
+          "unstable": 7,
+          "error": 1,
+          "edge": 1
+        },
+        "elapsed_s": {
+          "mean": 13.857327,
+          "median": 12.94165
+        },
+        "rms_tilt_deg": {
+          "mean": 9.752614,
+          "median": 1.6292
+        },
+        "peak_tilt_deg": {
+          "mean": 25.703053,
+          "median": 4.50325
+        },
+        "path_m": {
+          "mean": 7.460549,
+          "median": 6.9135
+        },
+        "speed_rmse": {
+          "mean": 0.288785,
+          "median": 0.210355
+        },
+        "yaw_rmse": {
+          "mean": 1.179349,
+          "median": 0.27141
+        },
+        "work_j": {
+          "mean": 326.819818,
+          "median": 24.24774
+        },
+        "cot": {
+          "mean": 1.438552,
+          "median": 0.085815
+        },
+        "goals": {
+          "mean": 1.53125,
+          "median": 1.5
+        },
+        "blocks": {
+          "mean": 0.55625,
+          "median": 0.0
+        },
+        "jump_accepted": {
+          "mean": 0.0,
+          "median": 0.0
+        },
+        "jump_mm": {
+          "mean": 0.0,
+          "median": 0.0
+        },
+        "flight_s": {
+          "mean": 0.0,
+          "median": 0.0
+        }
+      },
+      "ppo_pd": {
+        "n": 160,
+        "passed": 103,
+        "reasons": {
+          "pass_ok": 103,
+          "edge": 5,
+          "timeout": 5,
+          "fall": 46,
+          "unstable": 1
+        },
+        "elapsed_s": {
+          "mean": 12.583544,
+          "median": 12.5139
+        },
+        "rms_tilt_deg": {
+          "mean": 7.233029,
+          "median": 1.16505
+        },
+        "peak_tilt_deg": {
+          "mean": 22.658888,
+          "median": 3.39065
+        },
+        "path_m": {
+          "mean": 7.055379,
+          "median": 6.9526
+        },
+        "speed_rmse": {
+          "mean": 0.324947,
+          "median": 0.19791
+        },
+        "yaw_rmse": {
+          "mean": 0.793864,
+          "median": 0.216775
+        },
+        "work_j": {
+          "mean": 168.952251,
+          "median": 20.83792
+        },
+        "cot": {
+          "mean": 0.817258,
+          "median": 0.08122
+        },
+        "goals": {
+          "mean": 1.61875,
+          "median": 2.0
+        },
+        "blocks": {
+          "mean": 0.64375,
+          "median": 0.0
+        },
+        "jump_accepted": {
+          "mean": 0.0,
+          "median": 0.0
+        },
+        "jump_mm": {
+          "mean": 0.0,
+          "median": 0.0
+        },
+        "flight_s": {
+          "mean": 0.0,
+          "median": 0.0
+        }
+      }
+    },
+    "both": {
+      "lqr": {
+        "n": 79,
+        "passed": 79,
+        "reasons": {
+          "pass_ok": 79
+        },
+        "elapsed_s": {
+          "mean": 14.905525,
+          "median": 14.8633
+        },
+        "rms_tilt_deg": {
+          "mean": 3.239104,
+          "median": 2.8488
+        },
+        "peak_tilt_deg": {
+          "mean": 12.256108,
+          "median": 11.113
+        },
+        "path_m": {
+          "mean": 7.564452,
+          "median": 7.8499
+        },
+        "speed_rmse": {
+          "mean": 0.201798,
+          "median": 0.18948
+        },
+        "yaw_rmse": {
+          "mean": 0.38586,
+          "median": 0.35957
+        },
+        "work_j": {
+          "mean": 19.14861,
+          "median": 17.99761
+        },
+        "cot": {
+          "mean": 0.075042,
+          "median": 0.07007
+        },
+        "goals": {
+          "mean": 2.240506,
+          "median": 3.0
+        },
+        "blocks": {
+          "mean": 0.063291,
+          "median": 0.0
+        },
+        "jump_accepted": {
+          "mean": 0.0,
+          "median": 0.0
+        },
+        "jump_mm": {
+          "mean": 0.0,
+          "median": 0.0
+        },
+        "flight_s": {
+          "mean": 0.0,
+          "median": 0.0
+        }
+      },
+      "ppo_pd": {
+        "n": 79,
+        "passed": 79,
+        "reasons": {
+          "pass_ok": 79
+        },
+        "elapsed_s": {
+          "mean": 14.29993,
+          "median": 14.2778
+        },
+        "rms_tilt_deg": {
+          "mean": 1.087815,
+          "median": 0.9706
+        },
+        "peak_tilt_deg": {
+          "mean": 3.047457,
+          "median": 2.6353
+        },
+        "path_m": {
+          "mean": 7.766496,
+          "median": 8.1047
+        },
+        "speed_rmse": {
+          "mean": 0.180356,
+          "median": 0.17758
+        },
+        "yaw_rmse": {
+          "mean": 0.198459,
+          "median": 0.18767
+        },
+        "work_j": {
+          "mean": 18.452508,
+          "median": 18.44747
+        },
+        "cot": {
+          "mean": 0.070561,
+          "median": 0.067
+        },
+        "goals": {
+          "mean": 2.240506,
+          "median": 3.0
+        },
+        "blocks": {
+          "mean": 0.037975,
+          "median": 0.0
+        },
+        "jump_accepted": {
+          "mean": 0.0,
+          "median": 0.0
+        },
+        "jump_mm": {
+          "mean": 0.0,
+          "median": 0.0
+        },
+        "flight_s": {
+          "mean": 0.0,
+          "median": 0.0
+        }
+      }
+    },
+    "vs": {
+      "lqr": {
+        "pp": 13.75,
+        "lower": 2.5,
+        "upper": 28.125,
+        "p": 0.046875,
+        "wins": 7,
+        "ties": 2,
+        "losses": 1
+      },
+      "prior": {
+        "pp": 8.125,
+        "lower": 3.75,
+        "upper": 13.125,
+        "p": 0.03125,
+        "wins": 6,
+        "ties": 4,
+        "losses": 0
+      }
+    }
+  },
+  "all": {
+    "total": {
+      "lqr": {
+        "n": 260,
+        "passed": 173,
+        "reasons": {
+          "pass_ok": 173,
+          "unstable": 30,
+          "fall": 35,
+          "halt": 17,
+          "error": 1,
+          "missed": 1,
+          "timeout": 1,
+          "low": 1,
+          "edge": 1
+        },
+        "elapsed_s": {
+          "mean": 9.703847,
+          "median": 8.37665
+        },
+        "rms_tilt_deg": {
+          "mean": 4.884681,
+          "median": 3.99415
+        },
+        "peak_tilt_deg": {
+          "mean": 18.969988,
+          "median": 11.65495
+        },
+        "path_m": {
+          "mean": 4.144172,
+          "median": 3.73
+        },
+        "speed_rmse": {
+          "mean": 0.217091,
+          "median": 0.191395
+        },
+        "yaw_rmse": {
+          "mean": 0.49705,
+          "median": 0.313925
+        },
+        "work_j": {
+          "mean": 516.878694,
+          "median": 13.61495
+        },
+        "cot": {
+          "mean": 5.504168,
+          "median": 0.07989
+        },
+        "goals": {
+          "mean": 1.069231,
+          "median": 0.0
+        },
+        "blocks": {
+          "mean": 0.357692,
+          "median": 0.0
+        },
+        "jump_accepted": {
+          "mean": 0.146154,
+          "median": 0.0
+        },
+        "jump_mm": {
+          "mean": 15.415504,
+          "median": 0.0
+        },
+        "flight_s": {
+          "mean": 0.026757,
+          "median": 0.0
+        },
+        "recovery_s": {
+          "mean": 0.479507,
+          "median": 0.42
+        }
+      },
+      "prior": {
+        "n": 260,
+        "passed": 163,
+        "reasons": {
+          "pass_ok": 163,
+          "timeout": 18,
+          "missed": 1,
+          "fall": 48,
+          "unstable": 28,
+          "error": 1,
+          "edge": 1
+        },
+        "elapsed_s": {
+          "mean": 10.338697,
+          "median": 9.3111
+        },
+        "rms_tilt_deg": {
+          "mean": 8.12758,
+          "median": 1.4085
+        },
+        "peak_tilt_deg": {
+          "mean": 21.75894,
+          "median": 4.3039
+        },
+        "path_m": {
+          "mean": 4.830271,
+          "median": 4.60525
+        },
+        "speed_rmse": {
+          "mean": 0.21956,
+          "median": 0.1897
+        },
+        "yaw_rmse": {
+          "mean": 1.150813,
+          "median": 0.21384
+        },
+        "work_j": {
+          "mean": 214.037362,
+          "median": 19.23423
+        },
+        "cot": {
+          "mean": 1.500918,
+          "median": 0.29332
+        },
+        "goals": {
+          "mean": 0.942308,
+          "median": 0.0
+        },
+        "blocks": {
+          "mean": 0.365385,
+          "median": 0.0
+        },
+        "jump_accepted": {
+          "mean": 0.153846,
+          "median": 0.0
+        },
+        "jump_mm": {
+          "mean": 18.942392,
+          "median": 0.0
+        },
+        "flight_s": {
+          "mean": 0.030768,
+          "median": 0.0
+        },
+        "recovery_s": {
+          "mean": 0.384325,
+          "median": 0.2944
+        }
+      },
+      "ppo_pd": {
+        "n": 260,
+        "passed": 176,
+        "reasons": {
+          "pass_ok": 176,
+          "edge": 5,
+          "unstable": 22,
+          "fall": 52,
+          "timeout": 5
+        },
+        "elapsed_s": {
+          "mean": 9.55483,
+          "median": 8.225
+        },
+        "rms_tilt_deg": {
+          "mean": 6.577067,
+          "median": 1.1194
+        },
+        "peak_tilt_deg": {
+          "mean": 19.885608,
+          "median": 3.83165
+        },
+        "path_m": {
+          "mean": 4.580935,
+          "median": 4.78355
+        },
+        "speed_rmse": {
+          "mean": 0.241813,
+          "median": 0.18595
+        },
+        "yaw_rmse": {
+          "mean": 0.913591,
+          "median": 0.19896
+        },
+        "work_j": {
+          "mean": 116.88809,
+          "median": 18.572855
+        },
+        "cot": {
+          "mean": 0.985856,
+          "median": 0.09215
+        },
+        "goals": {
+          "mean": 0.996154,
+          "median": 0.0
+        },
+        "blocks": {
+          "mean": 0.419231,
+          "median": 0.0
+        },
+        "jump_accepted": {
+          "mean": 0.153846,
+          "median": 0.0
+        },
+        "jump_mm": {
+          "mean": 18.942392,
+          "median": 0.0
+        },
+        "flight_s": {
+          "mean": 0.030768,
+          "median": 0.0
+        },
+        "recovery_s": {
+          "mean": 0.384325,
+          "median": 0.2944
+        }
+      }
+    },
+    "both": {
+      "lqr": {
+        "n": 151,
+        "passed": 151,
+        "reasons": {
+          "pass_ok": 151
+        },
+        "elapsed_s": {
+          "mean": 10.003553,
+          "median": 12.2
+        },
+        "rms_tilt_deg": {
+          "mean": 2.554346,
+          "median": 1.808
+        },
+        "peak_tilt_deg": {
+          "mean": 8.454976,
+          "median": 6.5763
+        },
+        "path_m": {
+          "mean": 4.04957,
+          "median": 4.4054
+        },
+        "speed_rmse": {
+          "mean": 0.129491,
+          "median": 0.16832
+        },
+        "yaw_rmse": {
+          "mean": 0.2139,
+          "median": 0.25216
+        },
+        "work_j": {
+          "mean": 10.608244,
+          "median": 9.08206
+        },
+        "cot": {
+          "mean": 0.079614,
+          "median": 0.071355
+        },
+        "goals": {
+          "mean": 1.172185,
+          "median": 0.0
+        },
+        "blocks": {
+          "mean": 0.033113,
+          "median": 0.0
+        },
+        "jump_accepted": {
+          "mean": 0.07947,
+          "median": 0.0
+        },
+        "jump_mm": {
+          "mean": 8.637576,
+          "median": 0.0
+        },
+        "flight_s": {
+          "mean": 0.015033,
+          "median": 0.0
+        },
+        "recovery_s": {
+          "mean": 0.479507,
+          "median": 0.42
+        }
+      },
+      "ppo_pd": {
+        "n": 151,
+        "passed": 151,
+        "reasons": {
+          "pass_ok": 151
+        },
+        "elapsed_s": {
+          "mean": 9.686719,
+          "median": 12.2
+        },
+        "rms_tilt_deg": {
+          "mean": 0.981846,
+          "median": 0.9162
+        },
+        "peak_tilt_deg": {
+          "mean": 3.361251,
+          "median": 2.7026
+        },
+        "path_m": {
+          "mean": 4.15235,
+          "median": 4.7974
+        },
+        "speed_rmse": {
+          "mean": 0.121003,
+          "median": 0.14999
+        },
+        "yaw_rmse": {
+          "mean": 0.124974,
+          "median": 0.16111
+        },
+        "work_j": {
+          "mean": 10.579948,
+          "median": 11.65922
+        },
+        "cot": {
+          "mean": 0.081567,
+          "median": 0.067815
+        },
+        "goals": {
+          "mean": 1.172185,
+          "median": 0.0
+        },
+        "blocks": {
+          "mean": 0.019868,
+          "median": 0.0
+        },
+        "jump_accepted": {
+          "mean": 0.07947,
+          "median": 0.0
+        },
+        "jump_mm": {
+          "mean": 10.264364,
+          "median": 0.0
+        },
+        "flight_s": {
+          "mean": 0.016299,
+          "median": 0.0
+        },
+        "recovery_s": {
+          "mean": 0.384325,
+          "median": 0.2944
+        }
+      }
+    },
+    "vs": {
+      "lqr": {
+        "pp": 1.154,
+        "lower": -6.154,
+        "upper": 9.615,
+        "p": 0.859375,
+        "wins": 3,
+        "ties": 2,
+        "losses": 5
+      },
+      "prior": {
+        "pp": 5.0,
+        "lower": 2.308,
+        "upper": 8.077,
+        "p": 0.03125,
+        "wins": 6,
+        "ties": 4,
+        "losses": 0
+      }
+    }
+  },
+  "square": {
+    "total": {
+      "lqr": {
+        "n": 60,
+        "passed": 21,
+        "reasons": {
+          "pass_ok": 21,
+          "edge": 1,
+          "unstable": 6,
+          "fall": 22,
+          "missed": 2,
+          "halt": 8
+        },
+        "elapsed_s": {
+          "mean": 19.992445,
+          "median": 20.6983
+        },
+        "rms_tilt_deg": {
+          "mean": 6.691165,
+          "median": 7.0222
+        },
+        "peak_tilt_deg": {
+          "mean": 36.484505,
+          "median": 30.3346
+        },
+        "path_m": {
+          "mean": 10.938482,
+          "median": 10.27865
+        },
+        "speed_rmse": {
+          "mean": 0.320607,
+          "median": 0.253275
+        },
+        "yaw_rmse": {
+          "mean": 0.766455,
+          "median": 0.61151
+        },
+        "work_j": {
+          "mean": 945.895046,
+          "median": 55.895505
+        },
+        "cot": {
+          "mean": 3.358327,
+          "median": 0.104735
+        },
+        "goals": {
+          "mean": 2.583333,
+          "median": 3.0
+        },
+        "blocks": {
+          "mean": 0.7,
+          "median": 0.0
+        },
+        "jump_accepted": {
+          "mean": 0.0,
+          "median": 0.0
+        },
+        "jump_mm": {
+          "mean": 0.0,
+          "median": 0.0
+        },
+        "flight_s": {
+          "mean": 0.0,
+          "median": 0.0
+        }
+      },
+      "prior": {
+        "n": 60,
+        "passed": 27,
+        "reasons": {
+          "pass_ok": 27,
+          "edge": 2,
+          "unstable": 2,
+          "timeout": 12,
+          "fall": 17
+        },
+        "elapsed_s": {
+          "mean": 24.644912,
+          "median": 25.9028
+        },
+        "rms_tilt_deg": {
+          "mean": 10.962883,
+          "median": 7.3059
+        },
+        "peak_tilt_deg": {
+          "mean": 29.007063,
+          "median": 31.5187
+        },
+        "path_m": {
+          "mean": 14.717683,
+          "median": 15.2103
+        },
+        "speed_rmse": {
+          "mean": 0.28499,
+          "median": 0.18876
+        },
+        "yaw_rmse": {
+          "mean": 1.434719,
+          "median": 0.764285
+        },
+        "work_j": {
+          "mean": 645.028605,
+          "median": 65.72959
+        },
+        "cot": {
+          "mean": 1.138805,
+          "median": 0.183265
+        },
+        "goals": {
+          "mean": 2.516667,
+          "median": 3.0
+        },
+        "blocks": {
+          "mean": 0.583333,
+          "median": 0.0
+        },
+        "jump_accepted": {
+          "mean": 0.0,
+          "median": 0.0
+        },
+        "jump_mm": {
+          "mean": 0.0,
+          "median": 0.0
+        },
+        "flight_s": {
+          "mean": 0.0,
+          "median": 0.0
+        }
+      },
+      "ppo_pd": {
+        "n": 60,
+        "passed": 30,
+        "reasons": {
+          "pass_ok": 30,
+          "edge": 3,
+          "fall": 22,
+          "timeout": 4,
+          "unstable": 1
+        },
+        "elapsed_s": {
+          "mean": 21.32333,
+          "median": 21.72775
+        },
+        "rms_tilt_deg": {
+          "mean": 8.22895,
+          "median": 1.75865
+        },
+        "peak_tilt_deg": {
+          "mean": 28.778985,
+          "median": 18.0221
+        },
+        "path_m": {
+          "mean": 12.238933,
+          "median": 11.639
+        },
+        "speed_rmse": {
+          "mean": 0.335102,
+          "median": 0.190405
+        },
+        "yaw_rmse": {
+          "mean": 0.934162,
+          "median": 0.383335
+        },
+        "work_j": {
+          "mean": 284.47724,
+          "median": 55.50968
+        },
+        "cot": {
+          "mean": 1.160546,
+          "median": 0.096635
+        },
+        "goals": {
+          "mean": 2.65,
+          "median": 4.0
+        },
+        "blocks": {
+          "mean": 0.75,
+          "median": 0.0
+        },
+        "jump_accepted": {
+          "mean": 0.0,
+          "median": 0.0
+        },
+        "jump_mm": {
+          "mean": 0.0,
+          "median": 0.0
+        },
+        "flight_s": {
+          "mean": 0.0,
+          "median": 0.0
+        }
+      }
+    },
+    "both": {
+      "lqr": {
+        "n": 16,
+        "passed": 16,
+        "reasons": {
+          "pass_ok": 16
+        },
+        "elapsed_s": {
+          "mean": 26.906256,
+          "median": 25.98
+        },
+        "rms_tilt_deg": {
+          "mean": 3.735994,
+          "median": 3.13325
+        },
+        "peak_tilt_deg": {
+          "mean": 17.452237,
+          "median": 17.2745
+        },
+        "path_m": {
+          "mean": 15.3572,
+          "median": 15.49035
+        },
+        "speed_rmse": {
+          "mean": 0.170988,
+          "median": 0.163495
+        },
+        "yaw_rmse": {
+          "mean": 0.383379,
+          "median": 0.330085
+        },
+        "work_j": {
+          "mean": 39.557018,
+          "median": 31.225645
+        },
+        "cot": {
+          "mean": 0.075527,
+          "median": 0.06777
+        },
+        "goals": {
+          "mean": 4.0,
+          "median": 4.0
+        },
+        "blocks": {
+          "mean": 0.0,
+          "median": 0.0
+        },
+        "jump_accepted": {
+          "mean": 0.0,
+          "median": 0.0
+        },
+        "jump_mm": {
+          "mean": 0.0,
+          "median": 0.0
+        },
+        "flight_s": {
+          "mean": 0.0,
+          "median": 0.0
+        }
+      },
+      "ppo_pd": {
+        "n": 16,
+        "passed": 16,
+        "reasons": {
+          "pass_ok": 16
+        },
+        "elapsed_s": {
+          "mean": 25.697569,
+          "median": 25.1389
+        },
+        "rms_tilt_deg": {
+          "mean": 0.915212,
+          "median": 0.9216
+        },
+        "peak_tilt_deg": {
+          "mean": 2.574787,
+          "median": 2.4723
+        },
+        "path_m": {
+          "mean": 15.517094,
+          "median": 15.4529
+        },
+        "speed_rmse": {
+          "mean": 0.154079,
+          "median": 0.151015
+        },
+        "yaw_rmse": {
+          "mean": 0.218103,
+          "median": 0.21399
+        },
+        "work_j": {
+          "mean": 37.040979,
+          "median": 33.96653
+        },
+        "cot": {
+          "mean": 0.07034,
+          "median": 0.06489
+        },
+        "goals": {
+          "mean": 4.0,
+          "median": 4.0
+        },
+        "blocks": {
+          "mean": 0.0,
+          "median": 0.0
+        },
+        "jump_accepted": {
+          "mean": 0.0,
+          "median": 0.0
+        },
+        "jump_mm": {
+          "mean": 0.0,
+          "median": 0.0
+        },
+        "flight_s": {
+          "mean": 0.0,
+          "median": 0.0
+        }
+      }
+    },
+    "vs": {
+      "lqr": {
+        "pp": 15.0,
+        "lower": 1.667,
+        "upper": 30.0,
+        "p": 0.1328125,
+        "wins": 6,
+        "ties": 2,
+        "losses": 2
+      },
+      "prior": {
+        "pp": 5.0,
+        "lower": -1.667,
+        "upper": 13.333,
+        "p": 0.5,
+        "wins": 3,
+        "ties": 6,
+        "losses": 1
+      }
+    }
+  },
+  "jump_detail": {
+    "lqr": {
+      "accepted": 38,
+      "qualified": 37,
+      "by_speed": [
+        10,
+        9,
+        7,
+        6
+      ]
+    },
+    "prior": {
+      "accepted": 40,
+      "qualified": 40,
+      "by_speed": [
+        7,
+        3,
+        1,
+        2
+      ]
+    },
+    "ppo_pd": {
+      "accepted": 40,
+      "qualified": 40,
+      "by_speed": [
+        7,
+        3,
+        1,
+        2
+      ]
+    }
+  },
+  "development": {
+    "turn": 39,
+    "actor_150": 35,
+    "actor_300": 44,
+    "actor_400": 40,
+    "actor_250": 42,
+    "actor_350": 41,
+    "actor_450": 42,
+    "actor_500": 42,
+    "actor_50": 40,
+    "actor_100": 38,
+    "actor_200": 41,
+    "actor_550": 42
+  },
+  "curbs": {
+    "lqr": 60,
+    "ppo_pd": 60
+  }
+}

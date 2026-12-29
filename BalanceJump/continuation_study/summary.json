@@ -1,0 +1,1804 @@
+{
+  "all": {
+    "lqr": {
+      "n": 1440,
+      "passed": 775,
+      "falls": 191,
+      "reasons": {
+        "pass_ok": 775,
+        "missed": 3,
+        "unstable": 127,
+        "fall": 191,
+        "halt": 233,
+        "edge": 91,
+        "timeout": 14,
+        "error": 2,
+        "low": 4
+      },
+      "rms_tilt_deg": 5.79557,
+      "peak_tilt_deg": 25.37754,
+      "speed_rmse": 0.30955,
+      "yaw_rmse": 0.56353,
+      "work_j": 400.32594,
+      "jump_mm": 8.47512
+    },
+    "v1": {
+      "n": 1440,
+      "passed": 926,
+      "falls": 205,
+      "reasons": {
+        "pass_ok": 926,
+        "unstable": 88,
+        "edge": 167,
+        "fall": 205,
+        "timeout": 46,
+        "missed": 8
+      },
+      "rms_tilt_deg": 4.99125,
+      "peak_tilt_deg": 17.76711,
+      "speed_rmse": 0.26971,
+      "yaw_rmse": 0.51799,
+      "work_j": 94.75773,
+      "jump_mm": 10.28549
+    },
+    "trained": {
+      "n": 1440,
+      "passed": 959,
+      "falls": 177,
+      "reasons": {
+        "pass_ok": 959,
+        "unstable": 106,
+        "edge": 148,
+        "fall": 177,
+        "error": 2,
+        "timeout": 42,
+        "missed": 6
+      },
+      "rms_tilt_deg": 4.64107,
+      "peak_tilt_deg": 16.61754,
+      "speed_rmse": 0.28219,
+      "yaw_rmse": 0.51237,
+      "work_j": 96.53531,
+      "jump_mm": 10.24011
+    },
+    "vs_lqr": {
+      "passed": {
+        "delta": 12.7778,
+        "interval": [
+          9.5816,
+          16.1806
+        ],
+        "positive": 308,
+        "negative": 124
+      },
+      "falls": {
+        "delta": -0.9722,
+        "interval": [
+          -3.0556,
+          1.1111
+        ],
+        "positive": 92,
+        "negative": 106
+      },
+      "rms_tilt_deg": {
+        "delta": -1.1545,
+        "interval": [
+          -1.7361,
+          -0.5368
+        ],
+        "positive": 436,
+        "negative": 1004
+      },
+      "shared_pass_n": 441,
+      "cot_lqr": 0.14863,
+      "cot_trained": 0.09084
+    },
+    "vs_v1": {
+      "passed": {
+        "delta": 2.2917,
+        "interval": [
+          0.9028,
+          3.5434
+        ],
+        "positive": 60,
+        "negative": 27
+      },
+      "falls": {
+        "delta": -1.9444,
+        "interval": [
+          -3.5417,
+          -0.2778
+        ],
+        "positive": 40,
+        "negative": 68
+      },
+      "rms_tilt_deg": {
+        "delta": -0.3502,
+        "interval": [
+          -0.5362,
+          -0.1365
+        ],
+        "positive": 231,
+        "negative": 301
+      },
+      "shared_pass_n": 689,
+      "cot_v1": 0.10166,
+      "cot_trained": 0.1047
+    }
+  },
+  "target": {
+    "lqr": {
+      "n": 600,
+      "passed": 272,
+      "falls": 25,
+      "reasons": {
+        "pass_ok": 272,
+        "unstable": 27,
+        "edge": 86,
+        "halt": 176,
+        "fall": 25,
+        "timeout": 10,
+        "low": 4
+      },
+      "rms_tilt_deg": 5.93756,
+      "peak_tilt_deg": 27.27212,
+      "speed_rmse": 0.41546,
+      "yaw_rmse": 0.50428,
+      "work_j": 68.55145,
+      "jump_mm": 20.34029
+    },
+    "v1": {
+      "n": 600,
+      "passed": 342,
+      "falls": 45,
+      "reasons": {
+        "pass_ok": 342,
+        "edge": 150,
+        "unstable": 58,
+        "fall": 45,
+        "timeout": 5
+      },
+      "rms_tilt_deg": 5.4034,
+      "peak_tilt_deg": 18.3639,
+      "speed_rmse": 0.34383,
+      "yaw_rmse": 0.54852,
+      "work_j": 44.14004,
+      "jump_mm": 24.68518
+    },
+    "trained": {
+      "n": 600,
+      "passed": 372,
+      "falls": 20,
+      "reasons": {
+        "pass_ok": 372,
+        "unstable": 75,
+        "edge": 129,
+        "fall": 20,
+        "timeout": 4
+      },
+      "rms_tilt_deg": 4.58077,
+      "peak_tilt_deg": 15.47454,
+      "speed_rmse": 0.3644,
+      "yaw_rmse": 0.52469,
+      "work_j": 42.10405,
+      "jump_mm": 24.57625
+    },
+    "vs_lqr": {
+      "passed": {
+        "delta": 16.6667,
+        "interval": [
+          13.1667,
+          20.1667
+        ],
+        "positive": 172,
+        "negative": 72
+      },
+      "falls": {
+        "delta": -0.8333,
+        "interval": [
+          -2.8333,
+          1.1667
+        ],
+        "positive": 17,
+        "negative": 22
+      },
+      "rms_tilt_deg": {
+        "delta": -1.3568,
+        "interval": [
+          -1.7724,
+          -0.9358
+        ],
+        "positive": 176,
+        "negative": 424
+      },
+      "shared_pass_n": 170,
+      "cot_lqr": 0.21886,
+      "cot_trained": 0.12587
+    },
+    "vs_v1": {
+      "passed": {
+        "delta": 5.0,
+        "interval": [
+          1.8333,
+          7.8333
+        ],
+        "positive": 56,
+        "negative": 26
+      },
+      "falls": {
+        "delta": -4.1667,
+        "interval": [
+          -6.0,
+          -2.3333
+        ],
+        "positive": 12,
+        "negative": 37
+      },
+      "rms_tilt_deg": {
+        "delta": -0.8226,
+        "interval": [
+          -1.0892,
+          -0.5342
+        ],
+        "positive": 162,
+        "negative": 214
+      },
+      "shared_pass_n": 286,
+      "cot_v1": 0.14682,
+      "cot_trained": 0.15396
+    }
+  },
+  "mobile": {
+    "lqr": {
+      "n": 660,
+      "passed": 323,
+      "falls": 166,
+      "reasons": {
+        "pass_ok": 323,
+        "missed": 3,
+        "fall": 166,
+        "halt": 57,
+        "unstable": 100,
+        "edge": 5,
+        "error": 2,
+        "timeout": 4
+      },
+      "rms_tilt_deg": 6.726,
+      "peak_tilt_deg": 29.39497,
+      "speed_rmse": 0.28781,
+      "yaw_rmse": 0.76679,
+      "work_j": 811.05794,
+      "jump_mm": 0.0
+    },
+    "v1": {
+      "n": 660,
+      "passed": 404,
+      "falls": 160,
+      "reasons": {
+        "pass_ok": 404,
+        "unstable": 30,
+        "fall": 160,
+        "timeout": 41,
+        "edge": 17,
+        "missed": 8
+      },
+      "rms_tilt_deg": 5.77181,
+      "peak_tilt_deg": 21.17452,
+      "speed_rmse": 0.26473,
+      "yaw_rmse": 0.62688,
+      "work_j": 166.57695,
+      "jump_mm": 0.0
+    },
+    "trained": {
+      "n": 660,
+      "passed": 407,
+      "falls": 157,
+      "reasons": {
+        "pass_ok": 407,
+        "unstable": 31,
+        "error": 2,
+        "fall": 157,
+        "edge": 19,
+        "timeout": 38,
+        "missed": 6
+      },
+      "rms_tilt_deg": 5.75561,
+      "peak_tilt_deg": 21.29305,
+      "speed_rmse": 0.27327,
+      "yaw_rmse": 0.63627,
+      "work_j": 172.30622,
+      "jump_mm": 0.0
+    },
+    "vs_lqr": {
+      "passed": {
+        "delta": 12.7273,
+        "interval": [
+          6.3636,
+          19.2424
+        ],
+        "positive": 136,
+        "negative": 52
+      },
+      "falls": {
+        "delta": -1.3636,
+        "interval": [
+          -6.0606,
+          3.3333
+        ],
+        "positive": 75,
+        "negative": 84
+      },
+      "rms_tilt_deg": {
+        "delta": -0.9704,
+        "interval": [
+          -2.163,
+          0.3186
+        ],
+        "positive": 170,
+        "negative": 490
+      },
+      "shared_pass_n": 271,
+      "cot_lqr": 0.10457,
+      "cot_trained": 0.06886
+    },
+    "vs_v1": {
+      "passed": {
+        "delta": 0.4545,
+        "interval": [
+          -0.1515,
+          1.3636
+        ],
+        "positive": 4,
+        "negative": 1
+      },
+      "falls": {
+        "delta": -0.4545,
+        "interval": [
+          -3.3333,
+          2.4242
+        ],
+        "positive": 28,
+        "negative": 31
+      },
+      "rms_tilt_deg": {
+        "delta": -0.0162,
+        "interval": [
+          -0.3218,
+          0.3473
+        ],
+        "positive": 69,
+        "negative": 87
+      },
+      "shared_pass_n": 403,
+      "cot_v1": 0.06962,
+      "cot_trained": 0.06975
+    }
+  },
+  "route": {
+    "lqr": {
+      "n": 180,
+      "passed": 91,
+      "falls": 41,
+      "reasons": {
+        "pass_ok": 91,
+        "unstable": 29,
+        "fall": 41,
+        "halt": 15,
+        "missed": 1,
+        "timeout": 1,
+        "edge": 2
+      },
+      "rms_tilt_deg": 7.1237,
+      "peak_tilt_deg": 28.92443,
+      "speed_rmse": 0.28977,
+      "yaw_rmse": 0.75701,
+      "work_j": 1059.56606,
+      "jump_mm": 0.0
+    },
+    "v1": {
+      "n": 180,
+      "passed": 111,
+      "falls": 41,
+      "reasons": {
+        "pass_ok": 111,
+        "unstable": 9,
+        "fall": 41,
+        "timeout": 11,
+        "missed": 3,
+        "edge": 5
+      },
+      "rms_tilt_deg": 5.62408,
+      "peak_tilt_deg": 20.44949,
+      "speed_rmse": 0.25777,
+      "yaw_rmse": 0.60181,
+      "work_j": 137.49579,
+      "jump_mm": 0.0
+    },
+    "trained": {
+      "n": 180,
+      "passed": 111,
+      "falls": 36,
+      "reasons": {
+        "pass_ok": 111,
+        "unstable": 11,
+        "edge": 5,
+        "fall": 36,
+        "timeout": 15,
+        "missed": 2
+      },
+      "rms_tilt_deg": 5.49122,
+      "peak_tilt_deg": 19.7914,
+      "speed_rmse": 0.26239,
+      "yaw_rmse": 0.64208,
+      "work_j": 168.75444,
+      "jump_mm": 0.0
+    },
+    "vs_lqr": {
+      "passed": {
+        "delta": 11.1111,
+        "interval": [
+          3.3333,
+          18.8889
+        ],
+        "positive": 36,
+        "negative": 16
+      },
+      "falls": {
+        "delta": -2.7778,
+        "interval": [
+          -10.0,
+          4.4444
+        ],
+        "positive": 23,
+        "negative": 28
+      },
+      "rms_tilt_deg": {
+        "delta": -1.6325,
+        "interval": [
+          -2.9315,
+          -0.3266
+        ],
+        "positive": 41,
+        "negative": 139
+      },
+      "shared_pass_n": 75,
+      "cot_lqr": 0.09732,
+      "cot_trained": 0.06709
+    },
+    "vs_v1": {
+      "passed": {
+        "delta": 0.0,
+        "interval": [
+          -1.6667,
+          1.6667
+        ],
+        "positive": 1,
+        "negative": 1
+      },
+      "falls": {
+        "delta": -2.7778,
+        "interval": [
+          -8.3333,
+          2.2222
+        ],
+        "positive": 6,
+        "negative": 11
+      },
+      "rms_tilt_deg": {
+        "delta": -0.1329,
+        "interval": [
+          -0.6348,
+          0.3482
+        ],
+        "positive": 20,
+        "negative": 24
+      },
+      "shared_pass_n": 110,
+      "cot_v1": 0.06877,
+      "cot_trained": 0.06895
+    }
+  },
+  "wind": {
+    "lqr": {
+      "n": 180,
+      "passed": 88,
+      "falls": 45,
+      "reasons": {
+        "pass_ok": 88,
+        "missed": 2,
+        "unstable": 30,
+        "fall": 45,
+        "halt": 13,
+        "edge": 1,
+        "timeout": 1
+      },
+      "rms_tilt_deg": 7.13202,
+      "peak_tilt_deg": 29.46937,
+      "speed_rmse": 0.28547,
+      "yaw_rmse": 0.74711,
+      "work_j": 579.77259,
+      "jump_mm": 0.0
+    },
+    "v1": {
+      "n": 180,
+      "passed": 111,
+      "falls": 36,
+      "reasons": {
+        "pass_ok": 111,
+        "unstable": 8,
+        "edge": 5,
+        "fall": 36,
+        "timeout": 19,
+        "missed": 1
+      },
+      "rms_tilt_deg": 5.8327,
+      "peak_tilt_deg": 19.66796,
+      "speed_rmse": 0.26269,
+      "yaw_rmse": 0.66785,
+      "work_j": 204.93952,
+      "jump_mm": 0.0
+    },
+    "trained": {
+      "n": 180,
+      "passed": 113,
+      "falls": 42,
+      "reasons": {
+        "pass_ok": 113,
+        "unstable": 8,
+        "timeout": 14,
+        "fall": 42,
+        "edge": 2,
+        "missed": 1
+      },
+      "rms_tilt_deg": 5.87089,
+      "peak_tilt_deg": 20.78279,
+      "speed_rmse": 0.26258,
+      "yaw_rmse": 0.64326,
+      "work_j": 177.73347,
+      "jump_mm": 0.0
+    },
+    "vs_lqr": {
+      "passed": {
+        "delta": 13.8889,
+        "interval": [
+          3.8889,
+          25.0
+        ],
+        "positive": 41,
+        "negative": 16
+      },
+      "falls": {
+        "delta": -1.6667,
+        "interval": [
+          -8.8889,
+          5.5556
+        ],
+        "positive": 21,
+        "negative": 24
+      },
+      "rms_tilt_deg": {
+        "delta": -1.2611,
+        "interval": [
+          -2.9547,
+          0.7412
+        ],
+        "positive": 45,
+        "negative": 135
+      },
+      "shared_pass_n": 72,
+      "cot_lqr": 0.08054,
+      "cot_trained": 0.06724
+    },
+    "vs_v1": {
+      "passed": {
+        "delta": 1.1111,
+        "interval": [
+          0.0,
+          2.7778
+        ],
+        "positive": 2,
+        "negative": 0
+      },
+      "falls": {
+        "delta": 3.3333,
+        "interval": [
+          0.5556,
+          6.6667
+        ],
+        "positive": 8,
+        "negative": 2
+      },
+      "rms_tilt_deg": {
+        "delta": 0.0382,
+        "interval": [
+          -0.3769,
+          0.4773
+        ],
+        "positive": 16,
+        "negative": 23
+      },
+      "shared_pass_n": 111,
+      "cot_v1": 0.06868,
+      "cot_trained": 0.06868
+    }
+  },
+  "track": {
+    "lqr": {
+      "n": 120,
+      "passed": 73,
+      "falls": 20,
+      "reasons": {
+        "pass_ok": 73,
+        "unstable": 17,
+        "halt": 8,
+        "error": 2,
+        "fall": 20
+      },
+      "rms_tilt_deg": 5.32532,
+      "peak_tilt_deg": 23.43322,
+      "speed_rmse": 0.30356,
+      "yaw_rmse": 0.81158,
+      "work_j": 452.76356,
+      "jump_mm": 0.0
+    },
+    "v1": {
+      "n": 120,
+      "passed": 83,
+      "falls": 25,
+      "reasons": {
+        "pass_ok": 83,
+        "fall": 25,
+        "edge": 3,
+        "unstable": 9
+      },
+      "rms_tilt_deg": 6.12053,
+      "peak_tilt_deg": 18.89606,
+      "speed_rmse": 0.31226,
+      "yaw_rmse": 0.52625,
+      "work_j": 107.82047,
+      "jump_mm": 0.0
+    },
+    "trained": {
+      "n": 120,
+      "passed": 84,
+      "falls": 22,
+      "reasons": {
+        "pass_ok": 84,
+        "error": 2,
+        "fall": 22,
+        "unstable": 8,
+        "edge": 4
+      },
+      "rms_tilt_deg": 6.0574,
+      "peak_tilt_deg": 18.333,
+      "speed_rmse": 0.32484,
+      "yaw_rmse": 0.55718,
+      "work_j": 109.47272,
+      "jump_mm": 0.0
+    },
+    "vs_lqr": {
+      "passed": {
+        "delta": 9.1667,
+        "interval": [
+          0.8333,
+          16.6667
+        ],
+        "positive": 16,
+        "negative": 5
+      },
+      "falls": {
+        "delta": 1.6667,
+        "interval": [
+          -5.8333,
+          10.0
+        ],
+        "positive": 10,
+        "negative": 8
+      },
+      "rms_tilt_deg": {
+        "delta": 0.7321,
+        "interval": [
+          -0.9348,
+          2.5743
+        ],
+        "positive": 40,
+        "negative": 80
+      },
+      "shared_pass_n": 68,
+      "cot_lqr": 0.15583,
+      "cot_trained": 0.07554
+    },
+    "vs_v1": {
+      "passed": {
+        "delta": 0.8333,
+        "interval": [
+          0.0,
+          2.5
+        ],
+        "positive": 1,
+        "negative": 0
+      },
+      "falls": {
+        "delta": -2.5,
+        "interval": [
+          -9.1667,
+          4.1667
+        ],
+        "positive": 5,
+        "negative": 8
+      },
+      "rms_tilt_deg": {
+        "delta": -0.0631,
+        "interval": [
+          -0.9726,
+          0.8808
+        ],
+        "positive": 7,
+        "negative": 14
+      },
+      "shared_pass_n": 83,
+      "cot_v1": 0.07457,
+      "cot_trained": 0.07497
+    }
+  },
+  "push": {
+    "lqr": {
+      "n": 180,
+      "passed": 180,
+      "falls": 0,
+      "reasons": {
+        "pass_ok": 180
+      },
+      "rms_tilt_deg": 1.91074,
+      "peak_tilt_deg": 4.33167,
+      "speed_rmse": 0.03622,
+      "yaw_rmse": 0.01574,
+      "work_j": 0.22356,
+      "jump_mm": 0.0
+    },
+    "v1": {
+      "n": 180,
+      "passed": 180,
+      "falls": 0,
+      "reasons": {
+        "pass_ok": 180
+      },
+      "rms_tilt_deg": 0.75539,
+      "peak_tilt_deg": 3.28402,
+      "speed_rmse": 0.04088,
+      "yaw_rmse": 0.01701,
+      "work_j": 0.14621,
+      "jump_mm": 0.0
+    },
+    "trained": {
+      "n": 180,
+      "passed": 180,
+      "falls": 0,
+      "reasons": {
+        "pass_ok": 180
+      },
+      "rms_tilt_deg": 0.75539,
+      "peak_tilt_deg": 3.28402,
+      "speed_rmse": 0.04088,
+      "yaw_rmse": 0.01701,
+      "work_j": 0.14621,
+      "jump_mm": 0.0
+    },
+    "vs_lqr": {
+      "passed": {
+        "delta": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "positive": 0,
+        "negative": 0
+      },
+      "falls": {
+        "delta": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "positive": 0,
+        "negative": 0
+      },
+      "rms_tilt_deg": {
+        "delta": -1.1554,
+        "interval": [
+          -1.1906,
+          -1.1247
+        ],
+        "positive": 90,
+        "negative": 90
+      },
+      "shared_pass_n": 0
+    },
+    "vs_v1": {
+      "passed": {
+        "delta": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "positive": 0,
+        "negative": 0
+      },
+      "falls": {
+        "delta": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "positive": 0,
+        "negative": 0
+      },
+      "rms_tilt_deg": {
+        "delta": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "positive": 0,
+        "negative": 0
+      },
+      "shared_pass_n": 0
+    }
+  },
+  "jump": {
+    "lqr": {
+      "n": 120,
+      "passed": 87,
+      "falls": 6,
+      "reasons": {
+        "pass_ok": 87,
+        "unstable": 23,
+        "fall": 6,
+        "low": 4
+      },
+      "rms_tilt_deg": 3.05422,
+      "peak_tilt_deg": 11.56761,
+      "speed_rmse": 0.21242,
+      "yaw_rmse": 0.19072,
+      "work_j": 51.49902,
+      "jump_mm": 101.70147
+    },
+    "v1": {
+      "n": 120,
+      "passed": 101,
+      "falls": 7,
+      "reasons": {
+        "pass_ok": 101,
+        "unstable": 12,
+        "fall": 7
+      },
+      "rms_tilt_deg": 3.92172,
+      "peak_tilt_deg": 11.2611,
+      "speed_rmse": 0.21639,
+      "yaw_rmse": 0.46006,
+      "work_j": 24.21514,
+      "jump_mm": 123.42588
+    },
+    "trained": {
+      "n": 120,
+      "passed": 100,
+      "falls": 6,
+      "reasons": {
+        "pass_ok": 100,
+        "unstable": 14,
+        "fall": 6
+      },
+      "rms_tilt_deg": 3.9566,
+      "peak_tilt_deg": 11.28693,
+      "speed_rmse": 0.22325,
+      "yaw_rmse": 0.48921,
+      "work_j": 25.96916,
+      "jump_mm": 122.88128
+    },
+    "vs_lqr": {
+      "passed": {
+        "delta": 10.8333,
+        "interval": [
+          0.8333,
+          20.8333
+        ],
+        "positive": 22,
+        "negative": 9
+      },
+      "falls": {
+        "delta": 0.0,
+        "interval": [
+          -3.3333,
+          3.3333
+        ],
+        "positive": 4,
+        "negative": 4
+      },
+      "rms_tilt_deg": {
+        "delta": 0.9024,
+        "interval": [
+          0.0398,
+          1.8457
+        ],
+        "positive": 69,
+        "negative": 51
+      },
+      "shared_pass_n": 48,
+      "cot_lqr": 0.15808,
+      "cot_trained": 0.21855
+    },
+    "vs_v1": {
+      "passed": {
+        "delta": -0.8333,
+        "interval": [
+          -5.0,
+          3.3333
+        ],
+        "positive": 4,
+        "negative": 5
+      },
+      "falls": {
+        "delta": -0.8333,
+        "interval": [
+          -3.3333,
+          1.6667
+        ],
+        "positive": 1,
+        "negative": 2
+      },
+      "rms_tilt_deg": {
+        "delta": 0.0349,
+        "interval": [
+          -0.579,
+          0.6675
+        ],
+        "positive": 62,
+        "negative": 58
+      },
+      "shared_pass_n": 66,
+      "cot_v1": 0.21939,
+      "cot_trained": 0.21867
+    }
+  },
+  "square": {
+    "lqr": {
+      "n": 180,
+      "passed": 71,
+      "falls": 60,
+      "reasons": {
+        "fall": 60,
+        "halt": 21,
+        "pass_ok": 71,
+        "unstable": 24,
+        "timeout": 2,
+        "edge": 2
+      },
+      "rms_tilt_deg": 6.85605,
+      "peak_tilt_deg": 33.76561,
+      "speed_rmse": 0.27768,
+      "yaw_rmse": 0.7664,
+      "work_j": 1032.6981,
+      "jump_mm": 0.0
+    },
+    "v1": {
+      "n": 180,
+      "passed": 99,
+      "falls": 58,
+      "reasons": {
+        "pass_ok": 99,
+        "unstable": 4,
+        "fall": 58,
+        "edge": 4,
+        "missed": 4,
+        "timeout": 11
+      },
+      "rms_tilt_deg": 5.62617,
+      "peak_tilt_deg": 24.92507,
+      "speed_rmse": 0.24204,
+      "yaw_rmse": 0.67806,
+      "work_j": 196.46653,
+      "jump_mm": 0.0
+    },
+    "trained": {
+      "n": 180,
+      "passed": 99,
+      "falls": 57,
+      "reasons": {
+        "pass_ok": 99,
+        "unstable": 4,
+        "fall": 57,
+        "edge": 8,
+        "timeout": 9,
+        "missed": 3
+      },
+      "rms_tilt_deg": 5.70352,
+      "peak_tilt_deg": 25.27833,
+      "speed_rmse": 0.26045,
+      "yaw_rmse": 0.67618,
+      "work_j": 212.31974,
+      "jump_mm": 0.0
+    },
+    "vs_lqr": {
+      "passed": {
+        "delta": 15.5556,
+        "interval": [
+          6.6667,
+          25.0
+        ],
+        "positive": 43,
+        "negative": 15
+      },
+      "falls": {
+        "delta": -1.6667,
+        "interval": [
+          -10.0,
+          6.6667
+        ],
+        "positive": 21,
+        "negative": 24
+      },
+      "rms_tilt_deg": {
+        "delta": -1.1525,
+        "interval": [
+          -2.3893,
+          0.1017
+        ],
+        "positive": 44,
+        "negative": 136
+      },
+      "shared_pass_n": 56,
+      "cot_lqr": 0.08294,
+      "cot_trained": 0.06521
+    },
+    "vs_v1": {
+      "passed": {
+        "delta": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "positive": 0,
+        "negative": 0
+      },
+      "falls": {
+        "delta": -0.5556,
+        "interval": [
+          -5.0,
+          3.3333
+        ],
+        "positive": 9,
+        "negative": 10
+      },
+      "rms_tilt_deg": {
+        "delta": 0.0773,
+        "interval": [
+          -0.6599,
+          0.8104
+        ],
+        "positive": 26,
+        "negative": 26
+      },
+      "shared_pass_n": 99,
+      "cot_v1": 0.06745,
+      "cot_trained": 0.06745
+    }
+  },
+  "angle": {
+    "lqr": {
+      "n": 240,
+      "passed": 127,
+      "falls": 2,
+      "reasons": {
+        "pass_ok": 127,
+        "edge": 81,
+        "halt": 26,
+        "timeout": 3,
+        "fall": 2,
+        "unstable": 1
+      },
+      "rms_tilt_deg": 6.83797,
+      "peak_tilt_deg": 33.855,
+      "speed_rmse": 0.48356,
+      "yaw_rmse": 0.66696,
+      "work_j": 89.84609,
+      "jump_mm": 0.0
+    },
+    "v1": {
+      "n": 240,
+      "passed": 90,
+      "falls": 16,
+      "reasons": {
+        "pass_ok": 90,
+        "edge": 95,
+        "unstable": 37,
+        "fall": 16,
+        "timeout": 2
+      },
+      "rms_tilt_deg": 5.66063,
+      "peak_tilt_deg": 20.25807,
+      "speed_rmse": 0.47309,
+      "yaw_rmse": 0.50449,
+      "work_j": 59.07978,
+      "jump_mm": 0.0
+    },
+    "trained": {
+      "n": 240,
+      "passed": 88,
+      "falls": 3,
+      "reasons": {
+        "pass_ok": 88,
+        "unstable": 57,
+        "edge": 90,
+        "fall": 3,
+        "timeout": 2
+      },
+      "rms_tilt_deg": 4.6609,
+      "peak_tilt_deg": 16.11296,
+      "speed_rmse": 0.53345,
+      "yaw_rmse": 0.51014,
+      "work_j": 59.55525,
+      "jump_mm": 0.0
+    },
+    "vs_lqr": {
+      "passed": {
+        "delta": -16.25,
+        "interval": [
+          -23.75,
+          -9.1667
+        ],
+        "positive": 22,
+        "negative": 61
+      },
+      "falls": {
+        "delta": 0.4167,
+        "interval": [
+          -1.25,
+          2.0833
+        ],
+        "positive": 3,
+        "negative": 2
+      },
+      "rms_tilt_deg": {
+        "delta": -2.1771,
+        "interval": [
+          -2.6915,
+          -1.6283
+        ],
+        "positive": 44,
+        "negative": 196
+      },
+      "shared_pass_n": 66,
+      "cot_lqr": 0.22434,
+      "cot_trained": 0.0939
+    },
+    "vs_v1": {
+      "passed": {
+        "delta": -0.8333,
+        "interval": [
+          -2.9167,
+          1.25
+        ],
+        "positive": 2,
+        "negative": 4
+      },
+      "falls": {
+        "delta": -5.4167,
+        "interval": [
+          -8.3333,
+          -2.9167
+        ],
+        "positive": 3,
+        "negative": 16
+      },
+      "rms_tilt_deg": {
+        "delta": -0.9997,
+        "interval": [
+          -1.3963,
+          -0.5841
+        ],
+        "positive": 52,
+        "negative": 82
+      },
+      "shared_pass_n": 86,
+      "cot_v1": 0.09184,
+      "cot_trained": 0.09089
+    }
+  },
+  "angle_low": {
+    "lqr": {
+      "n": 120,
+      "passed": 83,
+      "falls": 0,
+      "reasons": {
+        "pass_ok": 83,
+        "edge": 30,
+        "halt": 7
+      },
+      "rms_tilt_deg": 6.3418,
+      "peak_tilt_deg": 33.99815,
+      "speed_rmse": 0.46205,
+      "yaw_rmse": 0.46152,
+      "work_j": 26.93834,
+      "jump_mm": 0.0
+    },
+    "v1": {
+      "n": 120,
+      "passed": 85,
+      "falls": 1,
+      "reasons": {
+        "pass_ok": 85,
+        "edge": 31,
+        "fall": 1,
+        "unstable": 3
+      },
+      "rms_tilt_deg": 4.30672,
+      "peak_tilt_deg": 13.28898,
+      "speed_rmse": 0.28179,
+      "yaw_rmse": 0.39524,
+      "work_j": 26.27298,
+      "jump_mm": 0.0
+    },
+    "trained": {
+      "n": 120,
+      "passed": 85,
+      "falls": 0,
+      "reasons": {
+        "pass_ok": 85,
+        "unstable": 10,
+        "edge": 25
+      },
+      "rms_tilt_deg": 3.9743,
+      "peak_tilt_deg": 11.717,
+      "speed_rmse": 0.31327,
+      "yaw_rmse": 0.393,
+      "work_j": 28.08859,
+      "jump_mm": 0.0
+    },
+    "vs_lqr": {
+      "passed": {
+        "delta": 1.6667,
+        "interval": [
+          -10.0,
+          13.3333
+        ],
+        "positive": 22,
+        "negative": 20
+      },
+      "falls": {
+        "delta": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "positive": 0,
+        "negative": 0
+      },
+      "rms_tilt_deg": {
+        "delta": -2.3675,
+        "interval": [
+          -3.1509,
+          -1.4973
+        ],
+        "positive": 21,
+        "negative": 99
+      },
+      "shared_pass_n": 63,
+      "cot_lqr": 0.2278,
+      "cot_trained": 0.07978
+    },
+    "vs_v1": {
+      "passed": {
+        "delta": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "positive": 0,
+        "negative": 0
+      },
+      "falls": {
+        "delta": -0.8333,
+        "interval": [
+          -2.5,
+          0.0
+        ],
+        "positive": 0,
+        "negative": 1
+      },
+      "rms_tilt_deg": {
+        "delta": -0.3324,
+        "interval": [
+          -0.5513,
+          -0.1407
+        ],
+        "positive": 5,
+        "negative": 12
+      },
+      "shared_pass_n": 85,
+      "cot_v1": 0.0885,
+      "cot_trained": 0.087
+    }
+  },
+  "angle_high": {
+    "lqr": {
+      "n": 120,
+      "passed": 44,
+      "falls": 2,
+      "reasons": {
+        "edge": 51,
+        "pass_ok": 44,
+        "halt": 19,
+        "timeout": 3,
+        "fall": 2,
+        "unstable": 1
+      },
+      "rms_tilt_deg": 7.33413,
+      "peak_tilt_deg": 33.71184,
+      "speed_rmse": 0.50507,
+      "yaw_rmse": 0.87241,
+      "work_j": 152.75384,
+      "jump_mm": 0.0
+    },
+    "v1": {
+      "n": 120,
+      "passed": 5,
+      "falls": 15,
+      "reasons": {
+        "edge": 64,
+        "unstable": 34,
+        "fall": 15,
+        "timeout": 2,
+        "pass_ok": 5
+      },
+      "rms_tilt_deg": 7.01454,
+      "peak_tilt_deg": 27.22716,
+      "speed_rmse": 0.66439,
+      "yaw_rmse": 0.61374,
+      "work_j": 91.88658,
+      "jump_mm": 0.0
+    },
+    "trained": {
+      "n": 120,
+      "passed": 3,
+      "falls": 3,
+      "reasons": {
+        "unstable": 47,
+        "edge": 65,
+        "fall": 3,
+        "timeout": 2,
+        "pass_ok": 3
+      },
+      "rms_tilt_deg": 5.34749,
+      "peak_tilt_deg": 20.50891,
+      "speed_rmse": 0.75362,
+      "yaw_rmse": 0.62727,
+      "work_j": 91.0219,
+      "jump_mm": 0.0
+    },
+    "vs_lqr": {
+      "passed": {
+        "delta": -34.1667,
+        "interval": [
+          -42.5,
+          -26.6667
+        ],
+        "positive": 0,
+        "negative": 41
+      },
+      "falls": {
+        "delta": 0.8333,
+        "interval": [
+          -2.5,
+          4.1667
+        ],
+        "positive": 3,
+        "negative": 2
+      },
+      "rms_tilt_deg": {
+        "delta": -1.9866,
+        "interval": [
+          -2.6824,
+          -1.2893
+        ],
+        "positive": 23,
+        "negative": 97
+      },
+      "shared_pass_n": 3,
+      "cot_lqr": 0.15163,
+      "cot_trained": 0.39032
+    },
+    "vs_v1": {
+      "passed": {
+        "delta": -1.6667,
+        "interval": [
+          -5.8333,
+          2.5
+        ],
+        "positive": 2,
+        "negative": 4
+      },
+      "falls": {
+        "delta": -10.0,
+        "interval": [
+          -15.8333,
+          -4.1667
+        ],
+        "positive": 3,
+        "negative": 15
+      },
+      "rms_tilt_deg": {
+        "delta": -1.667,
+        "interval": [
+          -2.5061,
+          -0.7757
+        ],
+        "positive": 47,
+        "negative": 70
+      },
+      "shared_pass_n": 1,
+      "cot_v1": 0.3756,
+      "cot_trained": 0.42216
+    }
+  },
+  "single": {
+    "lqr": {
+      "n": 240,
+      "passed": 58,
+      "falls": 17,
+      "reasons": {
+        "pass_ok": 58,
+        "halt": 150,
+        "fall": 17,
+        "timeout": 7,
+        "unstable": 3,
+        "edge": 5
+      },
+      "rms_tilt_deg": 6.47882,
+      "peak_tilt_deg": 28.5415,
+      "speed_rmse": 0.44889,
+      "yaw_rmse": 0.49837,
+      "work_j": 55.78303,
+      "jump_mm": 0.0
+    },
+    "v1": {
+      "n": 240,
+      "passed": 151,
+      "falls": 22,
+      "reasons": {
+        "pass_ok": 151,
+        "fall": 22,
+        "edge": 55,
+        "unstable": 9,
+        "timeout": 3
+      },
+      "rms_tilt_deg": 5.88701,
+      "peak_tilt_deg": 20.02113,
+      "speed_rmse": 0.27829,
+      "yaw_rmse": 0.63678,
+      "work_j": 39.16274,
+      "jump_mm": 0.0
+    },
+    "trained": {
+      "n": 240,
+      "passed": 184,
+      "falls": 11,
+      "reasons": {
+        "pass_ok": 184,
+        "edge": 39,
+        "fall": 11,
+        "unstable": 4,
+        "timeout": 2
+      },
+      "rms_tilt_deg": 4.81273,
+      "peak_tilt_deg": 16.92993,
+      "speed_rmse": 0.26592,
+      "yaw_rmse": 0.55698,
+      "work_j": 32.72029,
+      "jump_mm": 0.0
+    },
+    "vs_lqr": {
+      "passed": {
+        "delta": 52.5,
+        "interval": [
+          47.9167,
+          57.0833
+        ],
+        "positive": 128,
+        "negative": 2
+      },
+      "falls": {
+        "delta": -2.5,
+        "interval": [
+          -6.6667,
+          1.6667
+        ],
+        "positive": 10,
+        "negative": 16
+      },
+      "rms_tilt_deg": {
+        "delta": -1.6661,
+        "interval": [
+          -2.3497,
+          -0.9907
+        ],
+        "positive": 63,
+        "negative": 177
+      },
+      "shared_pass_n": 56,
+      "cot_lqr": 0.2645,
+      "cot_trained": 0.08411
+    },
+    "vs_v1": {
+      "passed": {
+        "delta": 13.75,
+        "interval": [
+          7.0833,
+          20.4167
+        ],
+        "positive": 50,
+        "negative": 17
+      },
+      "falls": {
+        "delta": -4.5833,
+        "interval": [
+          -8.75,
+          -0.8333
+        ],
+        "positive": 8,
+        "negative": 19
+      },
+      "rms_tilt_deg": {
+        "delta": -1.0743,
+        "interval": [
+          -1.5718,
+          -0.5672
+        ],
+        "positive": 48,
+        "negative": 74
+      },
+      "shared_pass_n": 134,
+      "cot_v1": 0.14636,
+      "cot_trained": 0.16257
+    }
+  },
+  "single_low": {
+    "lqr": {
+      "n": 120,
+      "passed": 56,
+      "falls": 1,
+      "reasons": {
+        "pass_ok": 56,
+        "halt": 57,
+        "timeout": 3,
+        "edge": 2,
+        "unstable": 1,
+        "fall": 1
+      },
+      "rms_tilt_deg": 6.66387,
+      "peak_tilt_deg": 27.57624,
+      "speed_rmse": 0.46355,
+      "yaw_rmse": 0.46205,
+      "work_j": 32.336,
+      "jump_mm": 0.0
+    },
+    "v1": {
+      "n": 120,
+      "passed": 104,
+      "falls": 1,
+      "reasons": {
+        "pass_ok": 104,
+        "edge": 14,
+        "fall": 1,
+        "timeout": 1
+      },
+      "rms_tilt_deg": 3.4364,
+      "peak_tilt_deg": 9.54513,
+      "speed_rmse": 0.22501,
+      "yaw_rmse": 0.38997,
+      "work_j": 16.73999,
+      "jump_mm": 0.0
+    },
+    "trained": {
+      "n": 120,
+      "passed": 108,
+      "falls": 1,
+      "reasons": {
+        "pass_ok": 108,
+        "edge": 10,
+        "fall": 1,
+        "timeout": 1
+      },
+      "rms_tilt_deg": 3.2362,
+      "peak_tilt_deg": 8.85853,
+      "speed_rmse": 0.22342,
+      "yaw_rmse": 0.34903,
+      "work_j": 16.42538,
+      "jump_mm": 0.0
+    },
+    "vs_lqr": {
+      "passed": {
+        "delta": 43.3333,
+        "interval": [
+          36.6667,
+          50.0
+        ],
+        "positive": 53,
+        "negative": 1
+      },
+      "falls": {
+        "delta": 0.0,
+        "interval": [
+          -2.5,
+          2.5
+        ],
+        "positive": 1,
+        "negative": 1
+      },
+      "rms_tilt_deg": {
+        "delta": -3.4277,
+        "interval": [
+          -4.2015,
+          -2.5943
+        ],
+        "positive": 11,
+        "negative": 109
+      },
+      "shared_pass_n": 55,
+      "cot_lqr": 0.26325,
+      "cot_trained": 0.0776
+    },
+    "vs_v1": {
+      "passed": {
+        "delta": 3.3333,
+        "interval": [
+          -0.8333,
+          8.3333
+        ],
+        "positive": 5,
+        "negative": 1
+      },
+      "falls": {
+        "delta": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "positive": 0,
+        "negative": 0
+      },
+      "rms_tilt_deg": {
+        "delta": -0.2002,
+        "interval": [
+          -0.4302,
+          -0.0142
+        ],
+        "positive": 3,
+        "negative": 5
+      },
+      "shared_pass_n": 103,
+      "cot_v1": 0.0783,
+      "cot_trained": 0.07895
+    }
+  },
+  "single_high": {
+    "lqr": {
+      "n": 120,
+      "passed": 2,
+      "falls": 16,
+      "reasons": {
+        "halt": 93,
+        "fall": 16,
+        "pass_ok": 2,
+        "unstable": 2,
+        "timeout": 4,
+        "edge": 3
+      },
+      "rms_tilt_deg": 6.29376,
+      "peak_tilt_deg": 29.50675,
+      "speed_rmse": 0.43422,
+      "yaw_rmse": 0.53468,
+      "work_j": 79.23006,
+      "jump_mm": 0.0
+    },
+    "v1": {
+      "n": 120,
+      "passed": 47,
+      "falls": 21,
+      "reasons": {
+        "pass_ok": 47,
+        "fall": 21,
+        "edge": 41,
+        "unstable": 9,
+        "timeout": 2
+      },
+      "rms_tilt_deg": 8.33761,
+      "peak_tilt_deg": 30.49712,
+      "speed_rmse": 0.33158,
+      "yaw_rmse": 0.88358,
+      "work_j": 61.58549,
+      "jump_mm": 0.0
+    },
+    "trained": {
+      "n": 120,
+      "passed": 76,
+      "falls": 10,
+      "reasons": {
+        "fall": 10,
+        "edge": 29,
+        "pass_ok": 76,
+        "unstable": 4,
+        "timeout": 1
+      },
+      "rms_tilt_deg": 6.38927,
+      "peak_tilt_deg": 25.00133,
+      "speed_rmse": 0.30843,
+      "yaw_rmse": 0.76493,
+      "work_j": 49.01521,
+      "jump_mm": 0.0
+    },
+    "vs_lqr": {
+      "passed": {
+        "delta": 61.6667,
+        "interval": [
+          52.5,
+          70.0
+        ],
+        "positive": 75,
+        "negative": 1
+      },
+      "falls": {
+        "delta": -5.0,
+        "interval": [
+          -12.5,
+          2.5
+        ],
+        "positive": 9,
+        "negative": 15
+      },
+      "rms_tilt_deg": {
+        "delta": 0.0955,
+        "interval": [
+          -0.9433,
+          1.1411
+        ],
+        "positive": 52,
+        "negative": 68
+      },
+      "shared_pass_n": 1,
+      "cot_lqr": 0.33321,
+      "cot_trained": 0.44215
+    },
+    "vs_v1": {
+      "passed": {
+        "delta": 24.1667,
+        "interval": [
+          12.5,
+          35.8333
+        ],
+        "positive": 45,
+        "negative": 16
+      },
+      "falls": {
+        "delta": -9.1667,
+        "interval": [
+          -17.5,
+          -1.6667
+        ],
+        "positive": 8,
+        "negative": 19
+      },
+      "rms_tilt_deg": {
+        "delta": -1.9483,
+        "interval": [
+          -2.8873,
+          -0.9781
+        ],
+        "positive": 45,
+        "negative": 69
+      },
+      "shared_pass_n": 31,
+      "cot_v1": 0.3725,
+      "cot_trained": 0.4404
+    }
+  }
+}

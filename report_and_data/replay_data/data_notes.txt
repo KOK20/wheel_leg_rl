@@ -1,0 +1,26 @@
+﻿Series Wheel-Leg Robot Random Terrain Patrol Replay Data
+
+Six routes were selected from the 90 routes passed only by RL (PPO + PD). Each route is replayed from start to termination.
+File names specify map ID, route ID, and controller (`lqr` = legacy LQR, `summit` = PPO + PD).
+Control-cycle logs are recorded at each controller's native frequency (300 Hz for LQR, 180 Hz for PPO + PD).
+Examples are provided to inspect motion evolution and should not be used to infer overall pass rates.
+
+In `six_cases_keyframes.csv`, each row takes the sample closest to the relative event time. Column spacing in figures is non-uniform.
+Tilt is the angle between body vertical and world vertical. Wheel-load curves take min(left_N, right_N) and apply a 50 ms trailing median; raw logs keep instantaneous values.
+
+Columns:
+- time_s: end time of control cycle
+- tilt_deg: body tilt angle from vertical
+- goals: number of waypoints reached
+- obstacle_count: number of unique terrain blocks contacted
+- yaw_deg, pitch_deg, roll_deg: body attitude angles
+- left_N, right_N: vertical world-frame contact force on left/right wheels
+- trunk_N: upward support force on the body (zero wheel load does not imply full flight)
+- speed_mps, yaw_radps: longitudinal velocity and yaw rate
+- v_cmd, yaw_cmd: commanded speed and yaw rate
+- target_index: 0-based waypoint index (4 = stop requested)
+- x_m, y_m, z_m: body position
+- phase: controller state name
+- contacts: block geom IDs and contacting parts (L/R = left/right wheel)
+- left_leg_mm, right_leg_mm: feedback equivalent leg lengths
+- L_hip_Nm, L_knee_Nm, L_wheel_Nm, R_hip_Nm, R_knee_Nm, R_wheel_Nm: motor torques in local joint coordinates

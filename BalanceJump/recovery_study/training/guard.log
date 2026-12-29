@@ -1,0 +1,10 @@
+bash: warning: setlocale: LC_ALL: cannot change locale (en_US.UTF-8)
+60 / 220
+120 / 220
+180 / 220
+220 / 220
+all ppo_pd {'pass_ok': 135, 'fall': 61, 'edge': 7, 'timeout': 12, 'unstable': 4, 'missed': 1} 6.579 0.298 0.688 0.918
+route ppo_pd {'pass_ok': 37, 'fall': 19, 'timeout': 2, 'edge': 2} 6.339 0.306 0.756 0.583
+track ppo_pd {'pass_ok': 30, 'unstable': 3, 'fall': 7} 6.067 0.276 0.462 1.325
+wind ppo_pd {'pass_ok': 39, 'fall': 16, 'timeout': 3, 'edge': 2} 7.148 0.323 0.724 0.983
+square ppo_pd {'pass_ok': 29, 'edge': 3, 'fall': 19, 'timeout': 7, 'unstable': 1, 'missed': 1} 6.593 0.279 0.737 0.917

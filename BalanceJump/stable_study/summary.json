@@ -1,0 +1,2409 @@
+{
+  "all": {
+    "lqr": {
+      "n": 1920,
+      "passed": 1008,
+      "falls": 254,
+      "reasons": {
+        "pass_ok": 1008,
+        "unstable": 177,
+        "edge": 119,
+        "halt": 308,
+        "fall": 254,
+        "missed": 10,
+        "timeout": 34,
+        "low": 7,
+        "error": 3
+      },
+      "rms_tilt_deg": 5.81561,
+      "peak_tilt_deg": 25.54099,
+      "speed_rmse": 0.30904,
+      "yaw_rmse": 0.55189,
+      "work_j": 476.83438,
+      "jump_mm": 8.19758
+    },
+    "reward": {
+      "n": 1920,
+      "passed": 1461,
+      "falls": 225,
+      "reasons": {
+        "pass_ok": 1461,
+        "unstable": 55,
+        "edge": 96,
+        "missed": 29,
+        "fall": 225,
+        "timeout": 52,
+        "error": 2
+      },
+      "rms_tilt_deg": 5.06963,
+      "peak_tilt_deg": 16.90373,
+      "speed_rmse": 0.26019,
+      "yaw_rmse": 0.4935,
+      "work_j": 101.05421,
+      "jump_mm": 10.33393
+    },
+    "stable": {
+      "n": 1920,
+      "passed": 1464,
+      "falls": 214,
+      "reasons": {
+        "pass_ok": 1464,
+        "edge": 112,
+        "fall": 214,
+        "timeout": 66,
+        "unstable": 51,
+        "missed": 12,
+        "error": 1
+      },
+      "rms_tilt_deg": 4.80065,
+      "peak_tilt_deg": 16.39458,
+      "speed_rmse": 0.26832,
+      "yaw_rmse": 0.48672,
+      "work_j": 111.82935,
+      "jump_mm": 10.33879
+    },
+    "vs_lqr": {
+      "passed": {
+        "delta": 23.75,
+        "interval": [
+          20.5208,
+          26.9792
+        ],
+        "positive": 535,
+        "negative": 79
+      },
+      "falls": {
+        "delta": -2.0833,
+        "interval": [
+          -3.9583,
+          -0.2083
+        ],
+        "positive": 102,
+        "negative": 142
+      },
+      "rms_tilt_deg": {
+        "delta": -1.015,
+        "interval": [
+          -1.6106,
+          -0.3811
+        ],
+        "positive": 586,
+        "negative": 1334
+      },
+      "shared_pass_n": 649,
+      "cot_lqr": 0.16017,
+      "cot_stable": 0.12159
+    },
+    "vs_reward": {
+      "passed": {
+        "delta": 0.1562,
+        "interval": [
+          -0.7812,
+          1.1458
+        ],
+        "positive": 34,
+        "negative": 31
+      },
+      "falls": {
+        "delta": -0.5729,
+        "interval": [
+          -1.7708,
+          0.5208
+        ],
+        "positive": 75,
+        "negative": 86
+      },
+      "rms_tilt_deg": {
+        "delta": -0.269,
+        "interval": [
+          -0.5213,
+          0.0
+        ],
+        "positive": 632,
+        "negative": 408
+      },
+      "shared_pass_n": 1157,
+      "cot_reward": 0.18418,
+      "cot_stable": 0.18386
+    }
+  },
+  "target": {
+    "lqr": {
+      "n": 800,
+      "passed": 383,
+      "falls": 26,
+      "reasons": {
+        "pass_ok": 383,
+        "unstable": 30,
+        "edge": 106,
+        "halt": 222,
+        "timeout": 26,
+        "fall": 26,
+        "low": 7
+      },
+      "rms_tilt_deg": 5.82551,
+      "peak_tilt_deg": 26.57235,
+      "speed_rmse": 0.41081,
+      "yaw_rmse": 0.4658,
+      "work_j": 53.01676,
+      "jump_mm": 19.67419
+    },
+    "reward": {
+      "n": 800,
+      "passed": 669,
+      "falls": 26,
+      "reasons": {
+        "pass_ok": 669,
+        "edge": 77,
+        "fall": 26,
+        "unstable": 27,
+        "timeout": 1
+      },
+      "rms_tilt_deg": 4.32191,
+      "peak_tilt_deg": 15.15917,
+      "speed_rmse": 0.30946,
+      "yaw_rmse": 0.45669,
+      "work_j": 27.57789,
+      "jump_mm": 24.80144
+    },
+    "stable": {
+      "n": 800,
+      "passed": 675,
+      "falls": 22,
+      "reasons": {
+        "pass_ok": 675,
+        "edge": 77,
+        "fall": 22,
+        "unstable": 25,
+        "timeout": 1
+      },
+      "rms_tilt_deg": 4.23099,
+      "peak_tilt_deg": 14.77304,
+      "speed_rmse": 0.30961,
+      "yaw_rmse": 0.45457,
+      "work_j": 27.17754,
+      "jump_mm": 24.8131
+    },
+    "vs_lqr": {
+      "passed": {
+        "delta": 36.5,
+        "interval": [
+          33.375,
+          39.625
+        ],
+        "positive": 332,
+        "negative": 40
+      },
+      "falls": {
+        "delta": -0.5,
+        "interval": [
+          -1.75,
+          0.75
+        ],
+        "positive": 17,
+        "negative": 21
+      },
+      "rms_tilt_deg": {
+        "delta": -1.5945,
+        "interval": [
+          -1.8148,
+          -1.3782
+        ],
+        "positive": 236,
+        "negative": 564
+      },
+      "shared_pass_n": 303,
+      "cot_lqr": 0.24696,
+      "cot_stable": 0.18204
+    },
+    "vs_reward": {
+      "passed": {
+        "delta": 0.75,
+        "interval": [
+          0.0,
+          1.5
+        ],
+        "positive": 8,
+        "negative": 2
+      },
+      "falls": {
+        "delta": -0.5,
+        "interval": [
+          -1.125,
+          0.0
+        ],
+        "positive": 1,
+        "negative": 5
+      },
+      "rms_tilt_deg": {
+        "delta": -0.0909,
+        "interval": [
+          -0.1578,
+          -0.021
+        ],
+        "positive": 20,
+        "negative": 140
+      },
+      "shared_pass_n": 634,
+      "cot_reward": 0.27754,
+      "cot_stable": 0.27723
+    }
+  },
+  "mobile": {
+    "lqr": {
+      "n": 880,
+      "passed": 385,
+      "falls": 228,
+      "reasons": {
+        "pass_ok": 385,
+        "unstable": 147,
+        "edge": 13,
+        "halt": 86,
+        "fall": 228,
+        "missed": 10,
+        "timeout": 8,
+        "error": 3
+      },
+      "rms_tilt_deg": 6.85237,
+      "peak_tilt_deg": 30.38643,
+      "speed_rmse": 0.29092,
+      "yaw_rmse": 0.77625,
+      "work_j": 992.10865,
+      "jump_mm": 0.0
+    },
+    "reward": {
+      "n": 880,
+      "passed": 552,
+      "falls": 199,
+      "reasons": {
+        "pass_ok": 552,
+        "unstable": 28,
+        "missed": 29,
+        "fall": 199,
+        "timeout": 51,
+        "edge": 19,
+        "error": 2
+      },
+      "rms_tilt_deg": 6.92585,
+      "peak_tilt_deg": 22.20349,
+      "speed_rmse": 0.27519,
+      "yaw_rmse": 0.65689,
+      "work_j": 195.37081,
+      "jump_mm": 0.0
+    },
+    "stable": {
+      "n": 880,
+      "passed": 549,
+      "falls": 192,
+      "reasons": {
+        "pass_ok": 549,
+        "fall": 192,
+        "timeout": 65,
+        "edge": 35,
+        "unstable": 26,
+        "missed": 12,
+        "error": 1
+      },
+      "rms_tilt_deg": 6.42164,
+      "peak_tilt_deg": 21.44365,
+      "speed_rmse": 0.29278,
+      "yaw_rmse": 0.64404,
+      "work_j": 219.24415,
+      "jump_mm": 0.0
+    },
+    "vs_lqr": {
+      "passed": {
+        "delta": 18.6364,
+        "interval": [
+          12.9545,
+          24.3182
+        ],
+        "positive": 203,
+        "negative": 39
+      },
+      "falls": {
+        "delta": -4.0909,
+        "interval": [
+          -7.9545,
+          -0.3409
+        ],
+        "positive": 85,
+        "negative": 121
+      },
+      "rms_tilt_deg": {
+        "delta": -0.4307,
+        "interval": [
+          -1.6506,
+          0.8694
+        ],
+        "positive": 230,
+        "negative": 650
+      },
+      "shared_pass_n": 346,
+      "cot_lqr": 0.08417,
+      "cot_stable": 0.06865
+    },
+    "vs_reward": {
+      "passed": {
+        "delta": -0.3409,
+        "interval": [
+          -2.1591,
+          1.7045
+        ],
+        "positive": 26,
+        "negative": 29
+      },
+      "falls": {
+        "delta": -0.7955,
+        "interval": [
+          -3.2955,
+          1.4773
+        ],
+        "positive": 74,
+        "negative": 81
+      },
+      "rms_tilt_deg": {
+        "delta": -0.5042,
+        "interval": [
+          -1.0163,
+          0.0405
+        ],
+        "positive": 612,
+        "negative": 268
+      },
+      "shared_pass_n": 523,
+      "cot_reward": 0.07101,
+      "cot_stable": 0.07066
+    }
+  },
+  "route": {
+    "lqr": {
+      "n": 240,
+      "passed": 100,
+      "falls": 64,
+      "reasons": {
+        "pass_ok": 100,
+        "unstable": 46,
+        "fall": 64,
+        "halt": 22,
+        "missed": 3,
+        "edge": 2,
+        "timeout": 3
+      },
+      "rms_tilt_deg": 7.23865,
+      "peak_tilt_deg": 30.88759,
+      "speed_rmse": 0.29289,
+      "yaw_rmse": 0.76748,
+      "work_j": 1223.60813,
+      "jump_mm": 0.0
+    },
+    "reward": {
+      "n": 240,
+      "passed": 146,
+      "falls": 56,
+      "reasons": {
+        "pass_ok": 146,
+        "unstable": 9,
+        "missed": 12,
+        "fall": 56,
+        "timeout": 14,
+        "edge": 3
+      },
+      "rms_tilt_deg": 7.47606,
+      "peak_tilt_deg": 22.46913,
+      "speed_rmse": 0.28237,
+      "yaw_rmse": 0.72254,
+      "work_j": 182.72257,
+      "jump_mm": 0.0
+    },
+    "stable": {
+      "n": 240,
+      "passed": 149,
+      "falls": 56,
+      "reasons": {
+        "pass_ok": 149,
+        "fall": 56,
+        "timeout": 15,
+        "edge": 10,
+        "unstable": 5,
+        "missed": 5
+      },
+      "rms_tilt_deg": 6.79178,
+      "peak_tilt_deg": 21.74266,
+      "speed_rmse": 0.28822,
+      "yaw_rmse": 0.66358,
+      "work_j": 182.9683,
+      "jump_mm": 0.0
+    },
+    "vs_lqr": {
+      "passed": {
+        "delta": 20.4167,
+        "interval": [
+          13.3333,
+          27.5
+        ],
+        "positive": 59,
+        "negative": 10
+      },
+      "falls": {
+        "delta": -3.3333,
+        "interval": [
+          -10.4167,
+          3.75
+        ],
+        "positive": 24,
+        "negative": 32
+      },
+      "rms_tilt_deg": {
+        "delta": -0.4469,
+        "interval": [
+          -2.1102,
+          1.3422
+        ],
+        "positive": 65,
+        "negative": 175
+      },
+      "shared_pass_n": 90,
+      "cot_lqr": 0.09501,
+      "cot_stable": 0.06914
+    },
+    "vs_reward": {
+      "passed": {
+        "delta": 1.25,
+        "interval": [
+          -1.6667,
+          4.1667
+        ],
+        "positive": 9,
+        "negative": 6
+      },
+      "falls": {
+        "delta": 0.0,
+        "interval": [
+          -4.1667,
+          4.1667
+        ],
+        "positive": 19,
+        "negative": 19
+      },
+      "rms_tilt_deg": {
+        "delta": -0.6843,
+        "interval": [
+          -1.7183,
+          0.406
+        ],
+        "positive": 172,
+        "negative": 68
+      },
+      "shared_pass_n": 140,
+      "cot_reward": 0.06989,
+      "cot_stable": 0.06979
+    }
+  },
+  "wind": {
+    "lqr": {
+      "n": 240,
+      "passed": 104,
+      "falls": 63,
+      "reasons": {
+        "pass_ok": 104,
+        "unstable": 46,
+        "fall": 63,
+        "halt": 21,
+        "timeout": 2,
+        "edge": 2,
+        "missed": 2
+      },
+      "rms_tilt_deg": 7.27296,
+      "peak_tilt_deg": 30.98889,
+      "speed_rmse": 0.28803,
+      "yaw_rmse": 0.76519,
+      "work_j": 892.2885,
+      "jump_mm": 0.0
+    },
+    "reward": {
+      "n": 240,
+      "passed": 144,
+      "falls": 47,
+      "reasons": {
+        "pass_ok": 144,
+        "unstable": 10,
+        "fall": 47,
+        "timeout": 21,
+        "missed": 10,
+        "edge": 8
+      },
+      "rms_tilt_deg": 7.43149,
+      "peak_tilt_deg": 22.12296,
+      "speed_rmse": 0.29646,
+      "yaw_rmse": 0.69346,
+      "work_j": 220.55278,
+      "jump_mm": 0.0
+    },
+    "stable": {
+      "n": 240,
+      "passed": 144,
+      "falls": 48,
+      "reasons": {
+        "pass_ok": 144,
+        "fall": 48,
+        "edge": 9,
+        "timeout": 24,
+        "unstable": 8,
+        "missed": 7
+      },
+      "rms_tilt_deg": 6.80878,
+      "peak_tilt_deg": 21.83508,
+      "speed_rmse": 0.31654,
+      "yaw_rmse": 0.67793,
+      "work_j": 225.66802,
+      "jump_mm": 0.0
+    },
+    "vs_lqr": {
+      "passed": {
+        "delta": 16.6667,
+        "interval": [
+          9.1667,
+          24.1667
+        ],
+        "positive": 57,
+        "negative": 17
+      },
+      "falls": {
+        "delta": -6.25,
+        "interval": [
+          -12.9167,
+          0.4167
+        ],
+        "positive": 23,
+        "negative": 38
+      },
+      "rms_tilt_deg": {
+        "delta": -0.4642,
+        "interval": [
+          -1.9169,
+          1.1549
+        ],
+        "positive": 63,
+        "negative": 177
+      },
+      "shared_pass_n": 87,
+      "cot_lqr": 0.0951,
+      "cot_stable": 0.06692
+    },
+    "vs_reward": {
+      "passed": {
+        "delta": 0.0,
+        "interval": [
+          -2.5,
+          2.5
+        ],
+        "positive": 6,
+        "negative": 6
+      },
+      "falls": {
+        "delta": 0.4167,
+        "interval": [
+          -5.0,
+          5.4271
+        ],
+        "positive": 22,
+        "negative": 21
+      },
+      "rms_tilt_deg": {
+        "delta": -0.6227,
+        "interval": [
+          -1.4163,
+          0.2201
+        ],
+        "positive": 167,
+        "negative": 73
+      },
+      "shared_pass_n": 138,
+      "cot_reward": 0.07138,
+      "cot_stable": 0.07068
+    }
+  },
+  "track": {
+    "lqr": {
+      "n": 160,
+      "passed": 94,
+      "falls": 29,
+      "reasons": {
+        "pass_ok": 94,
+        "unstable": 18,
+        "fall": 29,
+        "halt": 15,
+        "error": 3,
+        "edge": 1
+      },
+      "rms_tilt_deg": 5.11067,
+      "peak_tilt_deg": 22.99092,
+      "speed_rmse": 0.29837,
+      "yaw_rmse": 0.77624,
+      "work_j": 280.33171,
+      "jump_mm": 0.0
+    },
+    "reward": {
+      "n": 160,
+      "passed": 128,
+      "falls": 22,
+      "reasons": {
+        "pass_ok": 128,
+        "unstable": 6,
+        "edge": 2,
+        "fall": 22,
+        "error": 2
+      },
+      "rms_tilt_deg": 4.77724,
+      "peak_tilt_deg": 15.85829,
+      "speed_rmse": 0.27487,
+      "yaw_rmse": 0.42295,
+      "work_j": 63.73502,
+      "jump_mm": 0.0
+    },
+    "stable": {
+      "n": 160,
+      "passed": 119,
+      "falls": 28,
+      "reasons": {
+        "pass_ok": 119,
+        "fall": 28,
+        "unstable": 10,
+        "error": 1,
+        "edge": 2
+      },
+      "rms_tilt_deg": 5.4037,
+      "peak_tilt_deg": 16.92365,
+      "speed_rmse": 0.30794,
+      "yaw_rmse": 0.49935,
+      "work_j": 92.29906,
+      "jump_mm": 0.0
+    },
+    "vs_lqr": {
+      "passed": {
+        "delta": 15.625,
+        "interval": [
+          6.875,
+          24.375
+        ],
+        "positive": 30,
+        "negative": 5
+      },
+      "falls": {
+        "delta": -0.625,
+        "interval": [
+          -5.0,
+          3.75
+        ],
+        "positive": 11,
+        "negative": 12
+      },
+      "rms_tilt_deg": {
+        "delta": 0.293,
+        "interval": [
+          -0.9769,
+          1.6937
+        ],
+        "positive": 43,
+        "negative": 117
+      },
+      "shared_pass_n": 89,
+      "cot_lqr": 0.06731,
+      "cot_stable": 0.07079
+    },
+    "vs_reward": {
+      "passed": {
+        "delta": -5.625,
+        "interval": [
+          -10.0,
+          -1.875
+        ],
+        "positive": 1,
+        "negative": 10
+      },
+      "falls": {
+        "delta": 3.75,
+        "interval": [
+          -1.25,
+          9.375
+        ],
+        "positive": 12,
+        "negative": 6
+      },
+      "rms_tilt_deg": {
+        "delta": 0.6265,
+        "interval": [
+          0.0556,
+          1.2807
+        ],
+        "positive": 120,
+        "negative": 40
+      },
+      "shared_pass_n": 118,
+      "cot_reward": 0.0741,
+      "cot_stable": 0.07385
+    }
+  },
+  "push": {
+    "lqr": {
+      "n": 240,
+      "passed": 240,
+      "falls": 0,
+      "reasons": {
+        "pass_ok": 240
+      },
+      "rms_tilt_deg": 1.98113,
+      "peak_tilt_deg": 4.33655,
+      "speed_rmse": 0.03622,
+      "yaw_rmse": 0.01625,
+      "work_j": 0.22074,
+      "jump_mm": 0.0
+    },
+    "reward": {
+      "n": 240,
+      "passed": 240,
+      "falls": 0,
+      "reasons": {
+        "pass_ok": 240
+      },
+      "rms_tilt_deg": 0.75586,
+      "peak_tilt_deg": 3.28648,
+      "speed_rmse": 0.04096,
+      "yaw_rmse": 0.01706,
+      "work_j": 0.14777,
+      "jump_mm": 0.0
+    },
+    "stable": {
+      "n": 240,
+      "passed": 240,
+      "falls": 0,
+      "reasons": {
+        "pass_ok": 240
+      },
+      "rms_tilt_deg": 0.75586,
+      "peak_tilt_deg": 3.28648,
+      "speed_rmse": 0.04096,
+      "yaw_rmse": 0.01706,
+      "work_j": 0.14777,
+      "jump_mm": 0.0
+    },
+    "vs_lqr": {
+      "passed": {
+        "delta": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "positive": 0,
+        "negative": 0
+      },
+      "falls": {
+        "delta": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "positive": 0,
+        "negative": 0
+      },
+      "rms_tilt_deg": {
+        "delta": -1.2253,
+        "interval": [
+          -1.2736,
+          -1.18
+        ],
+        "positive": 120,
+        "negative": 120
+      },
+      "shared_pass_n": 0
+    },
+    "vs_reward": {
+      "passed": {
+        "delta": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "positive": 0,
+        "negative": 0
+      },
+      "falls": {
+        "delta": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "positive": 0,
+        "negative": 0
+      },
+      "rms_tilt_deg": {
+        "delta": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "positive": 0,
+        "negative": 0
+      },
+      "shared_pass_n": 0
+    }
+  },
+  "jump": {
+    "lqr": {
+      "n": 160,
+      "passed": 117,
+      "falls": 7,
+      "reasons": {
+        "pass_ok": 117,
+        "unstable": 29,
+        "fall": 7,
+        "low": 7
+      },
+      "rms_tilt_deg": 3.12394,
+      "peak_tilt_deg": 10.71676,
+      "speed_rmse": 0.20804,
+      "yaw_rmse": 0.15716,
+      "work_j": 46.64086,
+      "jump_mm": 98.37093
+    },
+    "reward": {
+      "n": 160,
+      "passed": 138,
+      "falls": 10,
+      "reasons": {
+        "pass_ok": 138,
+        "fall": 10,
+        "unstable": 12
+      },
+      "rms_tilt_deg": 3.41767,
+      "peak_tilt_deg": 10.40948,
+      "speed_rmse": 0.21075,
+      "yaw_rmse": 0.36489,
+      "work_j": 21.99347,
+      "jump_mm": 124.00718
+    },
+    "stable": {
+      "n": 160,
+      "passed": 144,
+      "falls": 6,
+      "reasons": {
+        "pass_ok": 144,
+        "fall": 6,
+        "unstable": 10
+      },
+      "rms_tilt_deg": 2.96308,
+      "peak_tilt_deg": 8.47882,
+      "speed_rmse": 0.21154,
+      "yaw_rmse": 0.35428,
+      "work_j": 19.99171,
+      "jump_mm": 124.06551
+    },
+    "vs_lqr": {
+      "passed": {
+        "delta": 16.875,
+        "interval": [
+          9.375,
+          25.0
+        ],
+        "positive": 31,
+        "negative": 4
+      },
+      "falls": {
+        "delta": -0.625,
+        "interval": [
+          -3.75,
+          2.5
+        ],
+        "positive": 3,
+        "negative": 4
+      },
+      "rms_tilt_deg": {
+        "delta": -0.1609,
+        "interval": [
+          -0.8177,
+          0.5686
+        ],
+        "positive": 83,
+        "negative": 77
+      },
+      "shared_pass_n": 73,
+      "cot_lqr": 0.15545,
+      "cot_stable": 0.21614
+    },
+    "vs_reward": {
+      "passed": {
+        "delta": 3.75,
+        "interval": [
+          0.0,
+          7.5
+        ],
+        "positive": 8,
+        "negative": 2
+      },
+      "falls": {
+        "delta": -2.5,
+        "interval": [
+          -5.625,
+          0.0
+        ],
+        "positive": 1,
+        "negative": 5
+      },
+      "rms_tilt_deg": {
+        "delta": -0.4546,
+        "interval": [
+          -0.7891,
+          -0.1052
+        ],
+        "positive": 20,
+        "negative": 140
+      },
+      "shared_pass_n": 103,
+      "cot_reward": 0.2526,
+      "cot_stable": 0.25074
+    }
+  },
+  "square": {
+    "lqr": {
+      "n": 240,
+      "passed": 87,
+      "falls": 72,
+      "reasons": {
+        "pass_ok": 87,
+        "edge": 8,
+        "halt": 28,
+        "unstable": 37,
+        "fall": 72,
+        "timeout": 3,
+        "missed": 5
+      },
+      "rms_tilt_deg": 7.20663,
+      "peak_tilt_deg": 34.21315,
+      "speed_rmse": 0.28687,
+      "yaw_rmse": 0.79608,
+      "work_j": 1334.94727,
+      "jump_mm": 0.0
+    },
+    "reward": {
+      "n": 240,
+      "passed": 134,
+      "falls": 74,
+      "reasons": {
+        "pass_ok": 134,
+        "fall": 74,
+        "timeout": 16,
+        "missed": 7,
+        "edge": 6,
+        "unstable": 3
+      },
+      "rms_tilt_deg": 7.3024,
+      "peak_tilt_deg": 26.24849,
+      "speed_rmse": 0.24694,
+      "yaw_rmse": 0.71064,
+      "work_j": 270.59428,
+      "jump_mm": 0.0
+    },
+    "stable": {
+      "n": 240,
+      "passed": 137,
+      "falls": 60,
+      "reasons": {
+        "pass_ok": 137,
+        "fall": 60,
+        "timeout": 26,
+        "edge": 14,
+        "unstable": 3
+      },
+      "rms_tilt_deg": 6.34299,
+      "peak_tilt_deg": 23.76655,
+      "speed_rmse": 0.26348,
+      "yaw_rmse": 0.68707,
+      "work_j": 333.72621,
+      "jump_mm": 0.0
+    },
+    "vs_lqr": {
+      "passed": {
+        "delta": 20.8333,
+        "interval": [
+          13.75,
+          28.75
+        ],
+        "positive": 57,
+        "negative": 7
+      },
+      "falls": {
+        "delta": -5.0,
+        "interval": [
+          -12.5,
+          2.0833
+        ],
+        "positive": 27,
+        "negative": 39
+      },
+      "rms_tilt_deg": {
+        "delta": -0.8636,
+        "interval": [
+          -2.0689,
+          0.4
+        ],
+        "positive": 59,
+        "negative": 181
+      },
+      "shared_pass_n": 80,
+      "cot_lqr": 0.07883,
+      "cot_stable": 0.06759
+    },
+    "vs_reward": {
+      "passed": {
+        "delta": 1.25,
+        "interval": [
+          -2.0833,
+          5.0
+        ],
+        "positive": 10,
+        "negative": 7
+      },
+      "falls": {
+        "delta": -5.8333,
+        "interval": [
+          -11.6667,
+          -0.4167
+        ],
+        "positive": 21,
+        "negative": 35
+      },
+      "rms_tilt_deg": {
+        "delta": -0.9594,
+        "interval": [
+          -1.9944,
+          0.0142
+        ],
+        "positive": 153,
+        "negative": 87
+      },
+      "shared_pass_n": 127,
+      "cot_reward": 0.06897,
+      "cot_stable": 0.06863
+    }
+  },
+  "angle": {
+    "lqr": {
+      "n": 320,
+      "passed": 185,
+      "falls": 4,
+      "reasons": {
+        "pass_ok": 185,
+        "edge": 98,
+        "halt": 29,
+        "fall": 4,
+        "timeout": 4
+      },
+      "rms_tilt_deg": 6.70019,
+      "peak_tilt_deg": 34.31933,
+      "speed_rmse": 0.4713,
+      "yaw_rmse": 0.60484,
+      "work_j": 73.4711,
+      "jump_mm": 0.0
+    },
+    "reward": {
+      "n": 320,
+      "passed": 238,
+      "falls": 10,
+      "reasons": {
+        "pass_ok": 238,
+        "edge": 58,
+        "fall": 10,
+        "unstable": 14
+      },
+      "rms_tilt_deg": 4.64316,
+      "peak_tilt_deg": 16.41093,
+      "speed_rmse": 0.41937,
+      "yaw_rmse": 0.52468,
+      "work_j": 31.29065,
+      "jump_mm": 0.0
+    },
+    "stable": {
+      "n": 320,
+      "passed": 238,
+      "falls": 10,
+      "reasons": {
+        "pass_ok": 238,
+        "edge": 58,
+        "fall": 10,
+        "unstable": 14
+      },
+      "rms_tilt_deg": 4.64316,
+      "peak_tilt_deg": 16.41093,
+      "speed_rmse": 0.41937,
+      "yaw_rmse": 0.52468,
+      "work_j": 31.29065,
+      "jump_mm": 0.0
+    },
+    "vs_lqr": {
+      "passed": {
+        "delta": 16.5625,
+        "interval": [
+          10.9375,
+          22.5
+        ],
+        "positive": 89,
+        "negative": 36
+      },
+      "falls": {
+        "delta": 1.875,
+        "interval": [
+          -0.3125,
+          4.0625
+        ],
+        "positive": 9,
+        "negative": 3
+      },
+      "rms_tilt_deg": {
+        "delta": -2.057,
+        "interval": [
+          -2.3957,
+          -1.7295
+        ],
+        "positive": 66,
+        "negative": 254
+      },
+      "shared_pass_n": 149,
+      "cot_lqr": 0.26736,
+      "cot_stable": 0.22082
+    },
+    "vs_reward": {
+      "passed": {
+        "delta": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "positive": 0,
+        "negative": 0
+      },
+      "falls": {
+        "delta": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "positive": 0,
+        "negative": 0
+      },
+      "rms_tilt_deg": {
+        "delta": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "positive": 0,
+        "negative": 0
+      },
+      "shared_pass_n": 238,
+      "cot_reward": 0.26447,
+      "cot_stable": 0.26447
+    }
+  },
+  "angle_low": {
+    "lqr": {
+      "n": 160,
+      "passed": 113,
+      "falls": 0,
+      "reasons": {
+        "pass_ok": 113,
+        "edge": 38,
+        "halt": 8,
+        "timeout": 1
+      },
+      "rms_tilt_deg": 6.29344,
+      "peak_tilt_deg": 34.10799,
+      "speed_rmse": 0.4528,
+      "yaw_rmse": 0.41442,
+      "work_j": 21.84162,
+      "jump_mm": 0.0
+    },
+    "reward": {
+      "n": 160,
+      "passed": 132,
+      "falls": 3,
+      "reasons": {
+        "pass_ok": 132,
+        "edge": 22,
+        "fall": 3,
+        "unstable": 3
+      },
+      "rms_tilt_deg": 3.44035,
+      "peak_tilt_deg": 11.04647,
+      "speed_rmse": 0.28469,
+      "yaw_rmse": 0.3548,
+      "work_j": 18.01393,
+      "jump_mm": 0.0
+    },
+    "stable": {
+      "n": 160,
+      "passed": 132,
+      "falls": 3,
+      "reasons": {
+        "pass_ok": 132,
+        "edge": 22,
+        "fall": 3,
+        "unstable": 3
+      },
+      "rms_tilt_deg": 3.44035,
+      "peak_tilt_deg": 11.04647,
+      "speed_rmse": 0.28469,
+      "yaw_rmse": 0.3548,
+      "work_j": 18.01393,
+      "jump_mm": 0.0
+    },
+    "vs_lqr": {
+      "passed": {
+        "delta": 11.875,
+        "interval": [
+          3.75,
+          20.0
+        ],
+        "positive": 33,
+        "negative": 14
+      },
+      "falls": {
+        "delta": 1.875,
+        "interval": [
+          0.0,
+          4.375
+        ],
+        "positive": 3,
+        "negative": 0
+      },
+      "rms_tilt_deg": {
+        "delta": -2.8531,
+        "interval": [
+          -3.4443,
+          -2.2173
+        ],
+        "positive": 22,
+        "negative": 138
+      },
+      "shared_pass_n": 99,
+      "cot_lqr": 0.24921,
+      "cot_stable": 0.10269
+    },
+    "vs_reward": {
+      "passed": {
+        "delta": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "positive": 0,
+        "negative": 0
+      },
+      "falls": {
+        "delta": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "positive": 0,
+        "negative": 0
+      },
+      "rms_tilt_deg": {
+        "delta": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "positive": 0,
+        "negative": 0
+      },
+      "shared_pass_n": 132,
+      "cot_reward": 0.11108,
+      "cot_stable": 0.11108
+    }
+  },
+  "angle_high": {
+    "lqr": {
+      "n": 160,
+      "passed": 72,
+      "falls": 4,
+      "reasons": {
+        "edge": 60,
+        "halt": 21,
+        "pass_ok": 72,
+        "fall": 4,
+        "timeout": 3
+      },
+      "rms_tilt_deg": 7.10693,
+      "peak_tilt_deg": 34.53067,
+      "speed_rmse": 0.48979,
+      "yaw_rmse": 0.79525,
+      "work_j": 125.10059,
+      "jump_mm": 0.0
+    },
+    "reward": {
+      "n": 160,
+      "passed": 106,
+      "falls": 7,
+      "reasons": {
+        "pass_ok": 106,
+        "edge": 36,
+        "fall": 7,
+        "unstable": 11
+      },
+      "rms_tilt_deg": 5.84597,
+      "peak_tilt_deg": 21.77538,
+      "speed_rmse": 0.55405,
+      "yaw_rmse": 0.69457,
+      "work_j": 44.56737,
+      "jump_mm": 0.0
+    },
+    "stable": {
+      "n": 160,
+      "passed": 106,
+      "falls": 7,
+      "reasons": {
+        "pass_ok": 106,
+        "edge": 36,
+        "fall": 7,
+        "unstable": 11
+      },
+      "rms_tilt_deg": 5.84597,
+      "peak_tilt_deg": 21.77538,
+      "speed_rmse": 0.55405,
+      "yaw_rmse": 0.69457,
+      "work_j": 44.56737,
+      "jump_mm": 0.0
+    },
+    "vs_lqr": {
+      "passed": {
+        "delta": 21.25,
+        "interval": [
+          11.875,
+          30.625
+        ],
+        "positive": 56,
+        "negative": 22
+      },
+      "falls": {
+        "delta": 1.875,
+        "interval": [
+          -1.875,
+          6.25
+        ],
+        "positive": 6,
+        "negative": 3
+      },
+      "rms_tilt_deg": {
+        "delta": -1.261,
+        "interval": [
+          -1.7391,
+          -0.7764
+        ],
+        "positive": 44,
+        "negative": 116
+      },
+      "shared_pass_n": 50,
+      "cot_lqr": 0.3033,
+      "cot_stable": 0.45472
+    },
+    "vs_reward": {
+      "passed": {
+        "delta": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "positive": 0,
+        "negative": 0
+      },
+      "falls": {
+        "delta": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "positive": 0,
+        "negative": 0
+      },
+      "rms_tilt_deg": {
+        "delta": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "positive": 0,
+        "negative": 0
+      },
+      "shared_pass_n": 106,
+      "cot_reward": 0.45549,
+      "cot_stable": 0.45549
+    }
+  },
+  "single": {
+    "lqr": {
+      "n": 320,
+      "passed": 81,
+      "falls": 15,
+      "reasons": {
+        "pass_ok": 81,
+        "halt": 193,
+        "edge": 8,
+        "timeout": 22,
+        "fall": 15,
+        "unstable": 1
+      },
+      "rms_tilt_deg": 6.30161,
+      "peak_tilt_deg": 26.75316,
+      "speed_rmse": 0.4517,
+      "yaw_rmse": 0.48108,
+      "work_j": 35.75038,
+      "jump_mm": 0.0
+    },
+    "reward": {
+      "n": 320,
+      "passed": 293,
+      "falls": 6,
+      "reasons": {
+        "pass_ok": 293,
+        "edge": 19,
+        "fall": 6,
+        "unstable": 1,
+        "timeout": 1
+      },
+      "rms_tilt_deg": 4.45278,
+      "peak_tilt_deg": 16.28225,
+      "speed_rmse": 0.2489,
+      "yaw_rmse": 0.43461,
+      "work_j": 26.65734,
+      "jump_mm": 0.0
+    },
+    "stable": {
+      "n": 320,
+      "passed": 293,
+      "falls": 6,
+      "reasons": {
+        "pass_ok": 293,
+        "edge": 19,
+        "fall": 6,
+        "unstable": 1,
+        "timeout": 1
+      },
+      "rms_tilt_deg": 4.45278,
+      "peak_tilt_deg": 16.28225,
+      "speed_rmse": 0.2489,
+      "yaw_rmse": 0.43461,
+      "work_j": 26.65734,
+      "jump_mm": 0.0
+    },
+    "vs_lqr": {
+      "passed": {
+        "delta": 66.25,
+        "interval": [
+          62.8125,
+          69.6875
+        ],
+        "positive": 212,
+        "negative": 0
+      },
+      "falls": {
+        "delta": -2.8125,
+        "interval": [
+          -5.0,
+          -0.625
+        ],
+        "positive": 5,
+        "negative": 14
+      },
+      "rms_tilt_deg": {
+        "delta": -1.8488,
+        "interval": [
+          -2.1732,
+          -1.5346
+        ],
+        "positive": 87,
+        "negative": 233
+      },
+      "shared_pass_n": 81,
+      "cot_lqr": 0.29191,
+      "cot_stable": 0.07998
+    },
+    "vs_reward": {
+      "passed": {
+        "delta": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "positive": 0,
+        "negative": 0
+      },
+      "falls": {
+        "delta": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "positive": 0,
+        "negative": 0
+      },
+      "rms_tilt_deg": {
+        "delta": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "positive": 0,
+        "negative": 0
+      },
+      "shared_pass_n": 293,
+      "cot_reward": 0.29691,
+      "cot_stable": 0.29691
+    }
+  },
+  "single_low": {
+    "lqr": {
+      "n": 160,
+      "passed": 78,
+      "falls": 2,
+      "reasons": {
+        "pass_ok": 78,
+        "halt": 64,
+        "edge": 7,
+        "timeout": 9,
+        "fall": 2
+      },
+      "rms_tilt_deg": 6.72236,
+      "peak_tilt_deg": 27.35184,
+      "speed_rmse": 0.46789,
+      "yaw_rmse": 0.47017,
+      "work_j": 42.66798,
+      "jump_mm": 0.0
+    },
+    "reward": {
+      "n": 160,
+      "passed": 144,
+      "falls": 4,
+      "reasons": {
+        "pass_ok": 144,
+        "edge": 11,
+        "unstable": 1,
+        "fall": 4
+      },
+      "rms_tilt_deg": 2.93992,
+      "peak_tilt_deg": 8.99308,
+      "speed_rmse": 0.22508,
+      "yaw_rmse": 0.29823,
+      "work_j": 13.27779,
+      "jump_mm": 0.0
+    },
+    "stable": {
+      "n": 160,
+      "passed": 144,
+      "falls": 4,
+      "reasons": {
+        "pass_ok": 144,
+        "edge": 11,
+        "unstable": 1,
+        "fall": 4
+      },
+      "rms_tilt_deg": 2.93992,
+      "peak_tilt_deg": 8.99308,
+      "speed_rmse": 0.22508,
+      "yaw_rmse": 0.29823,
+      "work_j": 13.27779,
+      "jump_mm": 0.0
+    },
+    "vs_lqr": {
+      "passed": {
+        "delta": 41.25,
+        "interval": [
+          34.375,
+          47.5
+        ],
+        "positive": 66,
+        "negative": 0
+      },
+      "falls": {
+        "delta": 1.25,
+        "interval": [
+          -1.25,
+          3.75
+        ],
+        "positive": 3,
+        "negative": 1
+      },
+      "rms_tilt_deg": {
+        "delta": -3.7824,
+        "interval": [
+          -4.2997,
+          -3.1956
+        ],
+        "positive": 14,
+        "negative": 146
+      },
+      "shared_pass_n": 78,
+      "cot_lqr": 0.282,
+      "cot_stable": 0.06363
+    },
+    "vs_reward": {
+      "passed": {
+        "delta": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "positive": 0,
+        "negative": 0
+      },
+      "falls": {
+        "delta": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "positive": 0,
+        "negative": 0
+      },
+      "rms_tilt_deg": {
+        "delta": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "positive": 0,
+        "negative": 0
+      },
+      "shared_pass_n": 144,
+      "cot_reward": 0.10079,
+      "cot_stable": 0.10079
+    }
+  },
+  "single_high": {
+    "lqr": {
+      "n": 160,
+      "passed": 3,
+      "falls": 13,
+      "reasons": {
+        "halt": 129,
+        "timeout": 13,
+        "fall": 13,
+        "edge": 1,
+        "pass_ok": 3,
+        "unstable": 1
+      },
+      "rms_tilt_deg": 5.88087,
+      "peak_tilt_deg": 26.15447,
+      "speed_rmse": 0.43552,
+      "yaw_rmse": 0.49199,
+      "work_j": 28.83277,
+      "jump_mm": 0.0
+    },
+    "reward": {
+      "n": 160,
+      "passed": 149,
+      "falls": 2,
+      "reasons": {
+        "pass_ok": 149,
+        "edge": 8,
+        "fall": 2,
+        "timeout": 1
+      },
+      "rms_tilt_deg": 5.96564,
+      "peak_tilt_deg": 23.57143,
+      "speed_rmse": 0.27271,
+      "yaw_rmse": 0.57098,
+      "work_j": 40.03689,
+      "jump_mm": 0.0
+    },
+    "stable": {
+      "n": 160,
+      "passed": 149,
+      "falls": 2,
+      "reasons": {
+        "pass_ok": 149,
+        "edge": 8,
+        "fall": 2,
+        "timeout": 1
+      },
+      "rms_tilt_deg": 5.96564,
+      "peak_tilt_deg": 23.57143,
+      "speed_rmse": 0.27271,
+      "yaw_rmse": 0.57098,
+      "work_j": 40.03689,
+      "jump_mm": 0.0
+    },
+    "vs_lqr": {
+      "passed": {
+        "delta": 91.25,
+        "interval": [
+          86.875,
+          95.0
+        ],
+        "positive": 146,
+        "negative": 0
+      },
+      "falls": {
+        "delta": -6.875,
+        "interval": [
+          -11.25,
+          -2.5
+        ],
+        "positive": 2,
+        "negative": 13
+      },
+      "rms_tilt_deg": {
+        "delta": 0.0848,
+        "interval": [
+          -0.5654,
+          0.7232
+        ],
+        "positive": 73,
+        "negative": 87
+      },
+      "shared_pass_n": 3,
+      "cot_lqr": 0.54964,
+      "cot_stable": 0.50504
+    },
+    "vs_reward": {
+      "passed": {
+        "delta": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "positive": 0,
+        "negative": 0
+      },
+      "falls": {
+        "delta": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "positive": 0,
+        "negative": 0
+      },
+      "rms_tilt_deg": {
+        "delta": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "positive": 0,
+        "negative": 0
+      },
+      "shared_pass_n": 149,
+      "cot_reward": 0.48646,
+      "cot_stable": 0.48646
+    }
+  },
+  "jump100": {
+    "lqr": {
+      "n": 400,
+      "passed": 291,
+      "falls": 19,
+      "reasons": {
+        "pass_ok": 291,
+        "unstable": 77,
+        "fall": 19,
+        "low": 13
+      },
+      "rms_tilt_deg": 3.30708,
+      "peak_tilt_deg": 11.47611,
+      "speed_rmse": 0.20809,
+      "yaw_rmse": 0.19084,
+      "work_j": 49.78476,
+      "jump_mm": 99.74408,
+      "landed": 372,
+      "settled": 362,
+      "within_0_5": 326,
+      "settle_median": 0.20333,
+      "rebound_n": 10,
+      "complete": 371
+    },
+    "reward": {
+      "n": 400,
+      "passed": 337,
+      "falls": 22,
+      "reasons": {
+        "pass_ok": 337,
+        "fall": 22,
+        "unstable": 40,
+        "low": 1
+      },
+      "rms_tilt_deg": 3.89514,
+      "peak_tilt_deg": 11.2106,
+      "speed_rmse": 0.21878,
+      "yaw_rmse": 0.43457,
+      "work_j": 24.77699,
+      "jump_mm": 124.06999,
+      "landed": 400,
+      "settled": 357,
+      "within_0_5": 316,
+      "settle_median": 0.22778,
+      "rebound_n": 21,
+      "complete": 390
+    },
+    "stable": {
+      "n": 400,
+      "passed": 353,
+      "falls": 17,
+      "reasons": {
+        "pass_ok": 353,
+        "fall": 17,
+        "unstable": 29,
+        "low": 1
+      },
+      "rms_tilt_deg": 3.2683,
+      "peak_tilt_deg": 9.65716,
+      "speed_rmse": 0.2146,
+      "yaw_rmse": 0.39482,
+      "work_j": 22.35113,
+      "jump_mm": 124.09071,
+      "landed": 400,
+      "settled": 366,
+      "within_0_5": 324,
+      "settle_median": 0.23889,
+      "rebound_n": 17,
+      "complete": 392
+    },
+    "vs_lqr": {
+      "passed": {
+        "delta": 15.5,
+        "interval": [
+          10.0,
+          21.0
+        ],
+        "positive": 79,
+        "negative": 17
+      },
+      "falls": {
+        "delta": -0.5,
+        "interval": [
+          -3.0,
+          2.0
+        ],
+        "positive": 10,
+        "negative": 12
+      },
+      "rms_tilt_deg": {
+        "delta": -0.0388,
+        "interval": [
+          -0.5088,
+          0.4391
+        ],
+        "positive": 202,
+        "negative": 198
+      },
+      "shared_pass_n": 174,
+      "cot_lqr": 0.20608,
+      "cot_stable": 0.21987
+    },
+    "vs_reward": {
+      "passed": {
+        "delta": 4.0,
+        "interval": [
+          1.5,
+          6.5
+        ],
+        "positive": 22,
+        "negative": 6
+      },
+      "falls": {
+        "delta": -1.25,
+        "interval": [
+          -3.25,
+          0.75
+        ],
+        "positive": 7,
+        "negative": 12
+      },
+      "rms_tilt_deg": {
+        "delta": -0.6268,
+        "interval": [
+          -0.9397,
+          -0.306
+        ],
+        "positive": 58,
+        "negative": 342
+      },
+      "shared_pass_n": 245,
+      "cot_reward": 0.24977,
+      "cot_stable": 0.24766
+    }
+  },
+  "static": {
+    "lqr": {
+      "n": 100,
+      "passed": 100,
+      "falls": 0,
+      "reasons": {
+        "pass_ok": 100
+      },
+      "rms_tilt_deg": 0.60764,
+      "peak_tilt_deg": 3.78291,
+      "speed_rmse": 0.03964,
+      "yaw_rmse": 0.03182,
+      "work_j": 5.13246,
+      "jump_mm": 109.32557
+    },
+    "reward": {
+      "n": 100,
+      "passed": 99,
+      "falls": 0,
+      "reasons": {
+        "pass_ok": 99,
+        "unstable": 1
+      },
+      "rms_tilt_deg": 0.7698,
+      "peak_tilt_deg": 2.90309,
+      "speed_rmse": 0.09409,
+      "yaw_rmse": 0.08822,
+      "work_j": 8.52798,
+      "jump_mm": 129.81984
+    },
+    "stable": {
+      "n": 100,
+      "passed": 100,
+      "falls": 0,
+      "reasons": {
+        "pass_ok": 100
+      },
+      "rms_tilt_deg": 0.6013,
+      "peak_tilt_deg": 2.51832,
+      "speed_rmse": 0.09213,
+      "yaw_rmse": 0.04073,
+      "work_j": 7.94448,
+      "jump_mm": 129.82686
+    },
+    "vs_lqr": {
+      "passed": {
+        "delta": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "positive": 0,
+        "negative": 0
+      },
+      "falls": {
+        "delta": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "positive": 0,
+        "negative": 0
+      },
+      "rms_tilt_deg": {
+        "delta": -0.0063,
+        "interval": [
+          -0.0509,
+          0.0463
+        ],
+        "positive": 38,
+        "negative": 62
+      },
+      "shared_pass_n": 0
+    },
+    "vs_reward": {
+      "passed": {
+        "delta": 1.0,
+        "interval": [
+          0.0,
+          3.0
+        ],
+        "positive": 1,
+        "negative": 0
+      },
+      "falls": {
+        "delta": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "positive": 0,
+        "negative": 0
+      },
+      "rms_tilt_deg": {
+        "delta": -0.1685,
+        "interval": [
+          -0.4019,
+          -0.0456
+        ],
+        "positive": 3,
+        "negative": 97
+      },
+      "shared_pass_n": 13,
+      "cot_reward": 0.87755,
+      "cot_stable": 0.84707
+    }
+  },
+  "forward55": {
+    "lqr": {
+      "n": 100,
+      "passed": 73,
+      "falls": 5,
+      "reasons": {
+        "pass_ok": 73,
+        "unstable": 22,
+        "fall": 5
+      },
+      "rms_tilt_deg": 3.51136,
+      "peak_tilt_deg": 12.35465,
+      "speed_rmse": 0.23754,
+      "yaw_rmse": 0.23888,
+      "work_j": 74.40723,
+      "jump_mm": 106.98034
+    },
+    "reward": {
+      "n": 100,
+      "passed": 88,
+      "falls": 3,
+      "reasons": {
+        "pass_ok": 88,
+        "unstable": 9,
+        "fall": 3
+      },
+      "rms_tilt_deg": 3.96748,
+      "peak_tilt_deg": 9.83695,
+      "speed_rmse": 0.22069,
+      "yaw_rmse": 0.42506,
+      "work_j": 22.89772,
+      "jump_mm": 124.13105
+    },
+    "stable": {
+      "n": 100,
+      "passed": 90,
+      "falls": 2,
+      "reasons": {
+        "pass_ok": 90,
+        "unstable": 8,
+        "fall": 2
+      },
+      "rms_tilt_deg": 3.12189,
+      "peak_tilt_deg": 8.28821,
+      "speed_rmse": 0.21509,
+      "yaw_rmse": 0.37687,
+      "work_j": 18.64839,
+      "jump_mm": 124.13073
+    },
+    "vs_lqr": {
+      "passed": {
+        "delta": 17.0,
+        "interval": [
+          7.0,
+          27.0
+        ],
+        "positive": 22,
+        "negative": 5
+      },
+      "falls": {
+        "delta": -3.0,
+        "interval": [
+          -7.0,
+          0.0
+        ],
+        "positive": 0,
+        "negative": 3
+      },
+      "rms_tilt_deg": {
+        "delta": -0.3895,
+        "interval": [
+          -1.2531,
+          0.5353
+        ],
+        "positive": 58,
+        "negative": 42
+      },
+      "shared_pass_n": 68,
+      "cot_lqr": 0.25027,
+      "cot_stable": 0.24072
+    },
+    "vs_reward": {
+      "passed": {
+        "delta": 2.0,
+        "interval": [
+          -3.0,
+          7.0
+        ],
+        "positive": 4,
+        "negative": 2
+      },
+      "falls": {
+        "delta": -1.0,
+        "interval": [
+          -3.0,
+          0.0
+        ],
+        "positive": 0,
+        "negative": 1
+      },
+      "rms_tilt_deg": {
+        "delta": -0.8456,
+        "interval": [
+          -1.5443,
+          -0.2556
+        ],
+        "positive": 7,
+        "negative": 93
+      },
+      "shared_pass_n": 86,
+      "cot_reward": 0.22772,
+      "cot_stable": 0.22887
+    }
+  },
+  "reverse55": {
+    "lqr": {
+      "n": 100,
+      "passed": 64,
+      "falls": 3,
+      "reasons": {
+        "unstable": 33,
+        "pass_ok": 64,
+        "fall": 3
+      },
+      "rms_tilt_deg": 3.98255,
+      "peak_tilt_deg": 11.68631,
+      "speed_rmse": 0.20174,
+      "yaw_rmse": 0.13808,
+      "work_j": 35.84902,
+      "jump_mm": 108.14611
+    },
+    "reward": {
+      "n": 100,
+      "passed": 85,
+      "falls": 11,
+      "reasons": {
+        "pass_ok": 85,
+        "fall": 11,
+        "unstable": 4
+      },
+      "rms_tilt_deg": 3.62884,
+      "peak_tilt_deg": 12.44266,
+      "speed_rmse": 0.2192,
+      "yaw_rmse": 0.31361,
+      "work_j": 18.68537,
+      "jump_mm": 128.174
+    },
+    "stable": {
+      "n": 100,
+      "passed": 89,
+      "falls": 6,
+      "reasons": {
+        "pass_ok": 89,
+        "fall": 6,
+        "unstable": 5
+      },
+      "rms_tilt_deg": 3.46236,
+      "peak_tilt_deg": 10.38109,
+      "speed_rmse": 0.21948,
+      "yaw_rmse": 0.31561,
+      "work_j": 21.46209,
+      "jump_mm": 128.20804
+    },
+    "vs_lqr": {
+      "passed": {
+        "delta": 25.0,
+        "interval": [
+          14.0,
+          36.0
+        ],
+        "positive": 32,
+        "negative": 7
+      },
+      "falls": {
+        "delta": 3.0,
+        "interval": [
+          -2.0,
+          8.0
+        ],
+        "positive": 5,
+        "negative": 2
+      },
+      "rms_tilt_deg": {
+        "delta": -0.5202,
+        "interval": [
+          -1.5059,
+          0.5425
+        ],
+        "positive": 53,
+        "negative": 47
+      },
+      "shared_pass_n": 57,
+      "cot_lqr": 0.16425,
+      "cot_stable": 0.21436
+    },
+    "vs_reward": {
+      "passed": {
+        "delta": 4.0,
+        "interval": [
+          -1.0,
+          10.0
+        ],
+        "positive": 6,
+        "negative": 2
+      },
+      "falls": {
+        "delta": -5.0,
+        "interval": [
+          -11.0,
+          1.0
+        ],
+        "positive": 2,
+        "negative": 7
+      },
+      "rms_tilt_deg": {
+        "delta": -0.1665,
+        "interval": [
+          -0.7758,
+          0.4604
+        ],
+        "positive": 25,
+        "negative": 75
+      },
+      "shared_pass_n": 83,
+      "cot_reward": 0.21559,
+      "cot_stable": 0.21286
+    }
+  },
+  "forward80": {
+    "lqr": {
+      "n": 100,
+      "passed": 54,
+      "falls": 11,
+      "reasons": {
+        "pass_ok": 54,
+        "unstable": 22,
+        "fall": 11,
+        "low": 13
+      },
+      "rms_tilt_deg": 5.12677,
+      "peak_tilt_deg": 18.08058,
+      "speed_rmse": 0.35344,
+      "yaw_rmse": 0.35457,
+      "work_j": 83.75033,
+      "jump_mm": 74.52431
+    },
+    "reward": {
+      "n": 100,
+      "passed": 65,
+      "falls": 8,
+      "reasons": {
+        "pass_ok": 65,
+        "unstable": 26,
+        "fall": 8,
+        "low": 1
+      },
+      "rms_tilt_deg": 7.21445,
+      "peak_tilt_deg": 19.65971,
+      "speed_rmse": 0.34112,
+      "yaw_rmse": 0.91139,
+      "work_j": 48.99689,
+      "jump_mm": 114.15505
+    },
+    "stable": {
+      "n": 100,
+      "passed": 74,
+      "falls": 9,
+      "reasons": {
+        "pass_ok": 74,
+        "fall": 9,
+        "unstable": 16,
+        "low": 1
+      },
+      "rms_tilt_deg": 5.88764,
+      "peak_tilt_deg": 17.44102,
+      "speed_rmse": 0.33171,
+      "yaw_rmse": 0.84609,
+      "work_j": 41.34956,
+      "jump_mm": 114.1972
+    },
+    "vs_lqr": {
+      "passed": {
+        "delta": 20.0,
+        "interval": [
+          10.0,
+          30.0
+        ],
+        "positive": 25,
+        "negative": 5
+      },
+      "falls": {
+        "delta": -2.0,
+        "interval": [
+          -9.0,
+          5.0
+        ],
+        "positive": 5,
+        "negative": 7
+      },
+      "rms_tilt_deg": {
+        "delta": 0.7609,
+        "interval": [
+          -0.3405,
+          1.9194
+        ],
+        "positive": 53,
+        "negative": 47
+      },
+      "shared_pass_n": 49,
+      "cot_lqr": 0.19342,
+      "cot_stable": 0.19732
+    },
+    "vs_reward": {
+      "passed": {
+        "delta": 9.0,
+        "interval": [
+          2.0,
+          16.0
+        ],
+        "positive": 11,
+        "negative": 2
+      },
+      "falls": {
+        "delta": 1.0,
+        "interval": [
+          -5.0,
+          7.0
+        ],
+        "positive": 5,
+        "negative": 4
+      },
+      "rms_tilt_deg": {
+        "delta": -1.3268,
+        "interval": [
+          -2.1741,
+          -0.5189
+        ],
+        "positive": 23,
+        "negative": 77
+      },
+      "shared_pass_n": 63,
+      "cot_reward": 0.19536,
+      "cot_stable": 0.19547
+    }
+  },
+  "paired_landing": {
+    "n": 389,
+    "land_rms_reward": 3.98776,
+    "land_rms_stable": 3.4457,
+    "land_rms_interval": [
+      -0.75194,
+      -0.33258
+    ],
+    "land_peak_reward": 6.29873,
+    "land_peak_stable": 5.48199,
+    "land_peak_interval": [
+      -1.17848,
+      -0.46006
+    ],
+    "rebound_ms_reward": 1.95661,
+    "rebound_ms_stable": 1.45671,
+    "rebound_ms_interval": [
+      -1.57105,
+      0.39982
+    ]
+  }
+}

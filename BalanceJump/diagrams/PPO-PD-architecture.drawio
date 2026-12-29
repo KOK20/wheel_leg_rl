@@ -1,0 +1,408 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" compressed="false">
+  <diagram name="串联腿机器人 · PPO + PD 双闭环控制" id="串联腿机器人-PPO-PD">
+    <mxGraphModel dx="1600" dy="1923" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1923" background="#ffffff" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="operator" value="键盘输入" style="rounded=1;arcSize=27;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=18;fontColor=#232323;fillColor=#f2f2f2;strokeColor=#dddddd;strokeWidth=1.35;" vertex="1" parent="1">
+          <mxGeometry x="1317.0" y="21.0" width="158" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="command" value="目标速度、转向角速度、跳跃请求" style="rounded=1;arcSize=27;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=18;fontColor=#232323;fillColor=#f2f2f2;strokeColor=#dddddd;strokeWidth=1.35;" vertex="1" parent="1">
+          <mxGeometry x="1222.0" y="125.0" width="348" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="manager" value="PPO 外环策略调度（180 Hz）" style="rounded=1;arcSize=27;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=18;fontColor=#232323;fillColor=#fafafa;strokeColor=#dddddd;strokeWidth=1.35;dashed=1;dashPattern=3 2;" vertex="1" parent="1">
+          <mxGeometry x="1242.0" y="229.0" width="308" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="impactGate" value="触坎响应与越坎分类网络（3 帧）" style="rounded=1;arcSize=27;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=18;fontColor=#232323;fillColor=#f2f2f2;strokeColor=#dddddd;strokeWidth=1.35;" vertex="1" parent="1">
+          <mxGeometry x="103.0" y="438.0" width="334" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="balance" value="平衡与行驶策略" style="rounded=1;arcSize=27;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=18;fontColor=#232323;fillColor=#f2f2f2;strokeColor=#dddddd;strokeWidth=1.35;" vertex="1" parent="1">
+          <mxGeometry x="497.0" y="438.0" width="206" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="jumpInit" value="跳跃策略（保持速度指令）" style="rounded=1;arcSize=27;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=18;fontColor=#232323;fillColor=#f2f2f2;strokeColor=#dddddd;strokeWidth=1.35;" vertex="1" parent="1">
+          <mxGeometry x="724.0" y="438.0" width="258" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="diffSelect" value="差动策略选择" style="rounded=1;arcSize=27;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=18;fontColor=#232323;fillColor=#f2f2f2;strokeColor=#dddddd;strokeWidth=1.35;" vertex="1" parent="1">
+          <mxGeometry x="1187.0" y="438.0" width="206" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="rollOver" value="低坎直接滚越" style="rounded=1;arcSize=27;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=18;fontColor=#232323;fillColor=#f2f2f2;strokeColor=#dddddd;strokeWidth=1.35;" vertex="1" parent="1">
+          <mxGeometry x="61.0" y="546.0" width="168" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="climb" value="高坎支撑 → 收轮 → 起身" style="rounded=1;arcSize=27;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=18;fontColor=#232323;fillColor=#f2f2f2;strokeColor=#dddddd;strokeWidth=1.35;" vertex="1" parent="1">
+          <mxGeometry x="263.0" y="546.0" width="260" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="jump" value="下蹲 → 蹬伸 → 落地缓冲" style="rounded=1;arcSize=27;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=18;fontColor=#232323;fillColor=#f2f2f2;strokeColor=#dddddd;strokeWidth=1.35;" vertex="1" parent="1">
+          <mxGeometry x="727.0" y="546.0" width="252" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="defaultDiff" value="基础差动策略" style="rounded=1;arcSize=27;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=18;fontColor=#232323;fillColor=#f2f2f2;strokeColor=#dddddd;strokeWidth=1.35;" vertex="1" parent="1">
+          <mxGeometry x="1042.0" y="546.0" width="172" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="turn" value="行驶转弯 / 原地旋转 / 制动" style="rounded=1;arcSize=27;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=18;fontColor=#232323;fillColor=#f2f2f2;strokeColor=#dddddd;strokeWidth=1.35;" vertex="1" parent="1">
+          <mxGeometry x="1243.0" y="546.0" width="294" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="common" value="三路共模动作（髋、膝、轮）" style="rounded=1;arcSize=27;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=18;fontColor=#232323;fillColor=#f2f2f2;strokeColor=#dddddd;strokeWidth=1.35;" vertex="1" parent="1">
+          <mxGeometry x="460.0" y="677.0" width="280" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="differential" value="三路差动动作（髋、膝、轮）" style="rounded=1;arcSize=27;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=18;fontColor=#232323;fillColor=#f2f2f2;strokeColor=#dddddd;strokeWidth=1.35;" vertex="1" parent="1">
+          <mxGeometry x="1150.0" y="677.0" width="280" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="mix" value="左右动作合成（6 路）" style="rounded=1;arcSize=27;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=18;fontColor=#232323;fillColor=#f2f2f2;strokeColor=#dddddd;strokeWidth=1.35;" vertex="1" parent="1">
+          <mxGeometry x="801.0" y="794.0" width="268" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="jumpResidual" value="跳跃残差修正网络" style="rounded=1;arcSize=27;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=18;fontColor=#232323;fillColor=#f2f2f2;strokeColor=#dddddd;strokeWidth=1.35;" vertex="1" parent="1">
+          <mxGeometry x="505.0" y="898.0" width="238" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="rollResidual" value="快速滚越残差修正网络" style="rounded=1;arcSize=27;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=18;fontColor=#232323;fillColor=#f2f2f2;strokeColor=#dddddd;strokeWidth=1.35;" vertex="1" parent="1">
+          <mxGeometry x="1116.0" y="898.0" width="260" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="targets" value="目标换算与限幅（180 Hz）" style="rounded=1;arcSize=27;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=18;fontColor=#232323;fillColor=#f2f2f2;strokeColor=#dddddd;strokeWidth=1.35;" vertex="1" parent="1">
+          <mxGeometry x="786.0" y="1002.0" width="298" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="legTarget" value="左右髋、膝目标角度（4 路）" style="rounded=1;arcSize=27;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=18;fontColor=#232323;fillColor=#f2f2f2;strokeColor=#dddddd;strokeWidth=1.35;" vertex="1" parent="1">
+          <mxGeometry x="584.0" y="1106.0" width="302" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="wheelTarget" value="左右轮毂目标转速（2 路）" style="rounded=1;arcSize=27;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=18;fontColor=#232323;fillColor=#f2f2f2;strokeColor=#dddddd;strokeWidth=1.35;" vertex="1" parent="1">
+          <mxGeometry x="984.0" y="1106.0" width="302" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="legRef" value="髋膝目标轨迹与增益调度" style="rounded=1;arcSize=27;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=18;fontColor=#232323;fillColor=#f2f2f2;strokeColor=#dddddd;strokeWidth=1.35;" vertex="1" parent="1">
+          <mxGeometry x="595.0" y="1210.0" width="280" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="wheelRef" value="轮速给定与轮角轨迹生成" style="rounded=1;arcSize=27;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=18;fontColor=#232323;fillColor=#f2f2f2;strokeColor=#dddddd;strokeWidth=1.35;" vertex="1" parent="1">
+          <mxGeometry x="995.0" y="1210.0" width="280" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="pd" value="六路 PD 内环（1800 Hz）" style="rounded=1;arcSize=27;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=18;fontColor=#232323;fillColor=#fafafa;strokeColor=#dddddd;strokeWidth=1.35;dashed=1;dashPattern=3 2;" vertex="1" parent="1">
+          <mxGeometry x="781.0" y="1314.0" width="308" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="motorTorque" value="六路力矩限幅（髋、膝、轮毂）" style="rounded=1;arcSize=27;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=18;fontColor=#232323;fillColor=#f2f2f2;strokeColor=#dddddd;strokeWidth=1.35;" vertex="1" parent="1">
+          <mxGeometry x="771.0" y="1418.0" width="328" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="robot" value="MuJoCo 机器人（1800 Hz）" style="rounded=1;arcSize=27;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=18;fontColor=#232323;fillColor=#f2f2f2;strokeColor=#dddddd;strokeWidth=1.35;" vertex="1" parent="1">
+          <mxGeometry x="793.0" y="1522.0" width="284" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="imu" value="IMU（10 路）" style="rounded=1;arcSize=27;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=18;fontColor=#232323;fillColor=#f2f2f2;strokeColor=#dddddd;strokeWidth=1.35;" vertex="1" parent="1">
+          <mxGeometry x="719.0" y="1630.0" width="164" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="motors" value="六个电机反馈（18 路）" style="rounded=1;arcSize=27;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=18;fontColor=#232323;fillColor=#f2f2f2;strokeColor=#dddddd;strokeWidth=1.35;" vertex="1" parent="1">
+          <mxGeometry x="943.0" y="1630.0" width="252" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="feedback" value="28 路传感器反馈" style="rounded=1;arcSize=27;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=18;fontColor=#232323;fillColor=#f2f2f2;strokeColor=#dddddd;strokeWidth=1.35;" vertex="1" parent="1">
+          <mxGeometry x="821.0" y="1736.0" width="228" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="history" value="观测编码与历史帧缓存" style="rounded=1;arcSize=27;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=18;fontColor=#232323;fillColor=#f2f2f2;strokeColor=#dddddd;strokeWidth=1.35;" vertex="1" parent="1">
+          <mxGeometry x="810.0" y="1838.0" width="250" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="e_operator_command" style="edgeStyle=none;noEdgeStyle=1;rounded=1;html=1;strokeColor=#a4a5a9;strokeWidth=1.75;endArrow=block;endFill=1;endSize=7;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="operator" target="command">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_command_manager" style="edgeStyle=none;noEdgeStyle=1;rounded=1;html=1;strokeColor=#a4a5a9;strokeWidth=1.75;endArrow=block;endFill=1;endSize=7;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="command" target="manager">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_manager_impactGate" style="edgeStyle=none;noEdgeStyle=1;rounded=1;html=1;strokeColor=#a4a5a9;strokeWidth=1.75;endArrow=block;endFill=1;endSize=7;exitX=0.17;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="manager" target="impactGate">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1294.36" y="311" />
+              <mxPoint x="270.0" y="311" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_manager_balance" style="edgeStyle=none;noEdgeStyle=1;rounded=1;html=1;strokeColor=#a4a5a9;strokeWidth=1.75;endArrow=block;endFill=1;endSize=7;exitX=0.39;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="manager" target="balance">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1362.12" y="330" />
+              <mxPoint x="600.0" y="330" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_manager_jumpInit" style="edgeStyle=none;noEdgeStyle=1;rounded=1;html=1;strokeColor=#a4a5a9;strokeWidth=1.75;endArrow=block;endFill=1;endSize=7;exitX=0.61;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="manager" target="jumpInit">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1429.88" y="349" />
+              <mxPoint x="853.0" y="349" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_manager_diffSelect" style="edgeStyle=none;noEdgeStyle=1;rounded=1;html=1;strokeColor=#a4a5a9;strokeWidth=1.75;endArrow=block;endFill=1;endSize=7;exitX=0.83;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="manager" target="diffSelect">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1497.64" y="368" />
+              <mxPoint x="1290.0" y="368" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_impactGate_rollOver" style="edgeStyle=none;noEdgeStyle=1;rounded=1;html=1;strokeColor=#a4a5a9;strokeWidth=1.75;endArrow=block;endFill=1;endSize=7;exitX=0.36;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="impactGate" target="rollOver">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="223.24" y="524" />
+              <mxPoint x="145.0" y="524" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_impactGate_climb" style="edgeStyle=none;noEdgeStyle=1;rounded=1;html=1;strokeColor=#a4a5a9;strokeWidth=1.75;endArrow=block;endFill=1;endSize=7;exitX=0.64;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="impactGate" target="climb">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="316.76" y="524" />
+              <mxPoint x="393.0" y="524" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_jumpInit_jump" style="edgeStyle=none;noEdgeStyle=1;rounded=1;html=1;strokeColor=#a4a5a9;strokeWidth=1.75;endArrow=block;endFill=1;endSize=7;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="jumpInit" target="jump">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_diffSelect_defaultDiff" style="edgeStyle=none;noEdgeStyle=1;rounded=1;html=1;strokeColor=#a4a5a9;strokeWidth=1.75;endArrow=block;endFill=1;endSize=7;exitX=0.36;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="diffSelect" target="defaultDiff">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1261.16" y="524" />
+              <mxPoint x="1128.0" y="524" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_diffSelect_turn" style="edgeStyle=none;noEdgeStyle=1;rounded=1;html=1;strokeColor=#a4a5a9;strokeWidth=1.75;endArrow=block;endFill=1;endSize=7;exitX=0.64;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="diffSelect" target="turn">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1318.84" y="524" />
+              <mxPoint x="1390.0" y="524" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_rollOver_common" style="edgeStyle=none;noEdgeStyle=1;rounded=1;html=1;strokeColor=#a4a5a9;strokeWidth=1.75;endArrow=block;endFill=1;endSize=7;exitX=0.5;exitY=1;entryX=0.19;entryY=0;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="rollOver" target="common">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="145.0" y="649" />
+              <mxPoint x="513.2" y="649" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_climb_common" style="edgeStyle=none;noEdgeStyle=1;rounded=1;html=1;strokeColor=#a4a5a9;strokeWidth=1.75;endArrow=block;endFill=1;endSize=7;exitX=0.5;exitY=1;entryX=0.345;entryY=0;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="climb" target="common">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="393.0" y="630" />
+              <mxPoint x="556.6" y="630" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_balance_common" style="edgeStyle=none;noEdgeStyle=1;rounded=1;html=1;strokeColor=#a4a5a9;strokeWidth=1.75;endArrow=block;endFill=1;endSize=7;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="balance" target="common">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_jump_common" style="edgeStyle=none;noEdgeStyle=1;rounded=1;html=1;strokeColor=#a4a5a9;strokeWidth=1.75;endArrow=block;endFill=1;endSize=7;exitX=0.5;exitY=1;entryX=0.77;entryY=0;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="jump" target="common">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="853.0" y="638" />
+              <mxPoint x="675.6" y="638" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_defaultDiff_differential" style="edgeStyle=none;noEdgeStyle=1;rounded=1;html=1;strokeColor=#a4a5a9;strokeWidth=1.75;endArrow=block;endFill=1;endSize=7;exitX=0.5;exitY=1;entryX=0.29;entryY=0;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="defaultDiff" target="differential">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1128.0" y="638" />
+              <mxPoint x="1231.2" y="638" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_turn_differential" style="edgeStyle=none;noEdgeStyle=1;rounded=1;html=1;strokeColor=#a4a5a9;strokeWidth=1.75;endArrow=block;endFill=1;endSize=7;exitX=0.5;exitY=1;entryX=0.71;entryY=0;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="turn" target="differential">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1390.0" y="638" />
+              <mxPoint x="1348.8" y="638" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_common_mix" style="edgeStyle=none;noEdgeStyle=1;rounded=1;html=1;strokeColor=#a4a5a9;strokeWidth=1.75;endArrow=block;endFill=1;endSize=7;exitX=0.5;exitY=1;entryX=0.3;entryY=0;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="common" target="mix">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="600.0" y="766" />
+              <mxPoint x="881.4" y="766" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_differential_mix" style="edgeStyle=none;noEdgeStyle=1;rounded=1;html=1;strokeColor=#a4a5a9;strokeWidth=1.75;endArrow=block;endFill=1;endSize=7;exitX=0.5;exitY=1;entryX=0.7;entryY=0;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="differential" target="mix">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1290.0" y="766" />
+              <mxPoint x="988.6" y="766" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_mix_jumpResidual" style="edgeStyle=none;noEdgeStyle=1;rounded=1;html=1;strokeColor=#a4a5a9;strokeWidth=1.75;endArrow=block;endFill=1;endSize=7;exitX=0.23;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="mix" target="jumpResidual">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="862.64" y="878" />
+              <mxPoint x="624.0" y="878" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_mix_rollResidual" style="edgeStyle=none;noEdgeStyle=1;rounded=1;html=1;strokeColor=#a4a5a9;strokeWidth=1.75;endArrow=block;endFill=1;endSize=7;exitX=0.77;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="mix" target="rollResidual">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1007.36" y="878" />
+              <mxPoint x="1246.0" y="878" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_mix_targets" style="edgeStyle=none;noEdgeStyle=1;rounded=1;html=1;strokeColor=#a4a5a9;strokeWidth=1.75;endArrow=block;endFill=1;endSize=7;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="mix" target="targets">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_jumpResidual_targets" style="edgeStyle=none;noEdgeStyle=1;rounded=1;html=1;strokeColor=#a4a5a9;strokeWidth=1.75;endArrow=block;endFill=1;endSize=7;exitX=0.5;exitY=1;entryX=0.23;entryY=0;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="jumpResidual" target="targets">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="624.0" y="982" />
+              <mxPoint x="854.54" y="982" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_rollResidual_targets" style="edgeStyle=none;noEdgeStyle=1;rounded=1;html=1;strokeColor=#a4a5a9;strokeWidth=1.75;endArrow=block;endFill=1;endSize=7;exitX=0.5;exitY=1;entryX=0.77;entryY=0;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="rollResidual" target="targets">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1246.0" y="982" />
+              <mxPoint x="1015.46" y="982" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_targets_legTarget" style="edgeStyle=none;noEdgeStyle=1;rounded=1;html=1;strokeColor=#a4a5a9;strokeWidth=1.75;endArrow=block;endFill=1;endSize=7;exitX=0.3;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="targets" target="legTarget">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="875.4" y="1086" />
+              <mxPoint x="735.0" y="1086" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_targets_wheelTarget" style="edgeStyle=none;noEdgeStyle=1;rounded=1;html=1;strokeColor=#a4a5a9;strokeWidth=1.75;endArrow=block;endFill=1;endSize=7;exitX=0.7;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="targets" target="wheelTarget">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="994.6" y="1086" />
+              <mxPoint x="1135.0" y="1086" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_legTarget_legRef" style="edgeStyle=none;noEdgeStyle=1;rounded=1;html=1;strokeColor=#a4a5a9;strokeWidth=1.75;endArrow=block;endFill=1;endSize=7;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="legTarget" target="legRef">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_wheelTarget_wheelRef" style="edgeStyle=none;noEdgeStyle=1;rounded=1;html=1;strokeColor=#a4a5a9;strokeWidth=1.75;endArrow=block;endFill=1;endSize=7;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="wheelTarget" target="wheelRef">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_legRef_pd" style="edgeStyle=none;noEdgeStyle=1;rounded=1;html=1;strokeColor=#a4a5a9;strokeWidth=1.75;endArrow=block;endFill=1;endSize=7;exitX=0.5;exitY=1;entryX=0.28;entryY=0;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="legRef" target="pd">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="735.0" y="1294" />
+              <mxPoint x="867.24" y="1294" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_wheelRef_pd" style="edgeStyle=none;noEdgeStyle=1;rounded=1;html=1;strokeColor=#a4a5a9;strokeWidth=1.75;endArrow=block;endFill=1;endSize=7;exitX=0.5;exitY=1;entryX=0.72;entryY=0;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="wheelRef" target="pd">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1135.0" y="1294" />
+              <mxPoint x="1002.76" y="1294" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_pd_motorTorque" style="edgeStyle=none;noEdgeStyle=1;rounded=1;html=1;strokeColor=#a4a5a9;strokeWidth=1.75;endArrow=block;endFill=1;endSize=7;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="pd" target="motorTorque">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_motorTorque_robot" style="edgeStyle=none;noEdgeStyle=1;rounded=1;html=1;strokeColor=#a4a5a9;strokeWidth=1.75;endArrow=block;endFill=1;endSize=7;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="motorTorque" target="robot">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_robot_imu" style="edgeStyle=none;noEdgeStyle=1;rounded=1;html=1;strokeColor=#a4a5a9;strokeWidth=1.75;endArrow=block;endFill=1;endSize=7;exitX=0.34;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="robot" target="imu">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="889.56" y="1608" />
+              <mxPoint x="801.0" y="1608" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_robot_motors" style="edgeStyle=none;noEdgeStyle=1;rounded=1;html=1;strokeColor=#a4a5a9;strokeWidth=1.75;endArrow=block;endFill=1;endSize=7;exitX=0.66;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="robot" target="motors">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="980.44" y="1608" />
+              <mxPoint x="1069.0" y="1608" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_imu_feedback" style="edgeStyle=none;noEdgeStyle=1;rounded=1;html=1;strokeColor=#a4a5a9;strokeWidth=1.75;endArrow=block;endFill=1;endSize=7;exitX=0.5;exitY=1;entryX=0.3;entryY=0;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="imu" target="feedback">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="801.0" y="1715" />
+              <mxPoint x="889.4" y="1715" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_motors_feedback" style="edgeStyle=none;noEdgeStyle=1;rounded=1;html=1;strokeColor=#a4a5a9;strokeWidth=1.75;endArrow=block;endFill=1;endSize=7;exitX=0.5;exitY=1;entryX=0.7;entryY=0;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="motors" target="feedback">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1069.0" y="1715" />
+              <mxPoint x="980.6" y="1715" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_feedback_history" style="edgeStyle=none;noEdgeStyle=1;rounded=1;html=1;strokeColor=#a4a5a9;strokeWidth=1.75;endArrow=block;endFill=1;endSize=7;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="feedback" target="history">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_history_manager" style="edgeStyle=none;noEdgeStyle=1;rounded=1;html=1;strokeColor=#a4a5a9;strokeWidth=1.75;endArrow=block;endFill=1;endSize=7;exitX=0;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="history" target="manager">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="22" y="1870" />
+              <mxPoint x="22" y="261" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_feedback_targets" style="edgeStyle=none;noEdgeStyle=1;rounded=1;html=1;strokeColor=#a4a5a9;strokeWidth=1.75;endArrow=block;endFill=1;endSize=7;exitX=0;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="feedback" target="targets">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="316" y="1768" />
+              <mxPoint x="316" y="1034" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_motors_pd" style="edgeStyle=none;noEdgeStyle=1;rounded=1;html=1;strokeColor=#a4a5a9;strokeWidth=1.75;endArrow=block;endFill=1;endSize=7;exitX=1;exitY=0.5;entryX=1;entryY=0.5;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="motors" target="pd">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1414" y="1662" />
+              <mxPoint x="1414" y="1346" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label_manager_impactGate" value="检测到冲击" style="rounded=1;arcSize=50;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=16;fontColor=#232323;fillColor=#fafafa;strokeColor=#d6d6d6;strokeWidth=1.35;" vertex="1" parent="e_manager_impactGate" connectable="0">
+          <mxGeometry x="0.93671752" y="0" width="137" height="33" as="geometry" relative="1">
+            <mxPoint x="-68.5" y="-16.5" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label_manager_balance" value="正常行驶" style="rounded=1;arcSize=50;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=16;fontColor=#232323;fillColor=#fafafa;strokeColor=#d6d6d6;strokeWidth=1.35;" vertex="1" parent="e_manager_balance" connectable="0">
+          <mxGeometry x="0.91842314" y="0" width="110" height="33" as="geometry" relative="1">
+            <mxPoint x="-55.0" y="-16.5" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label_manager_jumpInit" value="通过起跳检查" style="rounded=1;arcSize=50;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=16;fontColor=#232323;fillColor=#fafafa;strokeColor=#d6d6d6;strokeWidth=1.35;" vertex="1" parent="e_manager_jumpInit" connectable="0">
+          <mxGeometry x="0.89748989" y="0" width="154" height="33" as="geometry" relative="1">
+            <mxPoint x="-77.0" y="-16.5" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label_manager_diffSelect" value="并行差动控制" style="rounded=1;arcSize=50;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=16;fontColor=#232323;fillColor=#fafafa;strokeColor=#d6d6d6;strokeWidth=1.35;" vertex="1" parent="e_manager_diffSelect" connectable="0">
+          <mxGeometry x="0.79015426" y="0" width="146" height="33" as="geometry" relative="1">
+            <mxPoint x="-73.0" y="-16.5" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label_mix_targets" value="其余动作" style="rounded=1;arcSize=50;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=16;fontColor=#232323;fillColor=#fafafa;strokeColor=#d6d6d6;strokeWidth=1.35;" vertex="1" parent="e_mix_targets" connectable="0">
+          <mxGeometry x="0.0" y="0" width="132" height="33" as="geometry" relative="1">
+            <mxPoint x="-66.0" y="-16.5" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label_feedback_targets" value="当前髋膝角度与轮速" style="rounded=1;arcSize=50;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=16;fontColor=#232323;fillColor=#fafafa;strokeColor=#d6d6d6;strokeWidth=1.35;" vertex="1" parent="e_feedback_targets" connectable="0">
+          <mxGeometry x="0.02047981" y="0" width="210" height="33" as="geometry" relative="1">
+            <mxPoint x="-105.0" y="-16.5" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label_motors_pd" value="电机角度与角速度（12 路）" style="rounded=1;arcSize=50;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=16;fontColor=#232323;fillColor=#fafafa;strokeColor=#d6d6d6;strokeWidth=1.35;" vertex="1" parent="e_motors_pd" connectable="0">
+          <mxGeometry x="-0.12325581" y="0" width="244" height="33" as="geometry" relative="1">
+            <mxPoint x="-122.0" y="-16.5" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label_history_manager" value="策略反馈（180 Hz）" style="rounded=1;arcSize=50;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=16;fontColor=#232323;fillColor=#fafafa;strokeColor=#d6d6d6;strokeWidth=1.35;" vertex="1" parent="e_history_manager" connectable="0">
+          <mxGeometry x="0.63671551" y="0" width="202" height="33" as="geometry" relative="1">
+            <mxPoint x="-101.0" y="-16.5" as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

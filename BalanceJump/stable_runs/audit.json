@@ -1,0 +1,120 @@
+{
+  "rounds": 2000,
+  "samples": 9600000,
+  "physics_steps": 96000000,
+  "versions": {
+    "python": "3.12.3",
+    "torch": "2.15.0+cpu",
+    "numpy": "2.5.5",
+    "mujoco": "4.1.0"
+  },
+  "branches": [
+    {
+      "actor": "turn",
+      "iteration": 500,
+      "config": {
+        "envs": 120,
+        "steps": 40,
+        "epochs": 3,
+        "threads": 15,
+        "seed": 88432,
+        "noise": 0.35,
+        "lr": 0.00014,
+        "gamma": 0.988,
+        "lam": 0.952,
+        "source": "ppo/arena_turn.npz",
+        "iters": 500,
+        "out": "stable_runs/turn",
+        "save": 50,
+        "task": 9,
+        "scale": 2.6
+      },
+      "policy_samples": 2400000,
+      "optimizer_steps": 6000,
+      "source_sha256": "a7d27cd85868cd756ad1d121225d3606b6ea94b14b5f3c6a670d88d79948928d",
+      "checkpoint_sha256": "60255cc970103481283a8c85fe76a0ee182badd458e8296dfceef13f75354ac9",
+      "last_sha256": "7cd5b3a3520b33d3dcc5a60d3ca2eff1fceaaf8f3caf3bb4dfb8f69200646a14"
+    },
+    {
+      "actor": "damp",
+      "iteration": 500,
+      "config": {
+        "envs": 120,
+        "steps": 40,
+        "epochs": 3,
+        "threads": 15,
+        "variant": 1,
+        "seed": 88900,
+        "noise": 0.48,
+        "lr": 0.00018,
+        "gamma": 0.991,
+        "lam": 0.957,
+        "source": "reward_final/landing/actor_300.npz",
+        "iters": 500,
+        "out": "stable_runs/damp",
+        "save": 50,
+        "task": 9,
+        "scale": 2.6
+      },
+      "policy_samples": 2400000,
+      "optimizer_steps": 6000,
+      "source_sha256": "576e0365a1685bf427936fd33fde7c0d1cb7c167fbb6d14340f7ba3677da5ece",
+      "checkpoint_sha256": "a31190c793145ba0e20f43c6e0cccf0f14e72ef7ec492d76fcd822c8d3511d1b",
+      "last_sha256": "afd83897c4485db0003204663280314abaa1a90b97e311322c281d7ba5acd8ac"
+    },
+    {
+      "actor": "settle",
+      "iteration": 500,
+      "config": {
+        "envs": 120,
+        "steps": 40,
+        "epochs": 3,
+        "threads": 15,
+        "variant": 2,
+        "seed": 89500,
+        "noise": 0.5,
+        "lr": 0.00023,
+        "gamma": 0.991,
+        "lam": 0.957,
+        "source": "reward_final/landing/actor_300.npz",
+        "iters": 500,
+        "out": "stable_runs/settle",
+        "save": 50,
+        "task": 9,
+        "scale": 2.6
+      },
+      "policy_samples": 2400000,
+      "optimizer_steps": 6000,
+      "source_sha256": "576e0365a1685bf427936fd33fde7c0d1cb7c167fbb6d14340f7ba3677da5ece",
+      "checkpoint_sha256": "4cdbc4188e69fcf05203a0154d609c6c64786c7dc29840d18302a9bf4f4d6f12",
+      "last_sha256": "210e7450e69821d75a1ee29d252f9ea20f25a9895586c52e60585306e1ba0e01"
+    },
+    {
+      "actor": "brake",
+      "iteration": 500,
+      "config": {
+        "envs": 120,
+        "steps": 40,
+        "epochs": 3,
+        "threads": 15,
+        "variant": 3,
+        "seed": 90200,
+        "noise": 0.47,
+        "lr": 0.00022,
+        "gamma": 0.991,
+        "lam": 0.957,
+        "source": "reward_final/landing/actor_300.npz",
+        "iters": 500,
+        "out": "stable_runs/brake",
+        "save": 50,
+        "task": 9,
+        "scale": 2.6
+      },
+      "policy_samples": 2400000,
+      "optimizer_steps": 6000,
+      "source_sha256": "576e0365a1685bf427936fd33fde7c0d1cb7c167fbb6d14340f7ba3677da5ece",
+      "checkpoint_sha256": "b19f0a92bdee5c57f9c5b6c6419e9a916475694fff3fc0a4a902d1d1015b1b9e",
+      "last_sha256": "88ef97191246525f6cc0415fb42e2cefd7d51b4013370e12b1627c9536abb862"
+    }
+  ]
+}

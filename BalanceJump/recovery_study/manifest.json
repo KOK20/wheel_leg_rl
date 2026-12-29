@@ -1,0 +1,1724 @@
+{
+  "seed": 1100700055,
+  "models": {
+    "arena.py": "956295fb21e3ef77e99e6b4624802a60590b1ee6c62b56ba8f2c5028d8efdf60",
+    "climb.py": "8ba1d002ea00288392ceb28ddcd110d8808d61bc69950e1767535285530b063c",
+    "control.py": "787bf9284657ac91a3fc5384b4f368e9db3cf5e28475de3254eb3f5a46077cf4",
+    "controllers.py": "e38ebaefd4e6b15f6759920e49d7cdfaac342acc2ef7b6c65d1b46ceb455b01a",
+    "feedback.py": "a0c9178865e741eda192601458034c57479b7adf26e8a6d840ff38c7c8848a2c",
+    "gains.csv": "d2468742381c7ee1c9a6393f4fbf1336ead143209ec107feb2a4e2c899e5f83f",
+    "loads.py": "2767792cf8a6a63ed15a8c278e1dc4fdd83d7320a0fdf331fa121d1b5fdba233",
+    "missions.py": "c9a9bd116f08660c84c64edf91f7c2cf9463df190e1255e79f54bc39f5bc643d",
+    "poses.py": "2dd2b07a15ac6146e0c777c45f05b7b5c87eb7105e1433f38904b59ea4f7fb93",
+    "ppo/__init__.py": "7cafbf93e623c32d673993e8b1da7d460e4b2b067830c23ed45312d7c8f41661",
+    "ppo/arena_turn.npz": "a7d27cd85868cd756ad1d121225d3606b6ea94b14b5f3c6a670d88d79948928d",
+    "ppo/base.npz": "8caec260bcad1440a3ac4b8db449aed7a3f8ef801fabf653183220628d1f913d",
+    "ppo/brace.npz": "ff9456b6d6d6f0442bed1dd20f372781a56175821a44b7f77a0a443332a2e29b",
+    "ppo/brake.npz": "154b77e66a8e1b88993c772a7a189e3dced5f0ea0c4087aa7d47c1bbaf3a8024",
+    "ppo/contact.npz": "9b115cbd9124b369b56698190adae02f135186eaef812d41d02e940a9532fa91",
+    "ppo/crouch.npz": "920401970fd71f82fb01f0f81ca4e2dd827ed1067241777e2593c59b236b418c",
+    "ppo/descent.npz": "fa0f2a09569eb64f619130d36e6a185f7225852f7b79e4822d6f8f930f52f979",
+    "ppo/direct.npz": "6f8614a23c73ad8784b0dee60e3a7f20efdcf01a3986dfc6e392fa972963194e",
+    "ppo/fast.npz": "d95a11d325f2b80094cf84c07871126f4d20e57f8eb143f922c2b9fc361af249",
+    "ppo/fold.npz": "6c5826567430502d2526ce1ce82ea31f9ea55319a4934302952605e71f72b0f1",
+    "ppo/gate2.npz": "c5ef14c032b9c598e2b41e65d223ca6ba1faebc8b716e6b9a7cb7e39c9703234",
+    "ppo/heading.npz": "dc5b7ba2ebfb3776390468bcf83337180f20a7fe9e79bb13731c9e5528d22fdc",
+    "ppo/hook.npz": "440b8993c82e8f48e611966a6c68b1af8cdc8ee7238f31a4ee11814354ed6d95",
+    "ppo/jump.py": "0ebe7f81f7318c6e421d89da890f8ac9285bb0aaf66be751125c2415b2c138d2",
+    "ppo/landing.npz": "e6829a944de987a8e7b4af0d47e1fa7cec3f1099d84a4604b5cce69427b04e4a",
+    "ppo/launch.npz": "dbca6eebb18f02a96a23287db87eb7b48562ccd546c4a4dcd69d9570350c9e3e",
+    "ppo/level.py": "f83c3e9b8816ccc21ca2751d8945f6af98898d1b5cb7a342c5cb4a8f0bfdde8f",
+    "ppo/lift.npz": "e8e09fffa3bc20f014c76fb2e632cc2056ebd0bbd4ac161906f26b02eb6b4827",
+    "ppo/pd.py": "a6bc6185ad953abcc2a7e3e2d8aa8fb91774b9f77e72486d1541d9e5d1ea7b35",
+    "ppo/pd_jump.npz": "eb44aef391f59e992ef56370ecf8e0e3f96b94dc2f015c932114961061beaeb1",
+    "ppo/pd_roll.npz": "a42e24e01575fef5401ef822f475c713dc83123bd5f721053296cf67953abae2",
+    "ppo/pivot.npz": "37273f57138aed2679fc4489b7a2fec40954a249e1053fd1c07a011f796fb7e2",
+    "ppo/policy.py": "0f20259c4d824eb445d5b5cfe9880e8135dfd3292dcaeb4a7464cae1d99668bd",
+    "ppo/recovery.py": "3bc98beb39be5ce6fce63813976056aeaf0f527a20372cc013f8ba82bb2bb5eb",
+    "ppo/reverse_land.npz": "ad045982fff78396fea237fa108c23fe445aaaf96fef5cab1a37364ad1ab6f33",
+    "ppo/reverse_push.npz": "0bd175ccd3edc30fcb0d56dd4a7908b1f6ba10a5df02ebb70ea64f6feb19b1b0",
+    "ppo/roller.npz": "7c49e390967a2e0c5ce205737b700359bfd13174afde4eda4f82dea7736b2d94",
+    "ppo/rolling.npz": "89dd8c2ab9388cc46a7bb63cdb59d91dcf900a65fb50dfd99ff58642ceb4dca5",
+    "ppo/select.npz": "76a15e903fdbc65315bfa8d123e45917e417da4426a042ab65e59e6c39184679",
+    "ppo/skew.npz": "ffa21b839a57e0174983d4d0bb49432d4ac7bf1524301d94fa1653519b48a78d",
+    "ppo/split.npz": "998799f348fdb11be4413a81fcf519b8554cc52fa91df8ee7239877ecf65cb89",
+    "ppo/straight.py": "dd54f5e8010efda143067576a50f81222e81871d93b7ee963bd7cc289ce35f49",
+    "ppo/through.npz": "4b5e6fa2dceb73f86fa0115d63418845fbd119ef3625f43351df4484e7889880",
+    "ppo/touchdown.npz": "ae843f0c7258be0e81c804aa7b276751b9c840a84c7dae0994ceaf8e7a2d03e4",
+    "ppo/tuck.npz": "0aec3505e03ea594bb76762156d5fae9aee79d4692d824d8fde5381b7a45c4d9",
+    "ppo/turn.npz": "456827cffaf847f5205f546687975ad5934651de963237d5fb7fd3da34de3dd7",
+    "ppo/turn.py": "fa5319698fa465e5dc0983c4499a6b3b96d440f94a78331958595dff43a91e60",
+    "recovery_eval.py": "d7500bccd2a7f78a96385c3d540fc9fd362f38ab1900352d8701964221d5e7dc",
+    "scene.xml": "e0aa3f7f5a21bbd78ba948d0a33c9fa62b3589c4187e9084e0cddb105b5c0268",
+    "terrain.py": "cffa6e5e37473a2b47a5a41732ac3acd102dc440d107c4ed5cc7bfe4ebafd1f3"
+  },
+  "tasks": {
+    "route": 6,
+    "wind": 6,
+    "track": 4,
+    "push": 6,
+    "jump": 4,
+    "square": 6,
+    "angle": 8,
+    "single": 8
+  },
+  "modes": [
+    "lqr",
+    "previous",
+    "ppo_pd"
+  ],
+  "layouts": [
+    {
+      "family": "scree",
+      "seed": 19014847,
+      "sha256": "812d9c356892c84389deb0039e5baa94dbed89a19a5829b156ef2cb90eb431ef"
+    },
+    {
+      "family": "ridge",
+      "seed": 78538620,
+      "sha256": "b13e63b62ec470da7f51d7f3e037b39f5cb0e6d8bf2c5bf98f711fc377239b68"
+    },
+    {
+      "family": "paving",
+      "seed": 36600155,
+      "sha256": "72e2bde70052930d7a817f9eff77c6393e5f2597e43a13d65ed60687d6c9d340"
+    },
+    {
+      "family": "islands",
+      "seed": 68809199,
+      "sha256": "8936a9174f935eac0d77faa36353e7544aacb93113eaae8a0a4adea3371eb9ab"
+    },
+    {
+      "family": "basin",
+      "seed": 85538403,
+      "sha256": "2c230770b61839bb7dee940439d1c2c7b1e9eecc2f32b841ff488542c894a017"
+    },
+    {
+      "family": "scree",
+      "seed": 83283931,
+      "sha256": "b6bb0f20e60560780e2a5635d97ae00d1cce82a5dcbeb3bdfbacb6426937bb4e"
+    },
+    {
+      "family": "ridge",
+      "seed": 16839324,
+      "sha256": "b988390c90d45677337a568ac2d5c6eb48d58dd6af9f959e494c1f37a1bcfc93"
+    },
+    {
+      "family": "paving",
+      "seed": 64688802,
+      "sha256": "753b16b640333b844c9f7abadbd5ba2c5428138b17ea2638be467796a7458eb9"
+    },
+    {
+      "family": "islands",
+      "seed": 96614758,
+      "sha256": "4584bb9569e8301b916dab0ff42b23002731e876739204a2f23ddcba836bd37b"
+    },
+    {
+      "family": "basin",
+      "seed": 19268184,
+      "sha256": "875884f0239a08156e69cef82d6927b66e103305fa182452742bd95815b2c272"
+    }
+  ],
+  "obstacles": [
+    {
+      "seed": 19014847,
+      "task": "angle",
+      "rep": 0,
+      "height_mm": 15,
+      "angle_deg": -17.531,
+      "side": 0,
+      "distance": 0.9095,
+      "speed": 0.978
+    },
+    {
+      "seed": 19014847,
+      "task": "angle",
+      "rep": 1,
+      "height_mm": 15,
+      "angle_deg": 33.625,
+      "side": 0,
+      "distance": 0.8984,
+      "speed": 0.974
+    },
+    {
+      "seed": 19014847,
+      "task": "angle",
+      "rep": 2,
+      "height_mm": 24,
+      "angle_deg": -33.467,
+      "side": 0,
+      "distance": 0.8372,
+      "speed": 0.7103
+    },
+    {
+      "seed": 19014847,
+      "task": "angle",
+      "rep": 3,
+      "height_mm": 29,
+      "angle_deg": 37.547,
+      "side": 0,
+      "distance": 0.7206,
+      "speed": 0.6251
+    },
+    {
+      "seed": 19014847,
+      "task": "angle",
+      "rep": 4,
+      "height_mm": 33,
+      "angle_deg": -41.292,
+      "side": 0,
+      "distance": 0.664,
+      "speed": 0.6457
+    },
+    {
+      "seed": 19014847,
+      "task": "angle",
+      "rep": 5,
+      "height_mm": 30,
+      "angle_deg": 41.403,
+      "side": 0,
+      "distance": 0.6934,
+      "speed": 0.6596
+    },
+    {
+      "seed": 19014847,
+      "task": "angle",
+      "rep": 6,
+      "height_mm": 40,
+      "angle_deg": -12.684,
+      "side": 0,
+      "distance": 0.6472,
+      "speed": 0.8886
+    },
+    {
+      "seed": 19014847,
+      "task": "angle",
+      "rep": 7,
+      "height_mm": 51,
+      "angle_deg": 32.651,
+      "side": 0,
+      "distance": 0.8363,
+      "speed": 0.9491
+    },
+    {
+      "seed": 19014847,
+      "task": "single",
+      "rep": 0,
+      "height_mm": 14,
+      "angle_deg": 0.0,
+      "side": -1,
+      "distance": 0.669,
+      "speed": 0.7778
+    },
+    {
+      "seed": 19014847,
+      "task": "single",
+      "rep": 1,
+      "height_mm": 15,
+      "angle_deg": 0.0,
+      "side": 1,
+      "distance": 0.7735,
+      "speed": 0.8369
+    },
+    {
+      "seed": 19014847,
+      "task": "single",
+      "rep": 2,
+      "height_mm": 26,
+      "angle_deg": 0.0,
+      "side": -1,
+      "distance": 0.6397,
+      "speed": 0.6301
+    },
+    {
+      "seed": 19014847,
+      "task": "single",
+      "rep": 3,
+      "height_mm": 25,
+      "angle_deg": 0.0,
+      "side": 1,
+      "distance": 0.7197,
+      "speed": 0.7019
+    },
+    {
+      "seed": 19014847,
+      "task": "single",
+      "rep": 4,
+      "height_mm": 32,
+      "angle_deg": 0.0,
+      "side": -1,
+      "distance": 0.9266,
+      "speed": 0.7153
+    },
+    {
+      "seed": 19014847,
+      "task": "single",
+      "rep": 5,
+      "height_mm": 36,
+      "angle_deg": 0.0,
+      "side": 1,
+      "distance": 0.7162,
+      "speed": 0.8621
+    },
+    {
+      "seed": 19014847,
+      "task": "single",
+      "rep": 6,
+      "height_mm": 48,
+      "angle_deg": 0.0,
+      "side": -1,
+      "distance": 0.6227,
+      "speed": 0.8546
+    },
+    {
+      "seed": 19014847,
+      "task": "single",
+      "rep": 7,
+      "height_mm": 55,
+      "angle_deg": 0.0,
+      "side": 1,
+      "distance": 0.6454,
+      "speed": 0.9621
+    },
+    {
+      "seed": 78538620,
+      "task": "angle",
+      "rep": 0,
+      "height_mm": 14,
+      "angle_deg": 25.987,
+      "side": 0,
+      "distance": 0.6964,
+      "speed": 0.6054
+    },
+    {
+      "seed": 78538620,
+      "task": "angle",
+      "rep": 1,
+      "height_mm": 20,
+      "angle_deg": -38.862,
+      "side": 0,
+      "distance": 0.6928,
+      "speed": 0.856
+    },
+    {
+      "seed": 78538620,
+      "task": "angle",
+      "rep": 2,
+      "height_mm": 28,
+      "angle_deg": 26.713,
+      "side": 0,
+      "distance": 0.6544,
+      "speed": 0.7624
+    },
+    {
+      "seed": 78538620,
+      "task": "angle",
+      "rep": 3,
+      "height_mm": 28,
+      "angle_deg": -18.512,
+      "side": 0,
+      "distance": 0.767,
+      "speed": 0.9089
+    },
+    {
+      "seed": 78538620,
+      "task": "angle",
+      "rep": 4,
+      "height_mm": 35,
+      "angle_deg": 38.52,
+      "side": 0,
+      "distance": 0.9132,
+      "speed": 0.673
+    },
+    {
+      "seed": 78538620,
+      "task": "angle",
+      "rep": 5,
+      "height_mm": 37,
+      "angle_deg": -31.778,
+      "side": 0,
+      "distance": 0.6431,
+      "speed": 0.9734
+    },
+    {
+      "seed": 78538620,
+      "task": "angle",
+      "rep": 6,
+      "height_mm": 59,
+      "angle_deg": 20.86,
+      "side": 0,
+      "distance": 0.7889,
+      "speed": 0.7235
+    },
+    {
+      "seed": 78538620,
+      "task": "angle",
+      "rep": 7,
+      "height_mm": 47,
+      "angle_deg": -28.053,
+      "side": 0,
+      "distance": 0.7903,
+      "speed": 0.915
+    },
+    {
+      "seed": 78538620,
+      "task": "single",
+      "rep": 0,
+      "height_mm": 20,
+      "angle_deg": 0.0,
+      "side": 1,
+      "distance": 0.6784,
+      "speed": 0.8202
+    },
+    {
+      "seed": 78538620,
+      "task": "single",
+      "rep": 1,
+      "height_mm": 21,
+      "angle_deg": 0.0,
+      "side": -1,
+      "distance": 0.6281,
+      "speed": 0.7656
+    },
+    {
+      "seed": 78538620,
+      "task": "single",
+      "rep": 2,
+      "height_mm": 26,
+      "angle_deg": 0.0,
+      "side": 1,
+      "distance": 0.6828,
+      "speed": 0.8104
+    },
+    {
+      "seed": 78538620,
+      "task": "single",
+      "rep": 3,
+      "height_mm": 24,
+      "angle_deg": 0.0,
+      "side": -1,
+      "distance": 0.7204,
+      "speed": 0.7485
+    },
+    {
+      "seed": 78538620,
+      "task": "single",
+      "rep": 4,
+      "height_mm": 32,
+      "angle_deg": 0.0,
+      "side": 1,
+      "distance": 0.6446,
+      "speed": 0.7301
+    },
+    {
+      "seed": 78538620,
+      "task": "single",
+      "rep": 5,
+      "height_mm": 31,
+      "angle_deg": 0.0,
+      "side": -1,
+      "distance": 0.7405,
+      "speed": 0.9433
+    },
+    {
+      "seed": 78538620,
+      "task": "single",
+      "rep": 6,
+      "height_mm": 49,
+      "angle_deg": 0.0,
+      "side": 1,
+      "distance": 0.7078,
+      "speed": 0.9654
+    },
+    {
+      "seed": 78538620,
+      "task": "single",
+      "rep": 7,
+      "height_mm": 59,
+      "angle_deg": 0.0,
+      "side": -1,
+      "distance": 0.7143,
+      "speed": 0.6554
+    },
+    {
+      "seed": 36600155,
+      "task": "angle",
+      "rep": 0,
+      "height_mm": 17,
+      "angle_deg": -16.213,
+      "side": 0,
+      "distance": 0.7661,
+      "speed": 0.9535
+    },
+    {
+      "seed": 36600155,
+      "task": "angle",
+      "rep": 1,
+      "height_mm": 17,
+      "angle_deg": 33.574,
+      "side": 0,
+      "distance": 0.709,
+      "speed": 0.8928
+    },
+    {
+      "seed": 36600155,
+      "task": "angle",
+      "rep": 2,
+      "height_mm": 26,
+      "angle_deg": -42.114,
+      "side": 0,
+      "distance": 0.7784,
+      "speed": 0.9789
+    },
+    {
+      "seed": 36600155,
+      "task": "angle",
+      "rep": 3,
+      "height_mm": 26,
+      "angle_deg": 16.224,
+      "side": 0,
+      "distance": 0.9123,
+      "speed": 0.6376
+    },
+    {
+      "seed": 36600155,
+      "task": "angle",
+      "rep": 4,
+      "height_mm": 33,
+      "angle_deg": -13.903,
+      "side": 0,
+      "distance": 0.7312,
+      "speed": 0.9596
+    },
+    {
+      "seed": 36600155,
+      "task": "angle",
+      "rep": 5,
+      "height_mm": 33,
+      "angle_deg": 27.085,
+      "side": 0,
+      "distance": 0.7326,
+      "speed": 0.6645
+    },
+    {
+      "seed": 36600155,
+      "task": "angle",
+      "rep": 6,
+      "height_mm": 52,
+      "angle_deg": -39.108,
+      "side": 0,
+      "distance": 0.6991,
+      "speed": 0.8002
+    },
+    {
+      "seed": 36600155,
+      "task": "angle",
+      "rep": 7,
+      "height_mm": 50,
+      "angle_deg": 27.582,
+      "side": 0,
+      "distance": 0.8791,
+      "speed": 0.7922
+    },
+    {
+      "seed": 36600155,
+      "task": "single",
+      "rep": 0,
+      "height_mm": 19,
+      "angle_deg": 0.0,
+      "side": -1,
+      "distance": 0.7771,
+      "speed": 0.8865
+    },
+    {
+      "seed": 36600155,
+      "task": "single",
+      "rep": 1,
+      "height_mm": 17,
+      "angle_deg": 0.0,
+      "side": 1,
+      "distance": 0.9335,
+      "speed": 0.6922
+    },
+    {
+      "seed": 36600155,
+      "task": "single",
+      "rep": 2,
+      "height_mm": 24,
+      "angle_deg": 0.0,
+      "side": -1,
+      "distance": 0.9458,
+      "speed": 0.6993
+    },
+    {
+      "seed": 36600155,
+      "task": "single",
+      "rep": 3,
+      "height_mm": 27,
+      "angle_deg": 0.0,
+      "side": 1,
+      "distance": 0.8006,
+      "speed": 0.8972
+    },
+    {
+      "seed": 36600155,
+      "task": "single",
+      "rep": 4,
+      "height_mm": 32,
+      "angle_deg": 0.0,
+      "side": -1,
+      "distance": 0.7825,
+      "speed": 0.6168
+    },
+    {
+      "seed": 36600155,
+      "task": "single",
+      "rep": 5,
+      "height_mm": 36,
+      "angle_deg": 0.0,
+      "side": 1,
+      "distance": 0.9486,
+      "speed": 0.8316
+    },
+    {
+      "seed": 36600155,
+      "task": "single",
+      "rep": 6,
+      "height_mm": 44,
+      "angle_deg": 0.0,
+      "side": -1,
+      "distance": 0.7989,
+      "speed": 0.8989
+    },
+    {
+      "seed": 36600155,
+      "task": "single",
+      "rep": 7,
+      "height_mm": 54,
+      "angle_deg": 0.0,
+      "side": 1,
+      "distance": 0.629,
+      "speed": 0.7085
+    },
+    {
+      "seed": 68809199,
+      "task": "angle",
+      "rep": 0,
+      "height_mm": 18,
+      "angle_deg": -25.983,
+      "side": 0,
+      "distance": 0.7921,
+      "speed": 0.6477
+    },
+    {
+      "seed": 68809199,
+      "task": "angle",
+      "rep": 1,
+      "height_mm": 18,
+      "angle_deg": 18.243,
+      "side": 0,
+      "distance": 0.8743,
+      "speed": 0.7227
+    },
+    {
+      "seed": 68809199,
+      "task": "angle",
+      "rep": 2,
+      "height_mm": 29,
+      "angle_deg": -39.996,
+      "side": 0,
+      "distance": 0.8675,
+      "speed": 0.9019
+    },
+    {
+      "seed": 68809199,
+      "task": "angle",
+      "rep": 3,
+      "height_mm": 23,
+      "angle_deg": 31.386,
+      "side": 0,
+      "distance": 0.6247,
+      "speed": 0.7307
+    },
+    {
+      "seed": 68809199,
+      "task": "angle",
+      "rep": 4,
+      "height_mm": 39,
+      "angle_deg": -37.633,
+      "side": 0,
+      "distance": 0.9531,
+      "speed": 0.6185
+    },
+    {
+      "seed": 68809199,
+      "task": "angle",
+      "rep": 5,
+      "height_mm": 30,
+      "angle_deg": 21.586,
+      "side": 0,
+      "distance": 0.7272,
+      "speed": 0.8205
+    },
+    {
+      "seed": 68809199,
+      "task": "angle",
+      "rep": 6,
+      "height_mm": 50,
+      "angle_deg": -38.353,
+      "side": 0,
+      "distance": 0.6295,
+      "speed": 0.643
+    },
+    {
+      "seed": 68809199,
+      "task": "angle",
+      "rep": 7,
+      "height_mm": 60,
+      "angle_deg": 16.279,
+      "side": 0,
+      "distance": 0.7618,
+      "speed": 0.7948
+    },
+    {
+      "seed": 68809199,
+      "task": "single",
+      "rep": 0,
+      "height_mm": 16,
+      "angle_deg": 0.0,
+      "side": -1,
+      "distance": 0.872,
+      "speed": 0.6701
+    },
+    {
+      "seed": 68809199,
+      "task": "single",
+      "rep": 1,
+      "height_mm": 21,
+      "angle_deg": 0.0,
+      "side": 1,
+      "distance": 0.9604,
+      "speed": 0.9765
+    },
+    {
+      "seed": 68809199,
+      "task": "single",
+      "rep": 2,
+      "height_mm": 27,
+      "angle_deg": 0.0,
+      "side": -1,
+      "distance": 0.681,
+      "speed": 0.9195
+    },
+    {
+      "seed": 68809199,
+      "task": "single",
+      "rep": 3,
+      "height_mm": 24,
+      "angle_deg": 0.0,
+      "side": 1,
+      "distance": 0.7105,
+      "speed": 0.6975
+    },
+    {
+      "seed": 68809199,
+      "task": "single",
+      "rep": 4,
+      "height_mm": 39,
+      "angle_deg": 0.0,
+      "side": -1,
+      "distance": 0.8319,
+      "speed": 0.8545
+    },
+    {
+      "seed": 68809199,
+      "task": "single",
+      "rep": 5,
+      "height_mm": 31,
+      "angle_deg": 0.0,
+      "side": 1,
+      "distance": 0.8247,
+      "speed": 0.6901
+    },
+    {
+      "seed": 68809199,
+      "task": "single",
+      "rep": 6,
+      "height_mm": 50,
+      "angle_deg": 0.0,
+      "side": -1,
+      "distance": 0.9187,
+      "speed": 0.9923
+    },
+    {
+      "seed": 68809199,
+      "task": "single",
+      "rep": 7,
+      "height_mm": 46,
+      "angle_deg": 0.0,
+      "side": 1,
+      "distance": 0.8262,
+      "speed": 0.6073
+    },
+    {
+      "seed": 85538403,
+      "task": "angle",
+      "rep": 0,
+      "height_mm": 20,
+      "angle_deg": -37.804,
+      "side": 0,
+      "distance": 0.8553,
+      "speed": 0.7102
+    },
+    {
+      "seed": 85538403,
+      "task": "angle",
+      "rep": 1,
+      "height_mm": 19,
+      "angle_deg": 25.947,
+      "side": 0,
+      "distance": 0.965,
+      "speed": 0.7888
+    },
+    {
+      "seed": 85538403,
+      "task": "angle",
+      "rep": 2,
+      "height_mm": 26,
+      "angle_deg": -31.164,
+      "side": 0,
+      "distance": 0.7984,
+      "speed": 0.6597
+    },
+    {
+      "seed": 85538403,
+      "task": "angle",
+      "rep": 3,
+      "height_mm": 28,
+      "angle_deg": 28.022,
+      "side": 0,
+      "distance": 0.758,
+      "speed": 0.6396
+    },
+    {
+      "seed": 85538403,
+      "task": "angle",
+      "rep": 4,
+      "height_mm": 38,
+      "angle_deg": -20.32,
+      "side": 0,
+      "distance": 0.8611,
+      "speed": 0.9337
+    },
+    {
+      "seed": 85538403,
+      "task": "angle",
+      "rep": 5,
+      "height_mm": 32,
+      "angle_deg": 26.39,
+      "side": 0,
+      "distance": 0.7007,
+      "speed": 0.9588
+    },
+    {
+      "seed": 85538403,
+      "task": "angle",
+      "rep": 6,
+      "height_mm": 42,
+      "angle_deg": -22.355,
+      "side": 0,
+      "distance": 0.8628,
+      "speed": 0.67
+    },
+    {
+      "seed": 85538403,
+      "task": "angle",
+      "rep": 7,
+      "height_mm": 58,
+      "angle_deg": 21.532,
+      "side": 0,
+      "distance": 0.9239,
+      "speed": 0.8528
+    },
+    {
+      "seed": 85538403,
+      "task": "single",
+      "rep": 0,
+      "height_mm": 20,
+      "angle_deg": 0.0,
+      "side": -1,
+      "distance": 0.8271,
+      "speed": 0.6266
+    },
+    {
+      "seed": 85538403,
+      "task": "single",
+      "rep": 1,
+      "height_mm": 20,
+      "angle_deg": 0.0,
+      "side": 1,
+      "distance": 0.952,
+      "speed": 0.7835
+    },
+    {
+      "seed": 85538403,
+      "task": "single",
+      "rep": 2,
+      "height_mm": 23,
+      "angle_deg": 0.0,
+      "side": -1,
+      "distance": 0.9118,
+      "speed": 0.9802
+    },
+    {
+      "seed": 85538403,
+      "task": "single",
+      "rep": 3,
+      "height_mm": 25,
+      "angle_deg": 0.0,
+      "side": 1,
+      "distance": 0.7452,
+      "speed": 0.8769
+    },
+    {
+      "seed": 85538403,
+      "task": "single",
+      "rep": 4,
+      "height_mm": 33,
+      "angle_deg": 0.0,
+      "side": -1,
+      "distance": 0.7171,
+      "speed": 0.6903
+    },
+    {
+      "seed": 85538403,
+      "task": "single",
+      "rep": 5,
+      "height_mm": 38,
+      "angle_deg": 0.0,
+      "side": 1,
+      "distance": 0.7141,
+      "speed": 0.8308
+    },
+    {
+      "seed": 85538403,
+      "task": "single",
+      "rep": 6,
+      "height_mm": 58,
+      "angle_deg": 0.0,
+      "side": -1,
+      "distance": 0.7447,
+      "speed": 0.6895
+    },
+    {
+      "seed": 85538403,
+      "task": "single",
+      "rep": 7,
+      "height_mm": 51,
+      "angle_deg": 0.0,
+      "side": 1,
+      "distance": 0.7943,
+      "speed": 0.9191
+    },
+    {
+      "seed": 83283931,
+      "task": "angle",
+      "rep": 0,
+      "height_mm": 16,
+      "angle_deg": -22.437,
+      "side": 0,
+      "distance": 0.9081,
+      "speed": 0.6547
+    },
+    {
+      "seed": 83283931,
+      "task": "angle",
+      "rep": 1,
+      "height_mm": 18,
+      "angle_deg": 18.039,
+      "side": 0,
+      "distance": 0.6524,
+      "speed": 0.8095
+    },
+    {
+      "seed": 83283931,
+      "task": "angle",
+      "rep": 2,
+      "height_mm": 28,
+      "angle_deg": -37.666,
+      "side": 0,
+      "distance": 0.912,
+      "speed": 0.6106
+    },
+    {
+      "seed": 83283931,
+      "task": "angle",
+      "rep": 3,
+      "height_mm": 23,
+      "angle_deg": 25.461,
+      "side": 0,
+      "distance": 0.7364,
+      "speed": 0.6217
+    },
+    {
+      "seed": 83283931,
+      "task": "angle",
+      "rep": 4,
+      "height_mm": 39,
+      "angle_deg": -41.416,
+      "side": 0,
+      "distance": 0.9178,
+      "speed": 0.9908
+    },
+    {
+      "seed": 83283931,
+      "task": "angle",
+      "rep": 5,
+      "height_mm": 39,
+      "angle_deg": 14.847,
+      "side": 0,
+      "distance": 0.6841,
+      "speed": 0.6045
+    },
+    {
+      "seed": 83283931,
+      "task": "angle",
+      "rep": 6,
+      "height_mm": 43,
+      "angle_deg": -15.507,
+      "side": 0,
+      "distance": 0.7935,
+      "speed": 0.9164
+    },
+    {
+      "seed": 83283931,
+      "task": "angle",
+      "rep": 7,
+      "height_mm": 46,
+      "angle_deg": 29.044,
+      "side": 0,
+      "distance": 0.7152,
+      "speed": 0.9958
+    },
+    {
+      "seed": 83283931,
+      "task": "single",
+      "rep": 0,
+      "height_mm": 18,
+      "angle_deg": 0.0,
+      "side": -1,
+      "distance": 0.9284,
+      "speed": 0.9068
+    },
+    {
+      "seed": 83283931,
+      "task": "single",
+      "rep": 1,
+      "height_mm": 19,
+      "angle_deg": 0.0,
+      "side": 1,
+      "distance": 0.7296,
+      "speed": 0.7831
+    },
+    {
+      "seed": 83283931,
+      "task": "single",
+      "rep": 2,
+      "height_mm": 25,
+      "angle_deg": 0.0,
+      "side": -1,
+      "distance": 0.9042,
+      "speed": 0.9441
+    },
+    {
+      "seed": 83283931,
+      "task": "single",
+      "rep": 3,
+      "height_mm": 25,
+      "angle_deg": 0.0,
+      "side": 1,
+      "distance": 0.7162,
+      "speed": 0.6143
+    },
+    {
+      "seed": 83283931,
+      "task": "single",
+      "rep": 4,
+      "height_mm": 39,
+      "angle_deg": 0.0,
+      "side": -1,
+      "distance": 0.7249,
+      "speed": 0.8291
+    },
+    {
+      "seed": 83283931,
+      "task": "single",
+      "rep": 5,
+      "height_mm": 32,
+      "angle_deg": 0.0,
+      "side": 1,
+      "distance": 0.7709,
+      "speed": 0.9
+    },
+    {
+      "seed": 83283931,
+      "task": "single",
+      "rep": 6,
+      "height_mm": 51,
+      "angle_deg": 0.0,
+      "side": -1,
+      "distance": 0.7641,
+      "speed": 0.8066
+    },
+    {
+      "seed": 83283931,
+      "task": "single",
+      "rep": 7,
+      "height_mm": 54,
+      "angle_deg": 0.0,
+      "side": 1,
+      "distance": 0.6838,
+      "speed": 0.9801
+    },
+    {
+      "seed": 16839324,
+      "task": "angle",
+      "rep": 0,
+      "height_mm": 16,
+      "angle_deg": 28.353,
+      "side": 0,
+      "distance": 0.7289,
+      "speed": 0.9007
+    },
+    {
+      "seed": 16839324,
+      "task": "angle",
+      "rep": 1,
+      "height_mm": 21,
+      "angle_deg": -41.096,
+      "side": 0,
+      "distance": 0.7489,
+      "speed": 0.8509
+    },
+    {
+      "seed": 16839324,
+      "task": "angle",
+      "rep": 2,
+      "height_mm": 23,
+      "angle_deg": 12.037,
+      "side": 0,
+      "distance": 0.8796,
+      "speed": 0.6359
+    },
+    {
+      "seed": 16839324,
+      "task": "angle",
+      "rep": 3,
+      "height_mm": 25,
+      "angle_deg": -33.032,
+      "side": 0,
+      "distance": 0.6659,
+      "speed": 0.8398
+    },
+    {
+      "seed": 16839324,
+      "task": "angle",
+      "rep": 4,
+      "height_mm": 30,
+      "angle_deg": 34.644,
+      "side": 0,
+      "distance": 0.6397,
+      "speed": 0.9007
+    },
+    {
+      "seed": 16839324,
+      "task": "angle",
+      "rep": 5,
+      "height_mm": 34,
+      "angle_deg": -34.388,
+      "side": 0,
+      "distance": 0.7802,
+      "speed": 0.9701
+    },
+    {
+      "seed": 16839324,
+      "task": "angle",
+      "rep": 6,
+      "height_mm": 51,
+      "angle_deg": 32.697,
+      "side": 0,
+      "distance": 0.8795,
+      "speed": 0.8825
+    },
+    {
+      "seed": 16839324,
+      "task": "angle",
+      "rep": 7,
+      "height_mm": 46,
+      "angle_deg": -38.328,
+      "side": 0,
+      "distance": 0.8782,
+      "speed": 0.9822
+    },
+    {
+      "seed": 16839324,
+      "task": "single",
+      "rep": 0,
+      "height_mm": 14,
+      "angle_deg": 0.0,
+      "side": 1,
+      "distance": 0.8141,
+      "speed": 0.6072
+    },
+    {
+      "seed": 16839324,
+      "task": "single",
+      "rep": 1,
+      "height_mm": 15,
+      "angle_deg": 0.0,
+      "side": -1,
+      "distance": 0.9319,
+      "speed": 0.663
+    },
+    {
+      "seed": 16839324,
+      "task": "single",
+      "rep": 2,
+      "height_mm": 29,
+      "angle_deg": 0.0,
+      "side": 1,
+      "distance": 0.6877,
+      "speed": 0.6251
+    },
+    {
+      "seed": 16839324,
+      "task": "single",
+      "rep": 3,
+      "height_mm": 22,
+      "angle_deg": 0.0,
+      "side": -1,
+      "distance": 0.9648,
+      "speed": 0.7382
+    },
+    {
+      "seed": 16839324,
+      "task": "single",
+      "rep": 4,
+      "height_mm": 38,
+      "angle_deg": 0.0,
+      "side": 1,
+      "distance": 0.9474,
+      "speed": 0.6715
+    },
+    {
+      "seed": 16839324,
+      "task": "single",
+      "rep": 5,
+      "height_mm": 32,
+      "angle_deg": 0.0,
+      "side": -1,
+      "distance": 0.7137,
+      "speed": 0.9243
+    },
+    {
+      "seed": 16839324,
+      "task": "single",
+      "rep": 6,
+      "height_mm": 56,
+      "angle_deg": 0.0,
+      "side": 1,
+      "distance": 0.7267,
+      "speed": 0.7415
+    },
+    {
+      "seed": 16839324,
+      "task": "single",
+      "rep": 7,
+      "height_mm": 52,
+      "angle_deg": 0.0,
+      "side": -1,
+      "distance": 0.8736,
+      "speed": 0.8936
+    },
+    {
+      "seed": 64688802,
+      "task": "angle",
+      "rep": 0,
+      "height_mm": 20,
+      "angle_deg": 26.94,
+      "side": 0,
+      "distance": 0.943,
+      "speed": 0.7393
+    },
+    {
+      "seed": 64688802,
+      "task": "angle",
+      "rep": 1,
+      "height_mm": 14,
+      "angle_deg": -40.45,
+      "side": 0,
+      "distance": 0.6725,
+      "speed": 0.888
+    },
+    {
+      "seed": 64688802,
+      "task": "angle",
+      "rep": 2,
+      "height_mm": 24,
+      "angle_deg": 29.066,
+      "side": 0,
+      "distance": 0.7757,
+      "speed": 0.8792
+    },
+    {
+      "seed": 64688802,
+      "task": "angle",
+      "rep": 3,
+      "height_mm": 22,
+      "angle_deg": -41.004,
+      "side": 0,
+      "distance": 0.7557,
+      "speed": 0.62
+    },
+    {
+      "seed": 64688802,
+      "task": "angle",
+      "rep": 4,
+      "height_mm": 38,
+      "angle_deg": 23.277,
+      "side": 0,
+      "distance": 0.9441,
+      "speed": 0.6538
+    },
+    {
+      "seed": 64688802,
+      "task": "angle",
+      "rep": 5,
+      "height_mm": 30,
+      "angle_deg": -22.207,
+      "side": 0,
+      "distance": 0.8273,
+      "speed": 0.9149
+    },
+    {
+      "seed": 64688802,
+      "task": "angle",
+      "rep": 6,
+      "height_mm": 59,
+      "angle_deg": 38.059,
+      "side": 0,
+      "distance": 0.9186,
+      "speed": 0.9209
+    },
+    {
+      "seed": 64688802,
+      "task": "angle",
+      "rep": 7,
+      "height_mm": 43,
+      "angle_deg": -21.079,
+      "side": 0,
+      "distance": 0.6867,
+      "speed": 0.7374
+    },
+    {
+      "seed": 64688802,
+      "task": "single",
+      "rep": 0,
+      "height_mm": 14,
+      "angle_deg": 0.0,
+      "side": 1,
+      "distance": 0.7343,
+      "speed": 0.6805
+    },
+    {
+      "seed": 64688802,
+      "task": "single",
+      "rep": 1,
+      "height_mm": 14,
+      "angle_deg": 0.0,
+      "side": -1,
+      "distance": 0.8822,
+      "speed": 0.9017
+    },
+    {
+      "seed": 64688802,
+      "task": "single",
+      "rep": 2,
+      "height_mm": 25,
+      "angle_deg": 0.0,
+      "side": 1,
+      "distance": 0.6464,
+      "speed": 0.8777
+    },
+    {
+      "seed": 64688802,
+      "task": "single",
+      "rep": 3,
+      "height_mm": 22,
+      "angle_deg": 0.0,
+      "side": -1,
+      "distance": 0.907,
+      "speed": 0.8613
+    },
+    {
+      "seed": 64688802,
+      "task": "single",
+      "rep": 4,
+      "height_mm": 36,
+      "angle_deg": 0.0,
+      "side": 1,
+      "distance": 0.8413,
+      "speed": 0.8774
+    },
+    {
+      "seed": 64688802,
+      "task": "single",
+      "rep": 5,
+      "height_mm": 38,
+      "angle_deg": 0.0,
+      "side": -1,
+      "distance": 0.7732,
+      "speed": 0.7139
+    },
+    {
+      "seed": 64688802,
+      "task": "single",
+      "rep": 6,
+      "height_mm": 59,
+      "angle_deg": 0.0,
+      "side": 1,
+      "distance": 0.8301,
+      "speed": 0.9813
+    },
+    {
+      "seed": 64688802,
+      "task": "single",
+      "rep": 7,
+      "height_mm": 56,
+      "angle_deg": 0.0,
+      "side": -1,
+      "distance": 0.635,
+      "speed": 0.9297
+    },
+    {
+      "seed": 96614758,
+      "task": "angle",
+      "rep": 0,
+      "height_mm": 17,
+      "angle_deg": 35.259,
+      "side": 0,
+      "distance": 0.7519,
+      "speed": 0.7537
+    },
+    {
+      "seed": 96614758,
+      "task": "angle",
+      "rep": 1,
+      "height_mm": 18,
+      "angle_deg": -19.281,
+      "side": 0,
+      "distance": 0.9568,
+      "speed": 0.6953
+    },
+    {
+      "seed": 96614758,
+      "task": "angle",
+      "rep": 2,
+      "height_mm": 22,
+      "angle_deg": 34.764,
+      "side": 0,
+      "distance": 0.9408,
+      "speed": 0.7608
+    },
+    {
+      "seed": 96614758,
+      "task": "angle",
+      "rep": 3,
+      "height_mm": 28,
+      "angle_deg": -32.822,
+      "side": 0,
+      "distance": 0.7524,
+      "speed": 0.7338
+    },
+    {
+      "seed": 96614758,
+      "task": "angle",
+      "rep": 4,
+      "height_mm": 36,
+      "angle_deg": 35.852,
+      "side": 0,
+      "distance": 0.9167,
+      "speed": 0.8176
+    },
+    {
+      "seed": 96614758,
+      "task": "angle",
+      "rep": 5,
+      "height_mm": 37,
+      "angle_deg": -41.675,
+      "side": 0,
+      "distance": 0.771,
+      "speed": 0.7533
+    },
+    {
+      "seed": 96614758,
+      "task": "angle",
+      "rep": 6,
+      "height_mm": 41,
+      "angle_deg": 12.289,
+      "side": 0,
+      "distance": 0.7217,
+      "speed": 0.8272
+    },
+    {
+      "seed": 96614758,
+      "task": "angle",
+      "rep": 7,
+      "height_mm": 46,
+      "angle_deg": -26.692,
+      "side": 0,
+      "distance": 0.7962,
+      "speed": 0.8172
+    },
+    {
+      "seed": 96614758,
+      "task": "single",
+      "rep": 0,
+      "height_mm": 19,
+      "angle_deg": 0.0,
+      "side": 1,
+      "distance": 0.784,
+      "speed": 0.8946
+    },
+    {
+      "seed": 96614758,
+      "task": "single",
+      "rep": 1,
+      "height_mm": 21,
+      "angle_deg": 0.0,
+      "side": -1,
+      "distance": 0.9335,
+      "speed": 0.8422
+    },
+    {
+      "seed": 96614758,
+      "task": "single",
+      "rep": 2,
+      "height_mm": 28,
+      "angle_deg": 0.0,
+      "side": 1,
+      "distance": 0.9239,
+      "speed": 0.6257
+    },
+    {
+      "seed": 96614758,
+      "task": "single",
+      "rep": 3,
+      "height_mm": 27,
+      "angle_deg": 0.0,
+      "side": -1,
+      "distance": 0.7839,
+      "speed": 0.8499
+    },
+    {
+      "seed": 96614758,
+      "task": "single",
+      "rep": 4,
+      "height_mm": 37,
+      "angle_deg": 0.0,
+      "side": 1,
+      "distance": 0.6682,
+      "speed": 0.6401
+    },
+    {
+      "seed": 96614758,
+      "task": "single",
+      "rep": 5,
+      "height_mm": 33,
+      "angle_deg": 0.0,
+      "side": -1,
+      "distance": 0.7158,
+      "speed": 0.8593
+    },
+    {
+      "seed": 96614758,
+      "task": "single",
+      "rep": 6,
+      "height_mm": 54,
+      "angle_deg": 0.0,
+      "side": 1,
+      "distance": 0.82,
+      "speed": 0.9521
+    },
+    {
+      "seed": 96614758,
+      "task": "single",
+      "rep": 7,
+      "height_mm": 59,
+      "angle_deg": 0.0,
+      "side": -1,
+      "distance": 0.7441,
+      "speed": 0.7263
+    },
+    {
+      "seed": 19268184,
+      "task": "angle",
+      "rep": 0,
+      "height_mm": 17,
+      "angle_deg": 28.172,
+      "side": 0,
+      "distance": 0.8469,
+      "speed": 0.7061
+    },
+    {
+      "seed": 19268184,
+      "task": "angle",
+      "rep": 1,
+      "height_mm": 14,
+      "angle_deg": -34.414,
+      "side": 0,
+      "distance": 0.9204,
+      "speed": 0.8105
+    },
+    {
+      "seed": 19268184,
+      "task": "angle",
+      "rep": 2,
+      "height_mm": 23,
+      "angle_deg": 32.613,
+      "side": 0,
+      "distance": 0.6847,
+      "speed": 0.9452
+    },
+    {
+      "seed": 19268184,
+      "task": "angle",
+      "rep": 3,
+      "height_mm": 23,
+      "angle_deg": -14.839,
+      "side": 0,
+      "distance": 0.8103,
+      "speed": 0.9913
+    },
+    {
+      "seed": 19268184,
+      "task": "angle",
+      "rep": 4,
+      "height_mm": 30,
+      "angle_deg": 17.54,
+      "side": 0,
+      "distance": 0.7534,
+      "speed": 0.8262
+    },
+    {
+      "seed": 19268184,
+      "task": "angle",
+      "rep": 5,
+      "height_mm": 37,
+      "angle_deg": -30.688,
+      "side": 0,
+      "distance": 0.9024,
+      "speed": 0.7379
+    },
+    {
+      "seed": 19268184,
+      "task": "angle",
+      "rep": 6,
+      "height_mm": 48,
+      "angle_deg": 26.177,
+      "side": 0,
+      "distance": 0.9287,
+      "speed": 0.7434
+    },
+    {
+      "seed": 19268184,
+      "task": "angle",
+      "rep": 7,
+      "height_mm": 50,
+      "angle_deg": -32.834,
+      "side": 0,
+      "distance": 0.6401,
+      "speed": 0.7701
+    },
+    {
+      "seed": 19268184,
+      "task": "single",
+      "rep": 0,
+      "height_mm": 19,
+      "angle_deg": 0.0,
+      "side": 1,
+      "distance": 0.6654,
+      "speed": 0.9469
+    },
+    {
+      "seed": 19268184,
+      "task": "single",
+      "rep": 1,
+      "height_mm": 14,
+      "angle_deg": 0.0,
+      "side": -1,
+      "distance": 0.9321,
+      "speed": 0.9807
+    },
+    {
+      "seed": 19268184,
+      "task": "single",
+      "rep": 2,
+      "height_mm": 29,
+      "angle_deg": 0.0,
+      "side": 1,
+      "distance": 0.7221,
+      "speed": 0.885
+    },
+    {
+      "seed": 19268184,
+      "task": "single",
+      "rep": 3,
+      "height_mm": 26,
+      "angle_deg": 0.0,
+      "side": -1,
+      "distance": 0.8921,
+      "speed": 0.6383
+    },
+    {
+      "seed": 19268184,
+      "task": "single",
+      "rep": 4,
+      "height_mm": 31,
+      "angle_deg": 0.0,
+      "side": 1,
+      "distance": 0.8078,
+      "speed": 0.7717
+    },
+    {
+      "seed": 19268184,
+      "task": "single",
+      "rep": 5,
+      "height_mm": 34,
+      "angle_deg": 0.0,
+      "side": -1,
+      "distance": 0.8227,
+      "speed": 0.8518
+    },
+    {
+      "seed": 19268184,
+      "task": "single",
+      "rep": 6,
+      "height_mm": 41,
+      "angle_deg": 0.0,
+      "side": 1,
+      "distance": 0.6505,
+      "speed": 0.7348
+    },
+    {
+      "seed": 19268184,
+      "task": "single",
+      "rep": 7,
+      "height_mm": 44,
+      "angle_deg": 0.0,
+      "side": -1,
+      "distance": 0.7645,
+      "speed": 0.7509
+    }
+  ]
+}

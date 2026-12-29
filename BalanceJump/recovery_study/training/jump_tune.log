@@ -1,0 +1,13 @@
+bash: warning: setlocale: LC_ALL: cannot change locale (en_US.UTF-8)
+land/actor_100.npz 0.6 {'pass_ok': 30, 'unstable': 6, 'fall': 4} 4.823945
+land/actor_100.npz 0.82 {'pass_ok': 33, 'unstable': 4, 'fall': 3} 3.7194825000000002
+land/actor_100.npz 1.22 {'pass_ok': 34, 'unstable': 2, 'fall': 4} 3.4655
+land/actor_100.npz 1.45 {'pass_ok': 33, 'unstable': 4, 'fall': 3} 4.145695
+land/actor_350.npz 0.6 {'pass_ok': 32, 'unstable': 4, 'fall': 4} 3.812895
+land/actor_350.npz 0.82 {'pass_ok': 33, 'unstable': 4, 'fall': 3} 3.9178125
+land/actor_350.npz 1.22 {'pass_ok': 33, 'unstable': 4, 'fall': 3} 3.104605
+land/actor_350.npz 1.45 {'pass_ok': 35, 'unstable': 3, 'fall': 2} 2.77819
+phase/actor_150.npz 0.6 {'pass_ok': 31, 'unstable': 3, 'fall': 6} 3.767145
+phase/actor_150.npz 0.82 {'pass_ok': 31, 'unstable': 7, 'fall': 2} 4.2030225
+phase/actor_150.npz 1.22 {'pass_ok': 34, 'unstable': 4, 'fall': 2} 3.8265075
+phase/actor_150.npz 1.45 {'pass_ok': 33, 'unstable': 6, 'fall': 1} 3.9219675

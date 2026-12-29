@@ -1,0 +1,104 @@
+{
+  "maps": 50,
+  "unique_cases": 2400,
+  "trials": 7200,
+  "results": {
+    "Overall Pass Rate": {
+      "n": 2400,
+      "passed": {
+        "lqr": 1224,
+        "stable": 1826,
+        "pass": 1899
+      },
+      "rates": {
+        "lqr": "51.00%",
+        "stable": "76.08%",
+        "pass": "79.13%"
+      },
+      "difference_vs_previous_pp": 3.0416666666666665,
+      "paired_95pct_pp": [
+        1.9166666666666667,
+        4.166666666666667
+      ]
+    },
+    "Angled Curb": {
+      "n": 400,
+      "passed": {
+        "lqr": 202,
+        "stable": 286,
+        "pass": 324
+      },
+      "rates": {
+        "lqr": "50.50%",
+        "stable": "71.50%",
+        "pass": "81.00%"
+      },
+      "difference_vs_previous_pp": 9.5,
+      "paired_95pct_pp": [
+        4.5,
+        14.25
+      ]
+    },
+    "35–60 mm Angled Curb": {
+      "n": 153,
+      "passed": {
+        "lqr": 52,
+        "stable": 94,
+        "pass": 116
+      },
+      "rates": {
+        "lqr": "33.99%",
+        "stable": "61.44%",
+        "pass": "75.82%"
+      },
+      "difference_vs_previous_pp": 14.379084967320262,
+      "paired_95pct_pp": [
+        3.9735099337748343,
+        24.161073825503355
+      ]
+    },
+    "Single-Wheel Recovery": {
+      "n": 400,
+      "passed": {
+        "lqr": 90,
+        "stable": 369,
+        "pass": 382
+      },
+      "rates": {
+        "lqr": "22.50%",
+        "stable": "92.25%",
+        "pass": "95.50%"
+      },
+      "difference_vs_previous_pp": 3.25,
+      "paired_95pct_pp": [
+        1.25,
+        5.25
+      ]
+    },
+    "Jump Success Rate": {
+      "n": 200,
+      "passed": {
+        "lqr": 151,
+        "stable": 172,
+        "pass": 177
+      },
+      "rates": {
+        "lqr": "75.50%",
+        "stable": "86.00%",
+        "pass": "88.50%"
+      },
+      "difference_vs_previous_pp": 2.5,
+      "paired_95pct_pp": [
+        -1.0,
+        6.0
+      ]
+    }
+  },
+  "provenance": {
+    "pass_study/schedule.json": "ccc9c9dbb5834feb6abe558bc933ff13d3d3e5372280375f5ecf3bbc6d8675d8",
+    "pass_study/policy.json": "777ef4bb98bedc6a033a6c68dbee7052e8f051477bcd1cf3ca93cde587cd31fa",
+    "pass_study/baselines.csv": "b1fef1264ea3bc1c43009b79983442a3e99e62c2c997f196c7c623bf5802e7bc",
+    "pass_study/current.csv": "f3126bd656feff4cc612a115418151e8d47f14358c9f800b6e3748af4403ccff",
+    "pass_study/all_runs.csv": "f581877ceedda8ad26398d3727e4caf1da3dbd462b4e31e214add553e835bf70"
+  }
+}

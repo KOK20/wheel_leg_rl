@@ -1,0 +1,133 @@
+{
+  "master": 20261218,
+  "sites": [
+    {
+      "kind": "scree",
+      "seed": 61807,
+      "split": "train",
+      "friction": 0.8511803520850783,
+      "xml": "scree_61807.xml",
+      "sha256": "a8a07a177a53697bade11dc47b7ed90ce38e489998ff2cf9faf561c921a7f796"
+    },
+    {
+      "kind": "ridge",
+      "seed": 61807,
+      "split": "train",
+      "friction": 1.0618496809650741,
+      "xml": "ridge_61807.xml",
+      "sha256": "007b4809cd200706184f20a7b08dee69d6ddac3a09119bf270725c18b18fb461"
+    },
+    {
+      "kind": "paving",
+      "seed": 61807,
+      "split": "train",
+      "friction": 1.054195481123627,
+      "xml": "paving_61807.xml",
+      "sha256": "104aadee523c0494a284b41bdd28e3a3eb19c4746f12af654241487323cbb15d"
+    },
+    {
+      "kind": "islands",
+      "seed": 61807,
+      "split": "train",
+      "friction": 1.0059105404902842,
+      "xml": "islands_61807.xml",
+      "sha256": "1d0bb718c22cded303c21e431f5d1110b12707c20cdedd5d6f06a5ede760e182"
+    },
+    {
+      "kind": "basin",
+      "seed": 61807,
+      "split": "train",
+      "friction": 0.9849271548335404,
+      "xml": "basin_61807.xml",
+      "sha256": "c5187cfcca188d8593fddbee3313841b584477f67cdbe074c12d1703084fb945"
+    },
+    {
+      "kind": "scree",
+      "seed": 61713172,
+      "split": "test",
+      "friction": 0.9137275110498959,
+      "xml": "scree_61713172.xml",
+      "sha256": "4812f4e0fc203279343e037f6a2d875e63e17925fafe6e56c42731de56c00a90"
+    },
+    {
+      "kind": "ridge",
+      "seed": 11933701,
+      "split": "test",
+      "friction": 1.0012637974898502,
+      "xml": "ridge_11933701.xml",
+      "sha256": "c0b604841df98c3ea147994e15f6f34b8eee69813e6fe669be21f5280a9e5c10"
+    },
+    {
+      "kind": "paving",
+      "seed": 87340486,
+      "split": "test",
+      "friction": 0.9712629668079966,
+      "xml": "paving_87340486.xml",
+      "sha256": "57cd35fc296b374a7cb2c3ab97c4e3bbc58640bc5d6b9091fe8c94f6f2883915"
+    },
+    {
+      "kind": "islands",
+      "seed": 45938050,
+      "split": "test",
+      "friction": 0.8957697274065644,
+      "xml": "islands_45938050.xml",
+      "sha256": "2f0151a5a1c6b4585280e894641c874d4586af02b7a4bb57240ef9295f6c3dc7"
+    },
+    {
+      "kind": "basin",
+      "seed": 47436474,
+      "split": "test",
+      "friction": 1.019254877168241,
+      "xml": "basin_47436474.xml",
+      "sha256": "d4915656a22f2856644d4c0ab74ba3ca3754375b1d5163bc696c2c48df2c5886"
+    },
+    {
+      "kind": "scree",
+      "seed": 14577029,
+      "split": "test",
+      "friction": 1.027773400120659,
+      "xml": "scree_14577029.xml",
+      "sha256": "17e387b6be0151e052e47ac0986cd5d524ec02dea36e38aa8b165c315e5d9c9c"
+    },
+    {
+      "kind": "ridge",
+      "seed": 48618353,
+      "split": "test",
+      "friction": 0.8455114201334771,
+      "xml": "ridge_48618353.xml",
+      "sha256": "722fe2b801b5c28c85a434eed6db33faa6f9e2e7009e8c36e07f4f343d0030f5"
+    },
+    {
+      "kind": "paving",
+      "seed": 69948683,
+      "split": "test",
+      "friction": 0.924574458112316,
+      "xml": "paving_69948683.xml",
+      "sha256": "efbc8eadb61bdde412004e60af7fb62ebd4d04b353b241312dd5d7fc785247fe"
+    },
+    {
+      "kind": "islands",
+      "seed": 98362685,
+      "split": "test",
+      "friction": 0.9636947751920995,
+      "xml": "islands_98362685.xml",
+      "sha256": "65f1de0ca7b1f15327167de2207d39fb0188002c58de2e3286a0874f7b13bdce"
+    },
+    {
+      "kind": "basin",
+      "seed": 72760131,
+      "split": "test",
+      "friction": 0.9379794987237314,
+      "xml": "basin_72760131.xml",
+      "sha256": "157f878560d137238d3690ad4868cf279460ff700725b2be82190d0c09bc72cd"
+    }
+  ],
+  "policy_sha256": "a7d27cd85868cd756ad1d121225d3606b6ea94b14b5f3c6a670d88d79948928d",
+  "counts": {
+    "route": 6,
+    "wind": 6,
+    "track": 4,
+    "push": 6,
+    "jump": 4
+  }
+}

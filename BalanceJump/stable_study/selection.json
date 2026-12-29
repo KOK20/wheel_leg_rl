@@ -1,0 +1,166 @@
+{
+  "jump": {
+    "settle450.old.base": {
+      "score": 33.60433,
+      "n": 240,
+      "passed": 211,
+      "falls": 6,
+      "tilt": 3.18263,
+      "impact_rms": 4.294466666666667,
+      "peak": 6.62726125,
+      "seconds": 0.508820375,
+      "bounce_ms": 2.152791666666667
+    },
+    "settle350.old.base": {
+      "score": 30.88524,
+      "n": 240,
+      "passed": 209,
+      "falls": 5,
+      "tilt": 3.28253,
+      "impact_rms": 4.3670358333333334,
+      "peak": 6.618355,
+      "seconds": 0.504352375,
+      "bounce_ms": 1.9907916666666667
+    },
+    "settle400.old.base": {
+      "score": 24.36384,
+      "n": 240,
+      "passed": 208,
+      "falls": 6,
+      "tilt": 3.30612,
+      "impact_rms": 4.463540416666667,
+      "peak": 6.97414875,
+      "seconds": 0.50481575,
+      "bounce_ms": 2.013916666666667
+    },
+    "settle500.old.base": {
+      "score": 20.27547,
+      "n": 240,
+      "passed": 208,
+      "falls": 8,
+      "tilt": 3.32355,
+      "impact_rms": 4.45488875,
+      "peak": 7.008444166666667,
+      "seconds": 0.5142134166666666,
+      "bounce_ms": 2.0370833333333334
+    },
+    "settle250.old.base": {
+      "score": 14.43089,
+      "n": 240,
+      "passed": 206,
+      "falls": 8,
+      "tilt": 3.50247,
+      "impact_rms": 4.549817916666667,
+      "peak": 6.993945416666667,
+      "seconds": 0.506019625,
+      "bounce_ms": 1.6667083333333332
+    },
+    "settle50.old.base": {
+      "score": -1.89398,
+      "n": 240,
+      "passed": 204,
+      "falls": 6,
+      "tilt": 3.6843,
+      "impact_rms": 5.090673333333333,
+      "peak": 7.990889166666666,
+      "seconds": 0.524190875,
+      "bounce_ms": 2.893625
+    },
+    "reward": {
+      "score": -12.16946,
+      "n": 240,
+      "passed": 202,
+      "falls": 14,
+      "tilt": 3.70543,
+      "impact_rms": 4.854627083333333,
+      "peak": 7.578726666666666,
+      "seconds": 0.5264824583333333,
+      "bounce_ms": 2.152875
+    },
+    "damp100.old.base": {
+      "score": -16.16647,
+      "n": 240,
+      "passed": 202,
+      "falls": 9,
+      "tilt": 3.76117,
+      "impact_rms": 5.270612083333333,
+      "peak": 8.298779166666666,
+      "seconds": 0.561713875,
+      "bounce_ms": 3.3564583333333333
+    },
+    "brake150.old.base": {
+      "score": -16.41612,
+      "n": 240,
+      "passed": 197,
+      "falls": 11,
+      "tilt": 3.90393,
+      "impact_rms": 4.8119825,
+      "peak": 7.846602916666667,
+      "seconds": 0.5746769166666666,
+      "bounce_ms": 2.5232083333333333
+    },
+    "damp250.old.base": {
+      "score": -26.01602,
+      "n": 240,
+      "passed": 197,
+      "falls": 13,
+      "tilt": 3.87023,
+      "impact_rms": 5.119918333333334,
+      "peak": 8.109292083333333,
+      "seconds": 0.555232375,
+      "bounce_ms": 2.9629583333333334
+    }
+  },
+  "motion": {
+    "old.turn300.gentle": {
+      "score": 0.78663,
+      "n": 160,
+      "passed": 110,
+      "falls": 33,
+      "tilt": 5.18889
+    },
+    "old.turn500.base": {
+      "score": -0.87133,
+      "n": 160,
+      "passed": 109,
+      "falls": 29,
+      "tilt": 6.00743
+    },
+    "old.turn400.gentle": {
+      "score": -4.61618,
+      "n": 160,
+      "passed": 105,
+      "falls": 32,
+      "tilt": 5.41835
+    },
+    "old.turn500.gentle": {
+      "score": -14.43954,
+      "n": 160,
+      "passed": 104,
+      "falls": 33,
+      "tilt": 6.14995
+    },
+    "old.old.mild": {
+      "score": -15.97183,
+      "n": 160,
+      "passed": 104,
+      "falls": 36,
+      "tilt": 5.74707
+    },
+    "old.old.gentle": {
+      "score": -18.27552,
+      "n": 160,
+      "passed": 103,
+      "falls": 36,
+      "tilt": 5.88287
+    },
+    "reward": {
+      "score": -22.88005,
+      "n": 160,
+      "passed": 106,
+      "falls": 38,
+      "tilt": 6.3
+    }
+  },
+  "runtime": "settle450.turn300.gentle"
+}

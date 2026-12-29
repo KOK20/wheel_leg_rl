@@ -1,0 +1,14 @@
+bash: warning: setlocale: LC_ALL: cannot change locale (en_US.UTF-8)
+32 384
+64 384
+96 384
+128 384
+160 384
+192 384
+224 384
+256 384
+288 384
+320 384
+352 384
+384 384
+eligible 384 success [173 133 136 165]

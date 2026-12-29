@@ -1,0 +1,122 @@
+<mujoco model="SeriesLegRobot">
+  <compiler angle="radian" autolimits="true" inertiafromgeom="false" />
+  <option timestep="0.0005555555555555556" gravity="0 0 -9.80665" solver="Newton" iterations="30" integrator="implicitfast" cone="elliptic" impratio="4" />
+  <statistic center="0 0 .14" extent=".55" />
+  <visual>
+    <global azimuth="121" elevation="-11" fovy="33" offwidth="2000" offheight="1600" />
+    <quality shadowsize="4096" offsamples="4" numslices="72" numstacks="32" />
+    <map znear=".01" zfar="40" shadowclip="2.8" fogstart="2.5" fogend="7" />
+    <headlight ambient=".31 .33 .35" diffuse=".36 .37 .39" specular=".15 .15 .15" />
+    <rgba haze=".080 .10 .121 1" />
+  </visual>
+  <default>
+    <geom group="2" contype="0" conaffinity="0" density="0" />
+    <joint type="hinge" solreflimit=".003 1" solimplimit=".96 .99 .001" />
+    <default class="collision">
+      <geom group="3" density="0" contype="2" conaffinity="1" condim="3" friction="1 .001 .0001" solref=".011 1" solimp=".96 .995 .001" rgba=".2 .7 .8 .35" />
+    </default>
+  </default>
+  <asset>
+    <texture name="sky" type="skybox" builtin="gradient" rgb1=".055 .072 .09" rgb2=".080 .10 .121" width="128" height="768" />
+    <material name="frame" rgba=".44 .54 .62 1" specular=".17" shininess=".35" />
+    <material name="link" rgba=".42 .50 .55 1" specular=".26" shininess=".42" />
+    <material name="wheel" rgba=".208 .25 .295 1" specular=".19" shininess=".40" />
+    <texture name="tiles" type="2d" builtin="checker" width="128" height="128" rgb1=".24 .29 .34" rgb2=".225 .27 .31" />
+    <material name="surface" texture="tiles" texrepeat="5 5" texuniform="true" specular="0" />
+    <texture name="deck" type="2d" builtin="checker" width="128" height="128" rgb1=".58 .39 .20" rgb2=".61 .42 .23" />
+    <material name="step_mat" texture="deck" texrepeat="5 5" texuniform="true" specular=".04" />
+  </asset>
+  <worldbody>
+    <light type="directional" pos="0 -.1 .4" dir="-.36 .46 -1" diffuse=".52 .52 .51" specular=".26 .25 .24" />
+    <light type="directional" pos="-.2 .3 .35" dir=".3 -.6 -.55" diffuse=".27 .31 .36" specular=".19 .2 .23" castshadow="false" />
+    <geom name="floor" group="0" type="plane" size="0 0 .02" contype="1" conaffinity="2" friction=".95 .001 .0001" solref=".011 1" solimp=".96 .995 .001" material="surface" />
+    <body name="trunk" pos="0 0 0.13555">
+      <freejoint name="base" />
+      <site name="imu" pos="0 0 0" size=".001" rgba="0 0 0 0" />
+      <inertial pos="0 0 0" mass="1.816" diaginertia="0.003743782366666666 0.005097828286666667 0.006540181746666668" />
+      <geom name="block" type="box" size=".08075 .06545 .04360" material="frame" />
+      <body name="left_upper" pos="0 0.07644999999999999 0" quat="0.25826262269542 0 0.9660747474799676 0">
+        <joint name="left_hip" axis="0 1 0" range="-.46 1.66" armature=".0015" damping=".010" />
+        <inertial pos="-0.037638578680203053 0 0" mass="0.591" diaginertia="0.000172375 0.0009156888333333332 0.0009156888333333332" />
+        <geom name="left_thigh" type="capsule" fromto="0 0 0 0.1002 0 0" size=".011" material="link" />
+        <body name="left_lower" pos="0.1002 0 0" quat="0.499001996007984 0 -0.8666008354369663 0">
+          <joint name="left_knee" axis="0 1 0" range="-0.4168583758458606 0.5230228287938807" armature=".00032" damping=".009" stiffness=".93336797" springref=".8494609703" />
+          <inertial pos="-0.018754010695187166 0 0" mass="0.187" diaginertia="2.091447368421053e-05 0.0002756207153110048 0.0002756207153110048" />
+          <geom name="left_shin" type="capsule" fromto="0 0 0 0.1002 0 0" size="0.0065" material="link" />
+          <body name="left_wheel" pos="0.1002 0.01555 0" quat="0.9660747474799676 0 -0.2582626226954199 0">
+            <joint name="left_spin" axis="0 -1 0" armature=".000040" damping=".00018" />
+            <inertial pos="0 0 0" mass="0.035" diaginertia="1.212230104166666e-05 2.211654375e-05 1.212230104166666e-05" />
+            <geom name="left_tire" type="cylinder" size="0.03555 0.00955" quat="1 1 0 0" material="wheel" />
+            <geom type="ellipsoid" size="0.03555 0.03555 0.00955" quat="1 1 0 0" name="left_tire_collision" class="collision" condim="4" friction="1 .0015 .0001" />
+          </body>
+          <geom type="capsule" size="0.0065" fromto="0 0 0 0.1002 0 0" name="left_shin_collision" class="collision" />
+        </body>
+        <geom type="capsule" size=".011" fromto="0 0 0 0.1002 0 0" name="left_thigh_collision" class="collision" />
+      </body>
+      <body name="right_upper" pos="0 -0.07644999999999999 0" quat="0.25826262269542 0 0.9660747474799676 0">
+        <joint name="right_hip" axis="0 -1 0" range="-1.66 .46" armature=".0015" damping=".010" />
+        <inertial pos="-0.037638578680203053 0 0" mass="0.591" diaginertia="0.000172375 0.0009156888333333332 0.0009156888333333332" />
+        <geom name="right_thigh" type="capsule" fromto="0 0 0 0.1002 -0 0" size=".011" material="link" />
+        <body name="right_lower" pos="0.1002 -0 0" quat="0.499001996007984 0 -0.8666008354369663 0">
+          <joint name="right_knee" axis="0 -1 0" range="-0.5230228287938807 0.4168583758458606" armature=".00032" damping=".009" stiffness=".93336797" springref="-.8494609703" />
+          <inertial pos="-0.018754010695187166 0 0" mass="0.187" diaginertia="2.091447368421053e-05 0.0002756207153110048 0.0002756207153110048" />
+          <geom name="right_shin" type="capsule" fromto="0 0 0 0.1002 0 0" size="0.0065" material="link" />
+          <body name="right_wheel" pos="0.1002 -0.01555 0" quat="0.9660747474799676 0 -0.2582626226954199 0">
+            <joint name="right_spin" axis="0 1 0" armature=".000040" damping=".00018" />
+            <inertial pos="0 0 0" mass="0.035" diaginertia="1.212230104166666e-05 2.211654375e-05 1.212230104166666e-05" />
+            <geom name="right_tire" type="cylinder" size="0.03555 0.00955" quat="1 1 0 0" material="wheel" />
+            <geom type="ellipsoid" size="0.03555 0.03555 0.00955" quat="1 1 0 0" name="right_tire_collision" class="collision" condim="4" friction="1 .0015 .0001" />
+          </body>
+          <geom type="capsule" size="0.0065" fromto="0 0 0 0.1002 0 0" name="right_shin_collision" class="collision" />
+        </body>
+        <geom type="capsule" size=".011" fromto="0 0 0 0.1002 -0 0" name="right_thigh_collision" class="collision" />
+      </body>
+      <!-- The housing itself contacts the tread. Its dimensions and pose match block. -->
+      <geom type="box" size=".08075 .06545 .04360" name="block_collision" class="collision"
+            priority="2" friction=".24 .001 .0001" solref=".022 1.4" solimp=".45 .65 .004" />
+    </body>
+    <!-- Height is set once at scene reset. The platform never moves during a run. -->
+    <body name="platform" mocap="true" pos="2.438 0 -1">
+      <geom name="step" type="box" size="2 1.2 .04" group="0" material="step_mat"
+            contype="1" conaffinity="2" priority="1" friction="1 .001 .0001"
+            solref=".009 1" solimp=".87 .986 .001" />
+      <geom name="lip_mark" type="box" pos="-1.991 0 .04" size=".005 1.2 .0001" rgba="1 .76 .34 1" />
+    </body>
+  </worldbody>
+  <keyframe>
+    <key name="reference" qpos="0 0 0.13555 1 0 0 0 0 0 0 -0 -0 -0" />
+    <key name="low" qpos="0 0 0.09744999999999999 1 0 0 0 0.2084291879229303 -0.4168583758458606 -0.2084291879229301 -0.2084291879229303 0.4168583758458606 0.2084291879229301" />
+    <key name="high" qpos="0 0 0.17705 1 0 0 0 -0.2615114143969404 0.5230228287938807 0.2615114143969403 0.2615114143969404 -0.5230228287938807 -0.2615114143969403" />
+  </keyframe>
+  <actuator>
+    <motor name="left_hip_motor" joint="left_hip" gear="1" ctrlrange="-2 2" forcerange="-2 2" />
+    <motor name="left_knee_motor" joint="left_knee" gear="1" ctrlrange="-2 2" forcerange="-2 2" />
+    <motor name="left_spin_motor" joint="left_spin" gear="1" ctrlrange="-.6 .6" forcerange="-.6 .6" />
+    <motor name="right_hip_motor" joint="right_hip" gear="1" ctrlrange="-2 2" forcerange="-2 2" />
+    <motor name="right_knee_motor" joint="right_knee" gear="1" ctrlrange="-2 2" forcerange="-2 2" />
+    <motor name="right_spin_motor" joint="right_spin" gear="1" ctrlrange="-.6 .6" forcerange="-.6 .6" />
+  </actuator>
+  <sensor>
+    <accelerometer name="accel" site="imu"/>
+    <gyro name="gyro" site="imu"/>
+    <framequat name="attitude" objtype="site" objname="imu"/>
+    <jointpos name="left_hip_jointpos" joint="left_hip"/>
+    <jointpos name="left_knee_jointpos" joint="left_knee"/>
+    <jointpos name="left_spin_jointpos" joint="left_spin"/>
+    <jointpos name="right_hip_jointpos" joint="right_hip"/>
+    <jointpos name="right_knee_jointpos" joint="right_knee"/>
+    <jointpos name="right_spin_jointpos" joint="right_spin"/>
+    <jointvel name="left_hip_jointvel" joint="left_hip"/>
+    <jointvel name="left_knee_jointvel" joint="left_knee"/>
+    <jointvel name="left_spin_jointvel" joint="left_spin"/>
+    <jointvel name="right_hip_jointvel" joint="right_hip"/>
+    <jointvel name="right_knee_jointvel" joint="right_knee"/>
+    <jointvel name="right_spin_jointvel" joint="right_spin"/>
+    <actuatorfrc name="left_hip_actuatorfrc" actuator="left_hip_motor"/>
+    <actuatorfrc name="left_knee_actuatorfrc" actuator="left_knee_motor"/>
+    <actuatorfrc name="left_spin_actuatorfrc" actuator="left_spin_motor"/>
+    <actuatorfrc name="right_hip_actuatorfrc" actuator="right_hip_motor"/>
+    <actuatorfrc name="right_knee_actuatorfrc" actuator="right_knee_motor"/>
+    <actuatorfrc name="right_spin_actuatorfrc" actuator="right_spin_motor"/>
+  </sensor>
+</mujoco>

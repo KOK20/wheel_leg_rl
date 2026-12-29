@@ -1,0 +1,36 @@
+{
+  "rounds": 2000,
+  "batch": [
+    768,
+    256
+  ],
+  "seed": 885960,
+  "optimizer_steps": 8000,
+  "decisions": 2048000,
+  "mujoco": "4.1.0",
+  "torch": "2.15.0+cpu",
+  "python": "3.12.3",
+  "heads": {
+    "edge": {
+      "input_size": 140,
+      "branch_count": 8,
+      "new_contexts": 5749,
+      "rollouts": 45992,
+      "total_contexts": 7258,
+      "decisions": 1536000
+    },
+    "motion": {
+      "input_size": 89,
+      "branch_count": 7,
+      "new_contexts": 1047,
+      "rollouts": 7329,
+      "total_contexts": 1047,
+      "decisions": 512000
+    }
+  },
+  "inputs": {
+    "pass_runs/choice/actor_75.npz": "7123b4d0d71848508bfc65cb127ecbbc86a35f8a816ac1ecd49fdd4f1b14a79b",
+    "pass_runs/choice/bank.npz": "bf00dd4b5817303a7e51bf22943f91f6e4a9b293c1d09907118ffae08bcec023",
+    "summit_runs/latest.pt": "216ba031a8ac7257b5f1db51a8df9d64fd8c4c1dfd7852ae091f4ea54ce7f093"
+  }
+}

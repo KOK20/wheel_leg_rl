@@ -1,0 +1,274 @@
+{
+  "actors": "1600.1200",
+  "straight": [
+    {
+      "iteration": 0,
+      "n": 1114,
+      "passed": 965,
+      "high": 279,
+      "single": 502,
+      "falls": 61,
+      "high_cases": 364,
+      "single_cases": 520,
+      "score": 1.164452
+    },
+    {
+      "iteration": 100,
+      "n": 1114,
+      "passed": 994,
+      "high": 296,
+      "single": 503,
+      "falls": 44,
+      "high_cases": 364,
+      "single_cases": 520,
+      "score": 1.217953
+    },
+    {
+      "iteration": 200,
+      "n": 1114,
+      "passed": 994,
+      "high": 295,
+      "single": 502,
+      "falls": 42,
+      "high_cases": 364,
+      "single_cases": 520,
+      "score": 1.217684
+    },
+    {
+      "iteration": 300,
+      "n": 1114,
+      "passed": 1003,
+      "high": 302,
+      "single": 503,
+      "falls": 39,
+      "high_cases": 364,
+      "single_cases": 520,
+      "score": 1.235278
+    },
+    {
+      "iteration": 400,
+      "n": 1114,
+      "passed": 1001,
+      "high": 301,
+      "single": 502,
+      "falls": 38,
+      "high_cases": 364,
+      "single_cases": 520,
+      "score": 1.232765
+    },
+    {
+      "iteration": 500,
+      "n": 1114,
+      "passed": 1004,
+      "high": 303,
+      "single": 503,
+      "falls": 39,
+      "high_cases": 364,
+      "single_cases": 520,
+      "score": 1.237343
+    },
+    {
+      "iteration": 600,
+      "n": 1114,
+      "passed": 1005,
+      "high": 304,
+      "single": 503,
+      "falls": 37,
+      "high_cases": 364,
+      "single_cases": 520,
+      "score": 1.240305
+    },
+    {
+      "iteration": 700,
+      "n": 1114,
+      "passed": 1007,
+      "high": 307,
+      "single": 503,
+      "falls": 37,
+      "high_cases": 364,
+      "single_cases": 520,
+      "score": 1.245601
+    },
+    {
+      "iteration": 800,
+      "n": 1114,
+      "passed": 1008,
+      "high": 307,
+      "single": 503,
+      "falls": 32,
+      "high_cases": 364,
+      "single_cases": 520,
+      "score": 1.248743
+    },
+    {
+      "iteration": 900,
+      "n": 1114,
+      "passed": 1004,
+      "high": 305,
+      "single": 503,
+      "falls": 34,
+      "high_cases": 364,
+      "single_cases": 520,
+      "score": 1.241921
+    },
+    {
+      "iteration": 1000,
+      "n": 1114,
+      "passed": 1006,
+      "high": 306,
+      "single": 506,
+      "falls": 34,
+      "high_cases": 364,
+      "single_cases": 520,
+      "score": 1.244883
+    },
+    {
+      "iteration": 1100,
+      "n": 1114,
+      "passed": 1006,
+      "high": 306,
+      "single": 505,
+      "falls": 33,
+      "high_cases": 364,
+      "single_cases": 520,
+      "score": 1.245332
+    },
+    {
+      "iteration": 1200,
+      "n": 1114,
+      "passed": 1004,
+      "high": 306,
+      "single": 503,
+      "falls": 35,
+      "high_cases": 364,
+      "single_cases": 520,
+      "score": 1.242639
+    },
+    {
+      "iteration": 1300,
+      "n": 1114,
+      "passed": 1008,
+      "high": 307,
+      "single": 504,
+      "falls": 35,
+      "high_cases": 364,
+      "single_cases": 520,
+      "score": 1.247397
+    },
+    {
+      "iteration": 1400,
+      "n": 1114,
+      "passed": 1009,
+      "high": 309,
+      "single": 504,
+      "falls": 36,
+      "high_cases": 364,
+      "single_cases": 520,
+      "score": 1.25018
+    },
+    {
+      "iteration": 1500,
+      "n": 1114,
+      "passed": 1009,
+      "high": 307,
+      "single": 506,
+      "falls": 30,
+      "high_cases": 364,
+      "single_cases": 520,
+      "score": 1.250539
+    },
+    {
+      "iteration": 1600,
+      "n": 1114,
+      "passed": 1010,
+      "high": 309,
+      "single": 504,
+      "falls": 30,
+      "high_cases": 364,
+      "single_cases": 520,
+      "score": 1.25377
+    },
+    {
+      "iteration": 1700,
+      "n": 1114,
+      "passed": 1008,
+      "high": 309,
+      "single": 503,
+      "falls": 31,
+      "high_cases": 364,
+      "single_cases": 520,
+      "score": 1.251526
+    },
+    {
+      "iteration": 1800,
+      "n": 1114,
+      "passed": 1009,
+      "high": 309,
+      "single": 504,
+      "falls": 31,
+      "high_cases": 364,
+      "single_cases": 520,
+      "score": 1.252424
+    },
+    {
+      "iteration": 1900,
+      "n": 1114,
+      "passed": 1010,
+      "high": 309,
+      "single": 503,
+      "falls": 31,
+      "high_cases": 364,
+      "single_cases": 520,
+      "score": 1.253321
+    },
+    {
+      "iteration": 2000,
+      "n": 1114,
+      "passed": 1010,
+      "high": 307,
+      "single": 505,
+      "falls": 29,
+      "high_cases": 364,
+      "single_cases": 520,
+      "score": 1.251885
+    }
+  ],
+  "turn": {
+    "pass": {
+      "n": 192,
+      "passed": 81,
+      "falls": 80,
+      "score": 65.0
+    },
+    "0.200": {
+      "n": 192,
+      "passed": 87,
+      "falls": 67,
+      "score": 73.6
+    },
+    "0.600": {
+      "n": 192,
+      "passed": 87,
+      "falls": 61,
+      "score": 74.8
+    },
+    "0.1200": {
+      "n": 192,
+      "passed": 88,
+      "falls": 60,
+      "score": 76.0
+    },
+    "0.2000": {
+      "n": 192,
+      "passed": 87,
+      "falls": 66,
+      "score": 73.8
+    }
+  },
+  "extra": {
+    "summit_study/screen.npz": "686368f8e955554fef618bd3a229eec7f6af1eed15821d06b78355a5789e4e64",
+    "summit_routes.py": "c910c3e333a6432334a3609d44b58f61ba09d6b2f6d423831c68ae554c0db1ae",
+    "summit_development.py": "3b8f08439738a334a9f31594e244c7ec48288314df6b42ca3e1b82d70f49ccaf",
+    "summit_resume.py": "054d0b9562b3f7899898ca0fe46df3c2885f1532ec017bdb971f963c98b7e8d7"
+  }
+}

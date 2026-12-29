@@ -1,0 +1,155 @@
+{
+  "actors": "old.stop350.old.split+net75+wide",
+  "edge": {
+    "line100.old.old.split": {
+      "passed": 265,
+      "n": 360,
+      "falls": 38,
+      "high": 45,
+      "single": 163
+    },
+    "old.old.old.split": {
+      "passed": 286,
+      "n": 360,
+      "falls": 18,
+      "high": 66,
+      "single": 165
+    },
+    "old.old.old.split+net150": {
+      "passed": 302,
+      "n": 360,
+      "falls": 15,
+      "high": 70,
+      "single": 166
+    },
+    "old.old.old.split+net25": {
+      "passed": 297,
+      "n": 360,
+      "falls": 20,
+      "high": 70,
+      "single": 165
+    },
+    "old.old.old.split+net250": {
+      "passed": 305,
+      "n": 360,
+      "falls": 15,
+      "high": 71,
+      "single": 166
+    },
+    "old.old.old.split+net75": {
+      "passed": 306,
+      "n": 360,
+      "falls": 16,
+      "high": 72,
+      "single": 166
+    },
+    "stable": {
+      "passed": 276,
+      "n": 360,
+      "falls": 19,
+      "high": 66,
+      "single": 163
+    }
+  },
+  "motion": {
+    "old.old.arc300.split+net75+wide": {
+      "passed": 109,
+      "n": 160,
+      "falls": 30,
+      "high": 0,
+      "single": 0
+    },
+    "old.old.arc350.split+net75+filter": {
+      "passed": 108,
+      "n": 160,
+      "falls": 28,
+      "high": 0,
+      "single": 0
+    },
+    "old.old.old.split+net75+filter": {
+      "passed": 110,
+      "n": 160,
+      "falls": 28,
+      "high": 0,
+      "single": 0
+    },
+    "old.old.old.split+net75+full": {
+      "passed": 109,
+      "n": 160,
+      "falls": 34,
+      "high": 0,
+      "single": 0
+    },
+    "old.old.old.split+net75+wide": {
+      "passed": 112,
+      "n": 160,
+      "falls": 29,
+      "high": 0,
+      "single": 0
+    },
+    "stable": {
+      "passed": 110,
+      "n": 160,
+      "falls": 28,
+      "high": 0,
+      "single": 0
+    }
+  },
+  "landing": {
+    "old.old.old.split+net75": {
+      "passed": 212,
+      "n": 240,
+      "falls": 7,
+      "high": 0,
+      "single": 0
+    },
+    "old.stop300.old.split+net75": {
+      "passed": 218,
+      "n": 240,
+      "falls": 7,
+      "high": 0,
+      "single": 0
+    },
+    "old.stop350.old.split+net75": {
+      "passed": 221,
+      "n": 240,
+      "falls": 7,
+      "high": 0,
+      "single": 0
+    },
+    "old.stop500.old.split+net75": {
+      "passed": 221,
+      "n": 240,
+      "falls": 8,
+      "high": 0,
+      "single": 0
+    },
+    "old.stop500.old.split+net75+hold": {
+      "passed": 215,
+      "n": 240,
+      "falls": 7,
+      "high": 0,
+      "single": 0
+    },
+    "old.stop500.old.split+net75+release": {
+      "passed": 218,
+      "n": 240,
+      "falls": 8,
+      "high": 0,
+      "single": 0
+    },
+    "stable": {
+      "passed": 212,
+      "n": 240,
+      "falls": 7,
+      "high": 0,
+      "single": 0
+    }
+  },
+  "extra": {
+    "pass_choice.py": "6c651be0d3508ede31324015b24ba3087db135115ab9d58efe1bc3c51fa4d5e0",
+    "train_pass_choice.py": "648e493e57e8d3ac47149f14b9f8e3967928ef7f289261b0d098eecb5e657fe1",
+    "pass_bank.py": "f59add76c6c5a033a2296e9292e53ff38c1fcacf31d5912b9572241761c3cc0f",
+    "check_pass_export.py": "45d8e13c3a853b86db056b0590c90938e5efa3a20a0a33ede2ddd8b01c902d93"
+  }
+}

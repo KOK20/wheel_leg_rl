@@ -1,0 +1,132 @@
+{
+  "rounds": 2000,
+  "samples": 9600000,
+  "physics_steps": 96000000,
+  "versions": {
+    "python": "3.12.3",
+    "torch": "2.15.0+cpu",
+    "numpy": "2.5.5",
+    "mujoco": "4.1.0"
+  },
+  "branches": [
+    {
+      "actor": "arc",
+      "iteration": 500,
+      "config": {
+        "envs": 120,
+        "steps": 40,
+        "epochs": 3,
+        "threads": 15,
+        "seed": 122024,
+        "noise": 0.33,
+        "lr": 0.00013,
+        "gamma": 0.989,
+        "lam": 0.953,
+        "source": "stable_runs/turn/actor_300.npz",
+        "iters": 500,
+        "out": "pass_runs/arc",
+        "save": 50,
+        "task": 9,
+        "scale": 2.6
+      },
+      "policy_samples": 2400000,
+      "optimizer_steps": 6000,
+      "source_sha256": "2081f273973bbd82827a234dc73daa601b04aaa501829d4f649159244c765697",
+      "checkpoint_sha256": "70fe15ad370f9d334e9b2dce57f3ce380d5698059094b10e56a86d52d3f754fd",
+      "last_sha256": "cc3b7c21d6af1ca75697b6914d3fa318960a8c6699d2b76020159942f952f0a0"
+    },
+    {
+      "actor": "line",
+      "iteration": 500,
+      "config": {
+        "envs": 120,
+        "steps": 40,
+        "epochs": 3,
+        "threads": 15,
+        "edge": 8,
+        "advanced": 0,
+        "lock": 0,
+        "seed": 113024,
+        "noise": 0.38,
+        "lr": 0.00016,
+        "gamma": 0.991,
+        "lam": 0.957,
+        "source": "reward_final/early/actor_400.npz",
+        "iters": 500,
+        "out": "pass_runs/line",
+        "save": 50,
+        "task": 9,
+        "scale": 2.6
+      },
+      "policy_samples": 2400000,
+      "optimizer_steps": 6000,
+      "source_sha256": "de1c1cb06c9c6cb47ba085ff0fc627d9583a3ea7c2107750b624e1614491ef44",
+      "checkpoint_sha256": "e1946a3858f3220ee33a3ae71e2a06da7f15d931568ce9ff835f1fd75657aaa8",
+      "last_sha256": "84825eae5c53742873480a0a5d1535c0b48ac118831b6c65464c4394ce0609c3"
+    },
+    {
+      "actor": "yaw",
+      "iteration": 500,
+      "config": {
+        "envs": 120,
+        "steps": 40,
+        "epochs": 3,
+        "threads": 15,
+        "edge": 8,
+        "advanced": 0,
+        "lock": 1,
+        "seed": 116024,
+        "noise": 0.37,
+        "lr": 0.00012,
+        "gamma": 0.991,
+        "lam": 0.957,
+        "source": "reward_final/early/actor_400.npz",
+        "iters": 500,
+        "out": "pass_runs/yaw",
+        "save": 50,
+        "task": 9,
+        "scale": 2.6
+      },
+      "policy_samples": 2400000,
+      "optimizer_steps": 6000,
+      "source_sha256": "de1c1cb06c9c6cb47ba085ff0fc627d9583a3ea7c2107750b624e1614491ef44",
+      "checkpoint_sha256": "2c5878905969564d83ec14009d524cadc7091edcaea159eef59c2fc6e17ea0ea",
+      "last_sha256": "9142728d5aa0ac16f4af82aa4681fdc481172e77d41fcf5110e2b1cd66a714e6"
+    },
+    {
+      "actor": "stop",
+      "iteration": 500,
+      "config": {
+        "envs": 120,
+        "steps": 40,
+        "epochs": 3,
+        "threads": 15,
+        "variant": 2,
+        "seed": 119024,
+        "noise": 0.37,
+        "lr": 0.00014,
+        "gamma": 0.991,
+        "lam": 0.957,
+        "source": "stable_runs/settle/actor_450.npz",
+        "iters": 500,
+        "out": "pass_runs/stop",
+        "save": 50,
+        "task": 9,
+        "scale": 2.6
+      },
+      "policy_samples": 2400000,
+      "optimizer_steps": 6000,
+      "source_sha256": "9abd72fa8822bfb212da26c1987848662bd3a26c7dffa9c49718eb5cfd5ff18a",
+      "checkpoint_sha256": "9a5ab97571a6f1c777ee61fd1ee62a9407789f0ea48357c1cb21767a34b7b73a",
+      "last_sha256": "4c0fc3fd93054ec6d310519753699fdcc2b9af960c4ea91cdbac84722d940c5c"
+    }
+  ],
+  "choice": {
+    "iterations": 250,
+    "optimizer_steps": 1000,
+    "contexts": 1509,
+    "simulations": 12072,
+    "samples": 192000,
+    "checkpoint_sha256": "ca86d2364924df2210d7d703ce60627a0f58c45ab6f9b9659555f3196346fb72"
+  }
+}

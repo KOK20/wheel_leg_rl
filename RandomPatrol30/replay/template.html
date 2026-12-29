@@ -1,0 +1,40 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>SeriesLegRobot Patrol · Motion Comparison</title><style>
+*{box-sizing:border-box}body{margin:0;background:#f4f7f7;color:#142f3d;font:15px/1.5 'Microsoft YaHei',sans-serif;font-variant-numeric:tabular-nums}main{width:min(1160px,96%);margin:auto;padding:16px 0}header,section,nav,.ctrl,.head,.stats{display:flex;align-items:center;gap:12px;justify-content:space-between}h1{font-size:23px;margin:0}button,select{font:inherit;border:1px solid #cad5d9;color:inherit;padding:6px 14px;border-radius:6px;background:white;cursor:pointer}button:hover,select:hover{border-color:#006d67}button.active,#play{background:#153846;color:white;border-color:#153846}nav{margin:12px 0;gap:6px}nav button{flex:1;font-size:14px;padding:7px 4px}article{background:white;border:1px solid #d5dfe1;flex:1;min-width:0;overflow:hidden;border-radius:7px}img{width:100%;display:block;aspect-ratio:1.8}.head{padding:7px 13px;color:#a64216;background:#fbede6;font-size:17px}article+article .head{color:#00695f;background:#e0f3ee}.stats{display:grid;grid-template-columns:repeat(3,1fr);padding:9px 14px;gap:8px;text-align:center}small{display:block;color:#536a75;font-size:13px}strong{font-size:17px}.ctrl{margin-top:10px}#bar{flex:1;accent-color:#06756d;cursor:pointer;min-width:70px}#time{font:bold 17px monospace;width:88px;text-align:right}#marks{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin:10px 0}#marks button{padding:6px;font-size:14px}.active small{color:#cce4e8}aside{padding:10px 16px;background:white;border-left:4px solid #15766d}footer{color:#526a78;font-size:13px;padding:8px 0}#about{margin:2px 0 9px;color:#476474} @media(max-width:850px){header,.ctrl,nav{flex-wrap:wrap}.head{flex-wrap:wrap;font-size:14px;gap:5px}.stats{grid-template-columns:1fr 1fr;padding:6px;gap:4px}strong{font-size:14px}h1{font-size:19px}button,select{padding:5px 7px}#marks button{font-size:12px}nav button{flex:1 0 28%}}@media(max-width:550px){main{width:98%}.stats{display:block}.stats span{display:block;margin:3px auto}section{gap:4px}small{font-size:12px}body{font-size:13px}#bar{order:5;flex-basis:100%}}
+</style><main><header><h1>SeriesLegRobot — Continuous Motion Comparison</h1><span>MuJoCo / Random Terrain Patrol</span></header>
+<nav id="cases"></nav><div id="about"></div>
+<section><article><div class="head"><b>Legacy Control — LQR</b><span id="left"></span></div><img id="a" alt="LQR replay"><div class="stats" id="ma"></div></article>
+<article><div class="head"><b>RL Control — PPO + PD</b><span id="right"></span></div><img id="b" alt="PPO + PD replay"><div class="stats" id="mb"></div></article></section>
+<div class="ctrl"><button id="play">Play</button><button id="prev">Prev</button><button id="next">Next</button><select id="speed" aria-label="Speed"><option value="0.1">0.1×</option><option selected value="0.25">0.25×</option><option value="0.5">0.5×</option><option value="1">1×</option></select><input aria-label="Time relative to event" id="bar" type="range" min="0" step="1"><output id="time"></output></div>
+<div id="marks"></div><aside id="note"></aside><footer>Use Left/Right arrows to step frames and Space to play/pause. Paired values are ordered Left / Right. Frames are ~0.01 s apart using the nearest controller sample. Wheel load is instantaneous vertical force; body may still touch ground when both wheels read zero. Robot positions may differ after event alignment.</footer></main>
+<script>
+const all=__DATA__;
+const el=id=>document.getElementById(id);
+const names=['Body Tilt (°)','Roll / Pitch (°)','Yaw Rate (rad/s)','Leg Len (mm)','Wheel Loads (N)','Body Load (N)'];
+let s,i=0,run=0;
+const label=t=>(t>=.0005?'+':'')+t.toFixed(2)+' s';
+function show(k){
+ i=Math.min(s.frames.length-1,Math.max(0,k));let f=s.frames[i];
+ el('bar').value=i;el('time').textContent=label(f[0]);
+ for(let c=0;c<2;c++){
+   const id=c?'b':'a',v=f[1+c],r=k=>v[k].toFixed(1),pair=(l,r)=>v[l].toFixed(1)+' / '+v[r].toFixed(1);
+   el(id).src='data:image/jpeg;base64,'+f[3+c];
+   el(c?'right':'left').textContent=v[0].toFixed(3)+' s';
+   el('m'+id).innerHTML=[r(1),pair(6,5),v[11].toFixed(2),pair(12,13),pair(7,8),r(9)].map((v,j)=>'<span><small>'+names[j]+'</small><strong>'+v+'</strong></span>').join('');
+ }
+ Array.from(el('marks').children).forEach((b,j)=>b.classList.toggle('active',s.idx[j]===i))
+}
+function pause(){clearInterval(run);run=0;el('play').textContent='Play'}
+function move(k){pause();show(k)}
+function play(){if(run)return pause();if(i===s.frames.length-1)show(0);el('play').textContent='Pause';run=setInterval(()=>{show(i+1);if(i===s.frames.length-1)pause()},10/Number(el('speed').value))}
+function choose(k){
+ s=all[k];Array.from(el('cases').children).forEach((b,j)=>b.classList.toggle('active',j===k));
+ el('bar').max=s.frames.length-1;el('about').textContent=s.summary;el('note').textContent=s.note;
+ el('marks').replaceChildren();
+ s.idx.forEach((id,j)=>{let b=document.createElement('button');b.innerHTML='ABCDE'[j]+'　'+s.labels[j]+'<small>'+label(s.frames[id][0])+'</small>';b.onclick=()=>move(id);el('marks').appendChild(b)});
+ move(s.idx[0])
+}
+all.forEach((s,k)=>{let b=document.createElement('button');b.textContent=s.nav;b.onclick=()=>choose(k);el('cases').appendChild(b)});
+el('play').onclick=play;el('prev').onclick=()=>move(i-1);el('next').onclick=()=>move(i+1);el('bar').oninput=e=>move(+e.target.value);el('speed').onchange=()=>{if(run){pause();play()}};
+document.addEventListener('keydown',e=>{if(e.target.tagName==='SELECT')return;if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();move(i+(e.key==='ArrowRight'?1:-1))}else if(e.code==='Space'){e.preventDefault();play()}});
+choose(0);
+</script></html>

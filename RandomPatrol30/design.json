@@ -1,0 +1,343 @@
+{
+  "master": 46235819,
+  "task": "square",
+  "reps": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "actors": [
+    "lqr",
+    "summit"
+  ],
+  "speed": 0.85,
+  "seconds": 40,
+  "scenes": [
+    {
+      "id": "01",
+      "kind": "scree",
+      "name": "Gravel Trench",
+      "seed": 400743378,
+      "sha256": "0a7dd5f37188b8017810e9862ca4f0727e47569e66fc4135a1dc31346b53f203",
+      "mu": 0.8829340022212954,
+      "blocks": 0,
+      "rise_mm": 52.63749540487101
+    },
+    {
+      "id": "02",
+      "kind": "scree",
+      "name": "Gravel Trench",
+      "seed": 529582747,
+      "sha256": "0691657aa0b42afe255413106704c0c2bb101509fd6d9c0e4ae7d8b809b9ba1a",
+      "mu": 0.8452454061271558,
+      "blocks": 0,
+      "rise_mm": 46.83070962936537
+    },
+    {
+      "id": "03",
+      "kind": "scree",
+      "name": "Gravel Trench",
+      "seed": 945796912,
+      "sha256": "90a015980d06132f1412c0d8813866f56d6f6e76b92c64fb5b0091501e1c99fc",
+      "mu": 1.0371826204767198,
+      "blocks": 0,
+      "rise_mm": 43.68263028288416
+    },
+    {
+      "id": "04",
+      "kind": "scree",
+      "name": "Gravel Trench",
+      "seed": 657060655,
+      "sha256": "a733a904dce66aa71410aa96a70c05fc23e04db5e3afc84a810d13005d239b63",
+      "mu": 0.9224773738491737,
+      "blocks": 0,
+      "rise_mm": 47.83623319487404
+    },
+    {
+      "id": "05",
+      "kind": "scree",
+      "name": "Gravel Trench",
+      "seed": 982747416,
+      "sha256": "10770fa28f367e9ef86fce7959020b53dd6a623c6d319543bdb856db2b3d48f7",
+      "mu": 0.9460844638002477,
+      "blocks": 0,
+      "rise_mm": 40.40597765013713
+    },
+    {
+      "id": "06",
+      "kind": "scree",
+      "name": "Gravel Trench",
+      "seed": 658389987,
+      "sha256": "ee367a8a7fb3e06eebb4e6c03508c4b8a187d968b653f3c00fbb2aa1580b4877",
+      "mu": 0.8437861886621725,
+      "blocks": 0,
+      "rise_mm": 55.08309618111266
+    },
+    {
+      "id": "07",
+      "kind": "ridge",
+      "name": "Cross Ridges",
+      "seed": 927615834,
+      "sha256": "6f8b9d29b979b5089f73b6eb52f08e06f7f5a57ba8904461d820e1a36379eee4",
+      "mu": 0.9528445833302981,
+      "blocks": 0,
+      "rise_mm": 196.47932501637345
+    },
+    {
+      "id": "08",
+      "kind": "ridge",
+      "name": "Cross Ridges",
+      "seed": 244742353,
+      "sha256": "96101e1f7083dc779f0a4caa1821a0fee6ef599b656fc14930ec4995980ceb19",
+      "mu": 0.893344332652937,
+      "blocks": 0,
+      "rise_mm": 180.45430830028906
+    },
+    {
+      "id": "09",
+      "kind": "ridge",
+      "name": "Cross Ridges",
+      "seed": 274631212,
+      "sha256": "7a6534af4d6d39b8505bcb28a5d98ef41a22e1d5701578f68a64b4ddedf7de08",
+      "mu": 0.9575652313496235,
+      "blocks": 0,
+      "rise_mm": 200.7073490574065
+    },
+    {
+      "id": "10",
+      "kind": "ridge",
+      "name": "Cross Ridges",
+      "seed": 914738496,
+      "sha256": "0922609ad4261a00597f13de0ce8c50c41add050fcad0d1266c9c3710e48aede",
+      "mu": 0.889081967558398,
+      "blocks": 0,
+      "rise_mm": 196.99694396700082
+    },
+    {
+      "id": "11",
+      "kind": "ridge",
+      "name": "Cross Ridges",
+      "seed": 348512670,
+      "sha256": "f15bfd613d17c37a689181dab6a4ddcae10319725a6e2b455618671dfe48f95e",
+      "mu": 0.8442305131542451,
+      "blocks": 0,
+      "rise_mm": 169.39474853699687
+    },
+    {
+      "id": "12",
+      "kind": "ridge",
+      "name": "Cross Ridges",
+      "seed": 972982677,
+      "sha256": "f659f958395587cf8298f23f7d7ce29e746f959f3805108d5ddf8fb0e98e9139",
+      "mu": 1.0790221764883339,
+      "blocks": 0,
+      "rise_mm": 181.457338272401
+    },
+    {
+      "id": "13",
+      "kind": "paving",
+      "name": "Split Paving",
+      "seed": 817118649,
+      "sha256": "6e10ed41bc0f8bb3323c964d2c09202382e6e8c2dbcf967d6cf23d5ed6a7e4c3",
+      "mu": 1.001860832154923,
+      "blocks": 0,
+      "rise_mm": 43.62667700868071
+    },
+    {
+      "id": "14",
+      "kind": "paving",
+      "name": "Split Paving",
+      "seed": 252683950,
+      "sha256": "5b9321f060623670b1e152cf3a989a2bc5082079229e0b85f1b0ccf825524130",
+      "mu": 1.0137131443583227,
+      "blocks": 0,
+      "rise_mm": 43.82797508672262
+    },
+    {
+      "id": "15",
+      "kind": "paving",
+      "name": "Split Paving",
+      "seed": 581551136,
+      "sha256": "97d6ec1633f82bcd3a71ec3fc76adf3a7db9e976807144b05cef6eb864b6c326",
+      "mu": 0.8615386066413213,
+      "blocks": 0,
+      "rise_mm": 43.86743699297808
+    },
+    {
+      "id": "16",
+      "kind": "paving",
+      "name": "Split Paving",
+      "seed": 120387488,
+      "sha256": "d62668728de808f8ab21680b83c6975540fd10c88bb9103c524286bd7642b266",
+      "mu": 0.9402517477176877,
+      "blocks": 0,
+      "rise_mm": 43.766000708505054
+    },
+    {
+      "id": "17",
+      "kind": "paving",
+      "name": "Split Paving",
+      "seed": 349460555,
+      "sha256": "24fdbb072d4d7c5c56e57f2a28336adb447c201eea319ccfdeb31730241afb0a",
+      "mu": 1.0760529802118797,
+      "blocks": 0,
+      "rise_mm": 44.31965243124453
+    },
+    {
+      "id": "18",
+      "kind": "paving",
+      "name": "Split Paving",
+      "seed": 359570387,
+      "sha256": "4535cd60706c2a9b6d93421afa680145730155a90e74c13fc0c1b4429dd4401c",
+      "mu": 0.8549812240279981,
+      "blocks": 0,
+      "rise_mm": 42.77032538680453
+    },
+    {
+      "id": "19",
+      "kind": "islands",
+      "name": "Staggered Plateaus",
+      "seed": 968576030,
+      "sha256": "8d1a95191d4bd2433861b795a1ac5e06f9e90349d3ce949513f84bc9855a1d52",
+      "mu": 1.0568819726499947,
+      "blocks": 36,
+      "rise_mm": 48.24234960320154
+    },
+    {
+      "id": "20",
+      "kind": "islands",
+      "name": "Staggered Plateaus",
+      "seed": 609384417,
+      "sha256": "240cdcc4c3f40294abc0f76c5f5820d7a0019212eca08b8192d23a9764b83642",
+      "mu": 0.8736255128965047,
+      "blocks": 38,
+      "rise_mm": 47.38609471103269
+    },
+    {
+      "id": "21",
+      "kind": "islands",
+      "name": "Staggered Plateaus",
+      "seed": 269892828,
+      "sha256": "4f41ad53979f156725903c8aa245541a407dd83355e5ad6ac228532274105d9f",
+      "mu": 0.981576232265518,
+      "blocks": 34,
+      "rise_mm": 48.437323955147306
+    },
+    {
+      "id": "22",
+      "kind": "islands",
+      "name": "Staggered Plateaus",
+      "seed": 441023173,
+      "sha256": "075071a1f0409a2ae25c0aab96ea086581a99be3cf6f23eb9660677653a05a57",
+      "mu": 1.063577395448504,
+      "blocks": 36,
+      "rise_mm": 47.285187509022904
+    },
+    {
+      "id": "23",
+      "kind": "islands",
+      "name": "Staggered Plateaus",
+      "seed": 722744231,
+      "sha256": "73c77338aaf20a357b1001b528e58cc4f40bb874d71a68b494579f7f1647d24d",
+      "mu": 0.9841655415279094,
+      "blocks": 37,
+      "rise_mm": 46.91495207388044
+    },
+    {
+      "id": "24",
+      "kind": "islands",
+      "name": "Staggered Plateaus",
+      "seed": 822381674,
+      "sha256": "c02117e0016875da270c551cc770f72053af18089e45d9da365f0a03d7dae3a1",
+      "mu": 1.0870265229096725,
+      "blocks": 39,
+      "rise_mm": 47.191917889730256
+    },
+    {
+      "id": "25",
+      "kind": "basin",
+      "name": "Composite Hills",
+      "seed": 331579167,
+      "sha256": "016ea03175b6e949ce4b4e57cc6797ab573d7e6206e76892cdea1a74e0b92d3f",
+      "mu": 1.0797531235819926,
+      "blocks": 23,
+      "rise_mm": 166.91841668316033
+    },
+    {
+      "id": "26",
+      "kind": "basin",
+      "name": "Composite Hills",
+      "seed": 790199746,
+      "sha256": "5bde60691fe2ccc9d4989010dc6343f92030a9c4c732c74bca164100f75517da",
+      "mu": 1.058617742689341,
+      "blocks": 23,
+      "rise_mm": 174.20423893338406
+    },
+    {
+      "id": "27",
+      "kind": "basin",
+      "name": "Composite Hills",
+      "seed": 922839673,
+      "sha256": "b4441ced857167e49f1d34459c51a64f2fe87ea7b5b3d04002942cf604be5306",
+      "mu": 1.050762318549933,
+      "blocks": 17,
+      "rise_mm": 174.7240640310706
+    },
+    {
+      "id": "28",
+      "kind": "basin",
+      "name": "Composite Hills",
+      "seed": 309891667,
+      "sha256": "baf31b7231f9da4369f08d8c19f35dbaef6468ca10bb49f34f59f815ba0c003d",
+      "mu": 0.9264775178657351,
+      "blocks": 19,
+      "rise_mm": 172.2013787805825
+    },
+    {
+      "id": "29",
+      "kind": "basin",
+      "name": "Composite Hills",
+      "seed": 665761595,
+      "sha256": "7ccb36b6e2de464b922ee91c42d9755ca5b39b64084aca3612a84ff7fd7547d1",
+      "mu": 1.0542371985153087,
+      "blocks": 19,
+      "rise_mm": 173.11429633339714
+    },
+    {
+      "id": "30",
+      "kind": "basin",
+      "name": "Composite Hills",
+      "seed": 940654824,
+      "sha256": "0773e2a7b5ecc1604da90a158de817475567c6c567ff29f3e8b5e05ae1e8a882",
+      "mu": 1.0589490831510113,
+      "blocks": 24,
+      "rise_mm": 175.26204797437367
+    }
+  ],
+  "policy": "1600.1200",
+  "weights": {
+    "summit_runs/edge/actor_1600.npz": "043e6afdd8f6fa47f271e51a892086a0ba669db1b9ffd96549725e4fba4883c9",
+    "summit_runs/motion/actor_1200.npz": "7250bda59704c38bbd8694677433e945d4cb0e078005efa019c314c7ea542a59"
+  },
+  "source": {
+    "arena.py": "956295fb21e3ef77e99e6b4624802a60590b1ee6c62b56ba8f2c5028d8efdf60",
+    "missions.py": "c9a9bd116f08660c84c64edf91f7c2cf9463df190e1255e79f54bc39f5bc643d",
+    "summit_policy.py": "3e597da438b04654327a44d5a9a10534c6b0f09c4ce5219b46e8d0bc9cc9da9f",
+    "controllers.py": "e38ebaefd4e6b15f6759920e49d7cdfaac342acc2ef7b6c65d1b46ceb455b01a",
+    "climb.py": "46588f88804c04c9890428d7c917eb5de904231ae6177c81227e094fdfc9861f",
+    "control.py": "a4198abc9515ea3fe18c02f4be8aa3504cdf78a88776f16e72c6dc7fe264d15a",
+    "ppo/pd.py": "a6bc6185ad953abcc2a7e3e2d8aa8fb91774b9f77e72486d1541d9e5d1ea7b35",
+    "scene.xml": "e0aa3f7f5a21bbd78ba948d0a33c9fa62b3589c4187e9084e0cddb105b5c0268",
+    "summit_study/policy.json": "5a835fa5ad07c99971f8f49523b40612c3dd24e7fbb2642fb37a5f74b52f0742"
+  },
+  "python": "3.12.10",
+  "mujoco": "4.1.0",
+  "numpy": "2.5.5"
+}

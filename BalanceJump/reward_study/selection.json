@@ -1,0 +1,595 @@
+{
+  "screen": {
+    "early500.old": {
+      "score": 123.35872,
+      "angle": {
+        "passed": 63,
+        "n": 80,
+        "falls": 4,
+        "tilt": 5.3745,
+        "high_pass": 28
+      },
+      "single": {
+        "passed": 72,
+        "n": 80,
+        "falls": 5,
+        "tilt": 4.8388,
+        "high_pass": 35
+      }
+    },
+    "early300.old": {
+      "score": 122.32336,
+      "angle": {
+        "passed": 61,
+        "n": 80,
+        "falls": 7,
+        "tilt": 5.6327,
+        "high_pass": 28
+      },
+      "single": {
+        "passed": 74,
+        "n": 80,
+        "falls": 3,
+        "tilt": 4.2902,
+        "high_pass": 37
+      }
+    },
+    "early400.old": {
+      "score": 121.8116,
+      "angle": {
+        "passed": 60,
+        "n": 80,
+        "falls": 4,
+        "tilt": 5.3735,
+        "high_pass": 25
+      },
+      "single": {
+        "passed": 73,
+        "n": 80,
+        "falls": 4,
+        "tilt": 4.2755,
+        "high_pass": 36
+      }
+    },
+    "early200.old": {
+      "score": 103.68448,
+      "angle": {
+        "passed": 52,
+        "n": 80,
+        "falls": 2,
+        "tilt": 5.4354,
+        "high_pass": 22
+      },
+      "single": {
+        "passed": 66,
+        "n": 80,
+        "falls": 6,
+        "tilt": 4.9493,
+        "high_pass": 30
+      }
+    },
+    "early150.old": {
+      "score": 99.55032,
+      "angle": {
+        "passed": 51,
+        "n": 80,
+        "falls": 2,
+        "tilt": 5.416,
+        "high_pass": 19
+      },
+      "single": {
+        "passed": 65,
+        "n": 80,
+        "falls": 6,
+        "tilt": 5.0838,
+        "high_pass": 28
+      }
+    },
+    "early100.old": {
+      "score": 92.55816,
+      "angle": {
+        "passed": 39,
+        "n": 80,
+        "falls": 2,
+        "tilt": 5.1687,
+        "high_pass": 9
+      },
+      "single": {
+        "passed": 69,
+        "n": 80,
+        "falls": 2,
+        "tilt": 4.3887,
+        "high_pass": 33
+      }
+    },
+    "center500.old": {
+      "score": 77.93552,
+      "angle": {
+        "passed": 38,
+        "n": 80,
+        "falls": 2,
+        "tilt": 5.0038,
+        "high_pass": 6
+      },
+      "single": {
+        "passed": 64,
+        "n": 80,
+        "falls": 7,
+        "tilt": 4.0365,
+        "high_pass": 27
+      }
+    },
+    "early50.old": {
+      "score": 74.52712,
+      "angle": {
+        "passed": 29,
+        "n": 80,
+        "falls": 0,
+        "tilt": 5.1102,
+        "high_pass": 1
+      },
+      "single": {
+        "passed": 66,
+        "n": 80,
+        "falls": 4,
+        "tilt": 4.3416,
+        "high_pass": 30
+      }
+    },
+    "center50.old": {
+      "score": 73.85736,
+      "angle": {
+        "passed": 33,
+        "n": 80,
+        "falls": 0,
+        "tilt": 5.1355,
+        "high_pass": 3
+      },
+      "single": {
+        "passed": 61,
+        "n": 80,
+        "falls": 5,
+        "tilt": 3.9849,
+        "high_pass": 24
+      }
+    },
+    "support100.old": {
+      "score": 72.36576,
+      "angle": {
+        "passed": 29,
+        "n": 80,
+        "falls": 1,
+        "tilt": 5.0967,
+        "high_pass": 0
+      },
+      "single": {
+        "passed": 66,
+        "n": 80,
+        "falls": 4,
+        "tilt": 4.3622,
+        "high_pass": 29
+      }
+    },
+    "center400.old": {
+      "score": 71.66272,
+      "angle": {
+        "passed": 31,
+        "n": 80,
+        "falls": 1,
+        "tilt": 5.1029,
+        "high_pass": 2
+      },
+      "single": {
+        "passed": 66,
+        "n": 80,
+        "falls": 7,
+        "tilt": 4.0454,
+        "high_pass": 29
+      }
+    },
+    "support200.old": {
+      "score": 69.83864,
+      "angle": {
+        "passed": 30,
+        "n": 80,
+        "falls": 0,
+        "tilt": 4.9124,
+        "high_pass": 1
+      },
+      "single": {
+        "passed": 65,
+        "n": 80,
+        "falls": 7,
+        "tilt": 4.6572,
+        "high_pass": 28
+      }
+    },
+    "center200.old": {
+      "score": 67.86608,
+      "angle": {
+        "passed": 28,
+        "n": 80,
+        "falls": 1,
+        "tilt": 4.7089,
+        "high_pass": 0
+      },
+      "single": {
+        "passed": 63,
+        "n": 80,
+        "falls": 5,
+        "tilt": 4.1248,
+        "high_pass": 26
+      }
+    },
+    "support150.old": {
+      "score": 64.95048,
+      "angle": {
+        "passed": 29,
+        "n": 80,
+        "falls": 0,
+        "tilt": 4.8587,
+        "high_pass": 1
+      },
+      "single": {
+        "passed": 62,
+        "n": 80,
+        "falls": 8,
+        "tilt": 4.3285,
+        "high_pass": 25
+      }
+    },
+    "center100.old": {
+      "score": 64.45456,
+      "angle": {
+        "passed": 28,
+        "n": 80,
+        "falls": 1,
+        "tilt": 4.9859,
+        "high_pass": 0
+      },
+      "single": {
+        "passed": 63,
+        "n": 80,
+        "falls": 7,
+        "tilt": 4.105,
+        "high_pass": 26
+      }
+    },
+    "center150.old": {
+      "score": 63.98008,
+      "angle": {
+        "passed": 29,
+        "n": 80,
+        "falls": 1,
+        "tilt": 4.9908,
+        "high_pass": 1
+      },
+      "single": {
+        "passed": 58,
+        "n": 80,
+        "falls": 5,
+        "tilt": 4.1779,
+        "high_pass": 21
+      }
+    },
+    "support300.old": {
+      "score": 63.01392,
+      "angle": {
+        "passed": 29,
+        "n": 80,
+        "falls": 1,
+        "tilt": 4.9577,
+        "high_pass": 0
+      },
+      "single": {
+        "passed": 64,
+        "n": 80,
+        "falls": 9,
+        "tilt": 4.4086,
+        "high_pass": 27
+      }
+    },
+    "center300.old": {
+      "score": 62.90584,
+      "angle": {
+        "passed": 29,
+        "n": 80,
+        "falls": 1,
+        "tilt": 4.771,
+        "high_pass": 1
+      },
+      "single": {
+        "passed": 61,
+        "n": 80,
+        "falls": 8,
+        "tilt": 4.1316,
+        "high_pass": 25
+      }
+    },
+    "support400.old": {
+      "score": 61.86352,
+      "angle": {
+        "passed": 28,
+        "n": 80,
+        "falls": 0,
+        "tilt": 4.8065,
+        "high_pass": 0
+      },
+      "single": {
+        "passed": 61,
+        "n": 80,
+        "falls": 8,
+        "tilt": 4.6538,
+        "high_pass": 25
+      }
+    },
+    "support50.old": {
+      "score": 61.7336,
+      "angle": {
+        "passed": 28,
+        "n": 80,
+        "falls": 2,
+        "tilt": 5.0488,
+        "high_pass": 0
+      },
+      "single": {
+        "passed": 58,
+        "n": 80,
+        "falls": 4,
+        "tilt": 4.4927,
+        "high_pass": 21
+      }
+    },
+    "ppo_2000": {
+      "score": 60.77,
+      "angle": {
+        "passed": 30,
+        "n": 80,
+        "falls": 0,
+        "tilt": 4.9257,
+        "high_pass": 1
+      },
+      "single": {
+        "passed": 54,
+        "n": 80,
+        "falls": 6,
+        "tilt": 4.3743,
+        "high_pass": 17
+      }
+    },
+    "support500.old": {
+      "score": 59.21024,
+      "angle": {
+        "passed": 28,
+        "n": 80,
+        "falls": 0,
+        "tilt": 4.7139,
+        "high_pass": 0
+      },
+      "single": {
+        "passed": 61,
+        "n": 80,
+        "falls": 10,
+        "tilt": 4.5297,
+        "high_pass": 24
+      }
+    }
+  },
+  "impact": {
+    "early400.old": {
+      "score": 257.29768,
+      "angle": {
+        "passed": 114,
+        "n": 160,
+        "falls": 6,
+        "tilt": 5.2598,
+        "high_pass": 53
+      },
+      "single": {
+        "passed": 151,
+        "n": 160,
+        "falls": 2,
+        "tilt": 4.1628,
+        "high_pass": 76
+      }
+    },
+    "early300.old": {
+      "score": 246.68376,
+      "angle": {
+        "passed": 110,
+        "n": 160,
+        "falls": 9,
+        "tilt": 5.4849,
+        "high_pass": 49
+      },
+      "single": {
+        "passed": 152,
+        "n": 160,
+        "falls": 2,
+        "tilt": 4.0983,
+        "high_pass": 77
+      }
+    },
+    "early500.old": {
+      "score": 240.32864,
+      "angle": {
+        "passed": 105,
+        "n": 160,
+        "falls": 8,
+        "tilt": 5.4993,
+        "high_pass": 44
+      },
+      "single": {
+        "passed": 153,
+        "n": 160,
+        "falls": 2,
+        "tilt": 4.273,
+        "high_pass": 78
+      }
+    },
+    "early200.old": {
+      "score": 205.39008,
+      "angle": {
+        "passed": 99,
+        "n": 160,
+        "falls": 8,
+        "tilt": 5.4987,
+        "high_pass": 38
+      },
+      "single": {
+        "passed": 139,
+        "n": 160,
+        "falls": 9,
+        "tilt": 4.4419,
+        "high_pass": 65
+      }
+    },
+    "early150.old": {
+      "score": 197.75056,
+      "angle": {
+        "passed": 90,
+        "n": 160,
+        "falls": 6,
+        "tilt": 5.5214,
+        "high_pass": 30
+      },
+      "single": {
+        "passed": 138,
+        "n": 160,
+        "falls": 6,
+        "tilt": 4.4003,
+        "high_pass": 64
+      }
+    },
+    "ppo_2000": {
+      "score": 154.7416,
+      "angle": {
+        "passed": 61,
+        "n": 160,
+        "falls": 0,
+        "tilt": 5.2652,
+        "high_pass": 2
+      },
+      "single": {
+        "passed": 128,
+        "n": 160,
+        "falls": 4,
+        "tilt": 3.9718,
+        "high_pass": 54
+      }
+    }
+  },
+  "landing": {
+    "old.landing300": {
+      "score": 92.48352,
+      "jump": {
+        "passed": 105,
+        "n": 120,
+        "falls": 3,
+        "tilt": 3.3402,
+        "high_pass": 0
+      }
+    },
+    "old.landing350": {
+      "score": 89.76792,
+      "jump": {
+        "passed": 105,
+        "n": 120,
+        "falls": 5,
+        "tilt": 3.2217,
+        "high_pass": 0
+      }
+    },
+    "old.landing150": {
+      "score": 88.91328,
+      "jump": {
+        "passed": 102,
+        "n": 120,
+        "falls": 3,
+        "tilt": 3.5778,
+        "high_pass": 0
+      }
+    },
+    "old.landing200": {
+      "score": 86.38824,
+      "jump": {
+        "passed": 102,
+        "n": 120,
+        "falls": 5,
+        "tilt": 3.3799,
+        "high_pass": 0
+      }
+    },
+    "old.landing250": {
+      "score": 84.41464,
+      "jump": {
+        "passed": 103,
+        "n": 120,
+        "falls": 7,
+        "tilt": 3.3689,
+        "high_pass": 0
+      }
+    },
+    "ppo_2000": {
+      "score": 84.09496,
+      "jump": {
+        "passed": 103,
+        "n": 120,
+        "falls": 7,
+        "tilt": 3.5021,
+        "high_pass": 0
+      }
+    },
+    "old.landing500": {
+      "score": 82.2636,
+      "jump": {
+        "passed": 99,
+        "n": 120,
+        "falls": 5,
+        "tilt": 3.8485,
+        "high_pass": 0
+      }
+    },
+    "old.landing450": {
+      "score": 81.96312,
+      "jump": {
+        "passed": 99,
+        "n": 120,
+        "falls": 5,
+        "tilt": 3.9737,
+        "high_pass": 0
+      }
+    },
+    "old.landing50": {
+      "score": 80.59408,
+      "jump": {
+        "passed": 100,
+        "n": 120,
+        "falls": 7,
+        "tilt": 3.7108,
+        "high_pass": 0
+      }
+    },
+    "old.landing400": {
+      "score": 79.12112,
+      "jump": {
+        "passed": 98,
+        "n": 120,
+        "falls": 7,
+        "tilt": 3.4912,
+        "high_pass": 0
+      }
+    },
+    "old.landing100": {
+      "score": 77.82912,
+      "jump": {
+        "passed": 99,
+        "n": 120,
+        "falls": 8,
+        "tilt": 3.8212,
+        "high_pass": 0
+      }
+    }
+  },
+  "selected": "early400.landing300"
+}

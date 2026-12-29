@@ -1,0 +1,75 @@
+%%{init: {'theme': 'base', 'flowchart': {'curve': 'stepBefore', 'nodeSpacing': 36, 'rankSpacing': 52}, 'themeVariables': {'fontFamily':'Microsoft YaHei, sans-serif','lineColor':'#a4a5a9','edgeLabelBackground':'#fafafa'}}}%%
+flowchart TB
+    operator("键盘输入")
+    command("目标速度、转向角速度、跳跃请求")
+    manager("PPO 外环策略调度（180 Hz）")
+    impactGate("触坎响应与越坎分类网络（3 帧）")
+    balance("平衡与行驶策略")
+    jumpInit("跳跃策略（保持速度指令）")
+    diffSelect("差动策略选择")
+    rollOver("低坎直接滚越")
+    climb("高坎支撑 → 收轮 → 起身")
+    jump("下蹲 → 蹬伸 → 落地缓冲")
+    defaultDiff("基础差动策略")
+    turn("行驶转弯 / 原地旋转 / 制动")
+    common("三路共模动作（髋、膝、轮）")
+    differential("三路差动动作（髋、膝、轮）")
+    mix("左右动作合成（6 路）")
+    jumpResidual("跳跃残差修正网络")
+    rollResidual("快速滚越残差修正网络")
+    targets("目标换算与限幅（180 Hz）")
+    legTarget("左右髋、膝目标角度（4 路）")
+    wheelTarget("左右轮毂目标转速（2 路）")
+    legRef("髋膝目标轨迹与增益调度")
+    wheelRef("轮速给定与轮角轨迹生成")
+    pd("六路 PD 内环（1800 Hz）")
+    motorTorque("六路力矩限幅（髋、膝、轮毂）")
+    robot("MuJoCo 机器人（1800 Hz）")
+    imu("IMU（10 路）")
+    motors("六个电机反馈（18 路）")
+    feedback("28 路传感器反馈")
+    history("观测编码与历史帧缓存")
+    operator --> command
+    command --> manager
+    manager -->|检测到冲击| impactGate
+    manager -->|正常行驶| balance
+    manager -->|通过起跳检查| jumpInit
+    manager -->|并行差动控制| diffSelect
+    impactGate --> rollOver
+    impactGate --> climb
+    jumpInit --> jump
+    diffSelect --> defaultDiff
+    diffSelect --> turn
+    rollOver --> common
+    climb --> common
+    balance --> common
+    jump --> common
+    defaultDiff --> differential
+    turn --> differential
+    common --> mix
+    differential --> mix
+    mix --> jumpResidual
+    mix --> rollResidual
+    mix -->|其余动作| targets
+    jumpResidual --> targets
+    rollResidual --> targets
+    targets --> legTarget
+    targets --> wheelTarget
+    legTarget --> legRef
+    wheelTarget --> wheelRef
+    legRef --> pd
+    wheelRef --> pd
+    pd --> motorTorque
+    motorTorque --> robot
+    robot --> imu
+    robot --> motors
+    imu --> feedback
+    motors --> feedback
+    feedback --> history
+    history -->|策略反馈（180 Hz）| manager
+    feedback -->|当前髋膝角度与轮速| targets
+    motors -->|电机角度与角速度（12 路）| pd
+    classDef default fill:#f2f2f2,stroke:#ddd,color:#232323,stroke-width:1px,rx:14,ry:14
+    style manager fill:#fafafa,stroke:#ddd,stroke-dasharray:4 3
+    style pd fill:#fafafa,stroke:#ddd,stroke-dasharray:4 3
+    linkStyle default stroke:#a4a5a9,stroke-width:1.5px

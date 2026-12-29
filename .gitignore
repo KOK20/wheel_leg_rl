@@ -1,3 +1,19 @@
-.venv/
+# Bundled Python/MuJoCo runtime (excluded from repository)
+runtime/
+
+# Python bytecode & caches
 __pycache__/
+*.py[cod]
+*$py.class
 .pytest_cache/
+.mypy_cache/
+
+# Virtual environments
+.venv/
+venv/
+
+# OS / IDE metadata
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

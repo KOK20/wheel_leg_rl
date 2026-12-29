@@ -1,0 +1,104 @@
+{
+  "maps": 80,
+  "unique_cases": 3840,
+  "trials": 11520,
+  "results": {
+    "Overall Pass Rate": {
+      "n": 3840,
+      "passed": {
+        "lqr": 2008,
+        "pass": 3072,
+        "summit": 3131
+      },
+      "rates": {
+        "lqr": "52.29%",
+        "pass": "80.00%",
+        "summit": "81.54%"
+      },
+      "difference_vs_previous_pp": 1.5364583333333333,
+      "paired_95pct_pp": [
+        0.8854166666666666,
+        2.1875
+      ]
+    },
+    "Angled Curb": {
+      "n": 640,
+      "passed": {
+        "lqr": 323,
+        "pass": 549,
+        "summit": 563
+      },
+      "rates": {
+        "lqr": "50.47%",
+        "pass": "85.78%",
+        "summit": "87.97%"
+      },
+      "difference_vs_previous_pp": 2.1875,
+      "paired_95pct_pp": [
+        0.0,
+        4.53125
+      ]
+    },
+    "35–60 mm Angled Curb": {
+      "n": 251,
+      "passed": {
+        "lqr": 86,
+        "pass": 199,
+        "summit": 209
+      },
+      "rates": {
+        "lqr": "34.26%",
+        "pass": "79.28%",
+        "summit": "83.27%"
+      },
+      "difference_vs_previous_pp": 3.9840637450199203,
+      "paired_95pct_pp": [
+        -0.8130081300813008,
+        8.764940239043824
+      ]
+    },
+    "Single-Wheel Recovery": {
+      "n": 640,
+      "passed": {
+        "lqr": 173,
+        "pass": 609,
+        "summit": 610
+      },
+      "rates": {
+        "lqr": "27.03%",
+        "pass": "95.16%",
+        "summit": "95.31%"
+      },
+      "difference_vs_previous_pp": 0.15625,
+      "paired_95pct_pp": [
+        -0.46875,
+        0.78125
+      ]
+    },
+    "Jump Success Rate": {
+      "n": 320,
+      "passed": {
+        "lqr": 237,
+        "pass": 290,
+        "summit": 290
+      },
+      "rates": {
+        "lqr": "74.06%",
+        "pass": "90.63%",
+        "summit": "90.63%"
+      },
+      "difference_vs_previous_pp": 0.0,
+      "paired_95pct_pp": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "provenance": {
+    "summit_study/schedule.json": "3226edbb19c77af25690ec9a53ffd0b3d6edcd4c45e81a060cac33f29aaae1c0",
+    "summit_study/policy.json": "5a835fa5ad07c99971f8f49523b40612c3dd24e7fbb2642fb37a5f74b52f0742",
+    "summit_study/baselines.csv": "e07369450d9b29344a9d26d317a9df6c0629e213e92ec3dfb0d5890b9798cae2",
+    "summit_study/current.csv": "deb7af3255636d85c1ce44c02a8d9f3f998ec2644e8752fd4a919792ef400311",
+    "summit_study/all_runs.csv": "92f2a089cbe71b0b96493a9936539b8dc95c566680aec6e9e591025b965191b2"
+  }
+}

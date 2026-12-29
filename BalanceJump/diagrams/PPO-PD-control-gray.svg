@@ -1,0 +1,190 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1611" width="1600" height="1611">
+  <title>SeriesLegRobot PPO + PD Control Architecture</title>
+  <desc>At 180 Hz, combines speed, yaw rate, and jump commands with 28 sensor signals to select policies and output 4 joint targets and 2 wheel speed targets. PD loop runs at 1800 Hz to compute and clamp 6 motor torques.</desc>
+  <rect width="1600" height="1611" fill="#FFFFFF" />
+  <g id="lines">
+    <path d="M 1396.0 85.0 L 1396.0 119.0" stroke="#a4a5a9" stroke-width="1.75" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+    <polygon points="1396.0,125.0 1391.7,115.5 1400.3,115.5" fill="#a4a5a9" />
+    <path d="M 1396.0 189.0 L 1396.0 223.0" stroke="#a4a5a9" stroke-width="1.75" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+    <polygon points="1396.0,229.0 1391.7,219.5 1400.3,219.5" fill="#a4a5a9" />
+    <path d="M 1307.56 293.0 L 1307.56 302.0 Q 1307.56 311 1298.56 311.0 L 279.0 311.0 Q 270.0 311 270.0 320.0 L 270.0 432.0" stroke="#a4a5a9" stroke-width="1.75" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+    <polygon points="270.0,438.0 265.7,428.5 274.3,428.5" fill="#a4a5a9" />
+    <path d="M 1366.52 293.0 L 1366.52 321.0 Q 1366.52 330 1357.52 330.0 L 609.0 330.0 Q 600.0 330 600.0 339.0 L 600.0 432.0" stroke="#a4a5a9" stroke-width="1.75" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+    <polygon points="600.0,438.0 595.7,428.5 604.3,428.5" fill="#a4a5a9" />
+    <path d="M 1425.48 293.0 L 1425.48 340.0 Q 1425.48 349 1416.48 349.0 L 862.0 349.0 Q 853.0 349 853.0 358.0 L 853.0 432.0" stroke="#a4a5a9" stroke-width="1.75" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+    <polygon points="853.0,438.0 848.7,428.5 857.3,428.5" fill="#a4a5a9" />
+    <path d="M 1484.44 293.0 L 1484.44 359.0 Q 1484.44 368 1475.44 368.0 L 1299.0 368.0 Q 1290.0 368 1290.0 377.0 L 1290.0 432.0" stroke="#a4a5a9" stroke-width="1.75" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+    <polygon points="1290.0,438.0 1285.7,428.5 1294.3,428.5" fill="#a4a5a9" />
+    <path d="M 234.44 502.0 L 234.44 515.0 Q 234.44 524 225.44 524.0 L 154.0 524.0 Q 145.0 524 145.0 533.0 L 145.0 540.0" stroke="#a4a5a9" stroke-width="1.75" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+    <polygon points="145.0,546.0 140.7,536.5 149.3,536.5" fill="#a4a5a9" />
+    <path d="M 305.56 502.0 L 305.56 515.0 Q 305.56 524 314.56 524.0 L 384.0 524.0 Q 393.0 524 393.0 533.0 L 393.0 540.0" stroke="#a4a5a9" stroke-width="1.75" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+    <polygon points="393.0,546.0 388.7,536.5 397.3,536.5" fill="#a4a5a9" />
+    <path d="M 853.0 502.0 L 853.0 540.0" stroke="#a4a5a9" stroke-width="1.75" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+    <polygon points="853.0,546.0 848.7,536.5 857.3,536.5" fill="#a4a5a9" />
+    <path d="M 1261.16 502.0 L 1261.16 515.0 Q 1261.16 524 1252.16 524.0 L 1137.0 524.0 Q 1128.0 524 1128.0 533.0 L 1128.0 540.0" stroke="#a4a5a9" stroke-width="1.75" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+    <polygon points="1128.0,546.0 1123.7,536.5 1132.3,536.5" fill="#a4a5a9" />
+    <path d="M 1318.84 502.0 L 1318.84 515.0 Q 1318.84 524 1327.84 524.0 L 1381.0 524.0 Q 1390.0 524 1390.0 533.0 L 1390.0 540.0" stroke="#a4a5a9" stroke-width="1.75" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+    <polygon points="1390.0,546.0 1385.7,536.5 1394.3,536.5" fill="#a4a5a9" />
+    <path d="M 145.0 610.0 L 145.0 640.0 Q 145.0 649 154.0 649.0 L 520.32 649.0 Q 529.32 649 529.32 658.0 L 529.32 671.0" stroke="#a4a5a9" stroke-width="1.75" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+    <polygon points="529.32,677.0 525.0200000000001,667.5 533.62,667.5" fill="#a4a5a9" />
+    <path d="M 393.0 610.0 L 393.0 621.0 Q 393.0 630 402.0 630.0 L 555.66 630.0 Q 564.66 630 564.66 639.0 L 564.66 671.0" stroke="#a4a5a9" stroke-width="1.75" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+    <polygon points="564.66,677.0 560.36,667.5 568.9599999999999,667.5" fill="#a4a5a9" />
+    <path d="M 600.0 502.0 L 600.0 671.0" stroke="#a4a5a9" stroke-width="1.75" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+    <polygon points="600.0,677.0 595.7,667.5 604.3,667.5" fill="#a4a5a9" />
+    <path d="M 853.0 610.0 L 853.0 629.0 Q 853.0 638 844.0 638.0 L 670.56 638.0 Q 661.56 638 661.56 647.0 L 661.56 671.0" stroke="#a4a5a9" stroke-width="1.75" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+    <polygon points="661.56,677.0 657.26,667.5 665.8599999999999,667.5" fill="#a4a5a9" />
+    <path d="M 1128.0 610.0 L 1128.0 629.0 Q 1128.0 638 1137.0 638.0 L 1233.12 638.0 Q 1242.12 638 1242.12 647.0 L 1242.12 671.0" stroke="#a4a5a9" stroke-width="1.75" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+    <polygon points="1242.12,677.0 1237.82,667.5 1246.4199999999998,667.5" fill="#a4a5a9" />
+    <path d="M 1390.0 610.0 L 1390.0 629.0 Q 1390.0 638 1381.0 638.0 L 1346.88 638.0 Q 1337.88 638 1337.88 647.0 L 1337.88 671.0" stroke="#a4a5a9" stroke-width="1.75" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+    <polygon points="1337.88,677.0 1333.5800000000002,667.5 1342.18,667.5" fill="#a4a5a9" />
+    <path d="M 600.0 741.0 L 600.0 757.0 Q 600.0 766 609.0 766.0 L 861.2 766.0 Q 870.2 766 870.2 775.0 L 870.2 788.0" stroke="#a4a5a9" stroke-width="1.75" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+    <polygon points="870.2,794.0 865.9000000000001,784.5 874.5,784.5" fill="#a4a5a9" />
+    <path d="M 1290.0 741.0 L 1290.0 757.0 Q 1290.0 766 1281.0 766.0 L 1008.8 766.0 Q 999.8 766 999.8 775.0 L 999.8 788.0" stroke="#a4a5a9" stroke-width="1.75" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+    <polygon points="999.8,794.0 995.5,784.5 1004.0999999999999,784.5" fill="#a4a5a9" />
+    <path d="M 870.2 858.0 L 870.2 869.0 Q 870.2 878 861.2 878.0 L 755.0 878.0 Q 746.0 878 746.0 887.0 L 746.0 892.0" stroke="#a4a5a9" stroke-width="1.75" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+    <polygon points="746.0,898.0 741.7,888.5 750.3,888.5" fill="#a4a5a9" />
+    <path d="M 999.8 858.0 L 999.8 869.0 Q 999.8 878 1008.8 878.0 L 1115.0 878.0 Q 1124.0 878 1124.0 887.0 L 1124.0 892.0" stroke="#a4a5a9" stroke-width="1.75" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+    <polygon points="1124.0,898.0 1119.7,888.5 1128.3,888.5" fill="#a4a5a9" />
+    <path d="M 746.0 962.0 L 746.0 973.0 Q 746.0 982 755.0 982.0 L 869.6 982.0 Q 878.6 982 878.6 991.0 L 878.6 996.0" stroke="#a4a5a9" stroke-width="1.75" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+    <polygon points="878.6,1002.0 874.3000000000001,992.5 882.9,992.5" fill="#a4a5a9" />
+    <path d="M 1124.0 962.0 L 1124.0 973.0 Q 1124.0 982 1115.0 982.0 L 1000.4 982.0 Q 991.4 982 991.4 991.0 L 991.4 996.0" stroke="#a4a5a9" stroke-width="1.75" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+    <polygon points="991.4,1002.0 987.1,992.5 995.6999999999999,992.5" fill="#a4a5a9" />
+    <path d="M 935.0 1066.0 L 935.0 1100.0" stroke="#a4a5a9" stroke-width="1.75" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+    <polygon points="935.0,1106.0 930.7,1096.5 939.3,1096.5" fill="#a4a5a9" />
+    <path d="M 1195.0 1350.0 L 1393.0 1350.0 Q 1402 1350 1402.0 1341.0 L 1402.0 1043.0 Q 1402 1034 1393.0 1034.0 L 1082.0 1034.0" stroke="#a4a5a9" stroke-width="1.75" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+    <polygon points="1076.0,1034.0 1085.5,1029.7 1085.5,1038.3" fill="#a4a5a9" />
+    <path d="M 935.0 1170.0 L 935.0 1204.0" stroke="#a4a5a9" stroke-width="1.75" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+    <polygon points="935.0,1210.0 930.7,1200.5 939.3,1200.5" fill="#a4a5a9" />
+    <path d="M 889.56 1274.0 L 889.56 1287.0 Q 889.56 1296 880.56 1296.0 L 810.0 1296.0 Q 801.0 1296 801.0 1305.0 L 801.0 1312.0" stroke="#a4a5a9" stroke-width="1.75" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+    <polygon points="801.0,1318.0 796.7,1308.5 805.3,1308.5" fill="#a4a5a9" />
+    <path d="M 980.44 1274.0 L 980.44 1287.0 Q 980.44 1296 989.44 1296.0 L 1060.0 1296.0 Q 1069.0 1296 1069.0 1305.0 L 1069.0 1312.0" stroke="#a4a5a9" stroke-width="1.75" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+    <polygon points="1069.0,1318.0 1064.7,1308.5 1073.3,1308.5" fill="#a4a5a9" />
+    <path d="M 801.0 1382.0 L 801.0 1394.0 Q 801.0 1403 810.0 1403.0 L 884.8 1403.0 Q 893.8 1403 893.8 1412.0 L 893.8 1418.0" stroke="#a4a5a9" stroke-width="1.75" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+    <polygon points="893.8,1424.0 889.5,1414.5 898.0999999999999,1414.5" fill="#a4a5a9" />
+    <path d="M 1069.0 1382.0 L 1069.0 1394.0 Q 1069.0 1403 1060.0 1403.0 L 985.2 1403.0 Q 976.2 1403 976.2 1412.0 L 976.2 1418.0" stroke="#a4a5a9" stroke-width="1.75" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+    <polygon points="976.2,1424.0 971.9000000000001,1414.5 980.5,1414.5" fill="#a4a5a9" />
+    <path d="M 935.0 1488.0 L 935.0 1520.0" stroke="#a4a5a9" stroke-width="1.75" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+    <polygon points="935.0,1526.0 930.7,1516.5 939.3,1516.5" fill="#a4a5a9" />
+    <path d="M 820.0 1558.0 L 31.0 1558.0 Q 22 1558 22.0 1549.0 L 22.0 270.0 Q 22 261 31.0 261.0 L 1256.0 261.0" stroke="#a4a5a9" stroke-width="1.75" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+    <polygon points="1262.0,261.0 1252.5,265.3 1252.5,256.7" fill="#a4a5a9" />
+  </g>
+  <g id="nodes">
+    <g id="operator">
+      <rect x="1317.0" y="21.0" width="158" height="64" rx="17" fill="#f2f2f2" stroke="#dddddd" stroke-width="1.35" />
+      <text x="1396" y="58.85" fill="#232323" font-size="18" font-weight="400" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">Keyboard Input</text>
+    </g>
+    <g id="command">
+      <rect x="1222.0" y="125.0" width="348" height="64" rx="17" fill="#f2f2f2" stroke="#dddddd" stroke-width="1.35" />
+      <text x="1396" y="162.85" fill="#232323" font-size="18" font-weight="400" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">Target speed, yaw rate, jump request</text>
+    </g>
+    <g id="manager">
+      <rect x="1262.0" y="229.0" width="268" height="64" rx="17" fill="#fafafa" stroke="#dddddd" stroke-width="1.35" stroke-dasharray="4 3" />
+      <text x="1396" y="266.85" fill="#232323" font-size="18" font-weight="400" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">PPO Policy Scheduler (180 Hz)</text>
+    </g>
+    <g id="impactGate">
+      <rect x="143.0" y="438.0" width="254" height="64" rx="17" fill="#f2f2f2" stroke="#dddddd" stroke-width="1.35" />
+      <text x="270" y="475.85" fill="#232323" font-size="18" font-weight="400" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">Curb Classifier (3 frames)</text>
+    </g>
+    <g id="balance">
+      <rect x="497.0" y="438.0" width="206" height="64" rx="17" fill="#f2f2f2" stroke="#dddddd" stroke-width="1.35" />
+      <text x="600" y="475.85" fill="#232323" font-size="18" font-weight="400" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">Balance & Drive Policy</text>
+    </g>
+    <g id="jumpInit">
+      <rect x="724.0" y="438.0" width="258" height="64" rx="17" fill="#f2f2f2" stroke="#dddddd" stroke-width="1.35" />
+      <text x="853" y="475.85" fill="#232323" font-size="18" font-weight="400" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">Jump Policy (holds speed cmd)</text>
+    </g>
+    <g id="diffSelect">
+      <rect x="1187.0" y="438.0" width="206" height="64" rx="17" fill="#f2f2f2" stroke="#dddddd" stroke-width="1.35" />
+      <text x="1290" y="475.85" fill="#232323" font-size="18" font-weight="400" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">Diff Policy Selector</text>
+    </g>
+    <g id="rollOver">
+      <rect x="61.0" y="546.0" width="168" height="64" rx="17" fill="#f2f2f2" stroke="#dddddd" stroke-width="1.35" />
+      <text x="145" y="583.85" fill="#232323" font-size="18" font-weight="400" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">Low Curb: Roll Over</text>
+    </g>
+    <g id="climb">
+      <rect x="263.0" y="546.0" width="260" height="64" rx="17" fill="#f2f2f2" stroke="#dddddd" stroke-width="1.35" />
+      <text x="393" y="583.85" fill="#232323" font-size="18" font-weight="400" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">High Curb: Brace → Tuck → Rise</text>
+    </g>
+    <g id="jump">
+      <rect x="727.0" y="546.0" width="252" height="64" rx="17" fill="#f2f2f2" stroke="#dddddd" stroke-width="1.35" />
+      <text x="853" y="583.85" fill="#232323" font-size="18" font-weight="400" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">Crouch → Extend → Land Cushion</text>
+    </g>
+    <g id="defaultDiff">
+      <rect x="1042.0" y="546.0" width="172" height="64" rx="17" fill="#f2f2f2" stroke="#dddddd" stroke-width="1.35" />
+      <text x="1128" y="583.85" fill="#232323" font-size="18" font-weight="400" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">Base Differential Policy</text>
+    </g>
+    <g id="turn">
+      <rect x="1243.0" y="546.0" width="294" height="64" rx="17" fill="#f2f2f2" stroke="#dddddd" stroke-width="1.35" />
+      <text x="1390" y="583.85" fill="#232323" font-size="18" font-weight="400" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">Drive Turn / Pivot / Brake</text>
+    </g>
+    <g id="common">
+      <rect x="486.0" y="677.0" width="228" height="64" rx="17" fill="#f2f2f2" stroke="#dddddd" stroke-width="1.35" />
+      <text x="600" y="714.85" fill="#232323" font-size="18" font-weight="400" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">Common-Mode Actions</text>
+    </g>
+    <g id="differential">
+      <rect x="1176.0" y="677.0" width="228" height="64" rx="17" fill="#f2f2f2" stroke="#dddddd" stroke-width="1.35" />
+      <text x="1290" y="714.85" fill="#232323" font-size="18" font-weight="400" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">Differential Actions</text>
+    </g>
+    <g id="mix">
+      <rect x="773.0" y="794.0" width="324" height="64" rx="17" fill="#f2f2f2" stroke="#dddddd" stroke-width="1.35" />
+      <text x="935" y="831.85" fill="#232323" font-size="18" font-weight="400" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">L/R Action Merge & PPO Target Refinement</text>
+    </g>
+    <g id="legTarget">
+      <rect x="595.0" y="898.0" width="302" height="64" rx="17" fill="#f2f2f2" stroke="#dddddd" stroke-width="1.35" />
+      <text x="746" y="935.85" fill="#232323" font-size="18" font-weight="400" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">L/R Target Hip/Knee Angles (4)</text>
+    </g>
+    <g id="wheelTarget">
+      <rect x="972.0" y="898.0" width="304" height="64" rx="17" fill="#f2f2f2" stroke="#dddddd" stroke-width="1.35" />
+      <text x="1124" y="935.85" fill="#232323" font-size="18" font-weight="400" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">L/R Target Wheel Vel (2)</text>
+    </g>
+    <g id="pd">
+      <rect x="794.0" y="1002.0" width="282" height="64" rx="17" fill="#f2f2f2" stroke="#dddddd" stroke-width="1.35" />
+      <text x="935" y="1039.85" fill="#232323" font-size="18" font-weight="400" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">Joint PD Control (1800 Hz)</text>
+    </g>
+    <g id="motorTorque">
+      <rect x="782.0" y="1106.0" width="306" height="64" rx="17" fill="#f2f2f2" stroke="#dddddd" stroke-width="1.35" />
+      <text x="935" y="1143.85" fill="#232323" font-size="18" font-weight="400" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">6-Axis Motor Torque & Clamp</text>
+    </g>
+    <g id="robot">
+      <rect x="793.0" y="1210.0" width="284" height="64" rx="17" fill="#f2f2f2" stroke="#dddddd" stroke-width="1.35" />
+      <text x="935" y="1247.85" fill="#232323" font-size="18" font-weight="400" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">MuJoCo Robot (1800 Hz)</text>
+    </g>
+    <g id="imu">
+      <rect x="719.0" y="1318.0" width="164" height="64" rx="17" fill="#f2f2f2" stroke="#dddddd" stroke-width="1.35" />
+      <text x="801" y="1355.85" fill="#232323" font-size="18" font-weight="400" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">IMU (10)</text>
+    </g>
+    <g id="motors">
+      <rect x="943.0" y="1318.0" width="252" height="64" rx="17" fill="#f2f2f2" stroke="#dddddd" stroke-width="1.35" />
+      <text x="1069" y="1355.85" fill="#232323" font-size="18" font-weight="400" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">6 Motor Feedbacks (18)</text>
+    </g>
+    <g id="feedback">
+      <rect x="832.0" y="1424.0" width="206" height="64" rx="17" fill="#f2f2f2" stroke="#dddddd" stroke-width="1.35" />
+      <text x="935" y="1461.85" fill="#232323" font-size="18" font-weight="400" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">28 Sensor Feedbacks</text>
+    </g>
+    <g id="history">
+      <rect x="820.0" y="1526.0" width="230" height="64" rx="17" fill="#f2f2f2" stroke="#dddddd" stroke-width="1.35" />
+      <text x="935" y="1563.85" fill="#232323" font-size="18" font-weight="400" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">Obs Encoder & History Buffer</text>
+    </g>
+    <g id="innerLabel">
+      <rect x="1308.0" y="1167.5" width="188" height="33" rx="16.5" fill="#fafafa" stroke="#d6d6d6" stroke-width="1.35" />
+      <text x="1402" y="1189.15" fill="#232323" font-size="16" font-weight="400" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">Motor Pos & Vel</text>
+    </g>
+    <g id="impactLabel">
+      <rect x="201.5" y="384.5" width="137" height="33" rx="16.5" fill="#fafafa" stroke="#d6d6d6" stroke-width="1.35" />
+      <text x="270" y="406.15" fill="#232323" font-size="16" font-weight="400" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">Impact Detected</text>
+    </g>
+    <g id="driveLabel">
+      <rect x="545.0" y="384.5" width="110" height="33" rx="16.5" fill="#fafafa" stroke="#d6d6d6" stroke-width="1.35" />
+      <text x="600" y="406.15" fill="#232323" font-size="16" font-weight="400" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">Normal Drive</text>
+    </g>
+    <g id="jumpLabel">
+      <rect x="776.0" y="384.5" width="154" height="33" rx="16.5" fill="#fafafa" stroke="#d6d6d6" stroke-width="1.35" />
+      <text x="853" y="406.15" fill="#232323" font-size="16" font-weight="400" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">Jump Check OK</text>
+    </g>
+    <g id="diffLabel">
+      <rect x="1217.0" y="384.5" width="146" height="33" rx="16.5" fill="#fafafa" stroke="#d6d6d6" stroke-width="1.35" />
+      <text x="1290" y="406.15" fill="#232323" font-size="16" font-weight="400" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">Parallel Diff Control</text>
+    </g>
+  </g>
+</svg>

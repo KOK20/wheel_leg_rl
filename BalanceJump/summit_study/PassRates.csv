@@ -1,0 +1,6 @@
+﻿Metric,Legacy LQR,Previous RL,Current RL
+Overall Pass Rate,52.29%,80.00%,81.54%
+Angled Curb,50.47%,85.78%,87.97%
+35–60 mm Angled Curb,34.26%,79.28%,83.27%
+Single-Wheel Recovery,27.03%,95.16%,95.31%
+Jump Success Rate,74.06%,90.63%,90.63%

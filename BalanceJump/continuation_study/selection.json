@@ -1,0 +1,105 @@
+{
+  "impact": {
+    "v1": {
+      "passed": 241,
+      "falls": 33,
+      "n": 480,
+      "rms_deg": 5.5826,
+      "score": 137.90673
+    },
+    "o.hook100.hook100.-.-": {
+      "passed": 280,
+      "falls": 10,
+      "n": 480,
+      "rms_deg": 4.1489,
+      "score": 225.1708
+    },
+    "split200.hook200.hook100.-.-": {
+      "passed": 276,
+      "falls": 12,
+      "n": 480,
+      "rms_deg": 4.2845,
+      "score": 216.86853
+    },
+    "split500.brace500.hook500.-.-": {
+      "passed": 255,
+      "falls": 22,
+      "n": 480,
+      "rms_deg": 4.9452,
+      "score": 174.52571
+    },
+    "o.hook500.hook500.-.-": {
+      "passed": 267,
+      "falls": 21,
+      "n": 480,
+      "rms_deg": 4.515,
+      "score": 192.1561
+    },
+    "o.hook450.hook100.-.-": {
+      "passed": 266,
+      "falls": 11,
+      "n": 480,
+      "rms_deg": 4.4399,
+      "score": 206.87698
+    }
+  },
+  "landing": {
+    "v1": {
+      "passed": 104,
+      "falls": 3,
+      "n": 120,
+      "rms_deg": 3.3847,
+      "score": 91.37675
+    },
+    "o.hook100.hook100.-.touchdown150": {
+      "passed": 107,
+      "falls": 4,
+      "n": 120,
+      "rms_deg": 2.8282,
+      "score": 94.2122
+    },
+    "o.hook100.hook100.-.touchdown250": {
+      "passed": 105,
+      "falls": 5,
+      "n": 120,
+      "rms_deg": 3.1369,
+      "score": 89.97142
+    },
+    "o.hook100.hook100.-.touchdown300": {
+      "passed": 108,
+      "falls": 6,
+      "n": 120,
+      "rms_deg": 3.1008,
+      "score": 91.55804
+    },
+    "o.hook100.hook100.-.touchdown350": {
+      "passed": 103,
+      "falls": 6,
+      "n": 120,
+      "rms_deg": 3.6579,
+      "score": 85.22114
+    },
+    "o.hook100.hook100.-.touchdown400": {
+      "passed": 100,
+      "falls": 6,
+      "n": 120,
+      "rms_deg": 3.8606,
+      "score": 81.73447
+    },
+    "o.hook100.hook100.-.touchdown450": {
+      "passed": 102,
+      "falls": 5,
+      "n": 120,
+      "rms_deg": 3.4106,
+      "score": 86.31457
+    },
+    "o.hook100.hook100.-.touchdown500": {
+      "passed": 101,
+      "falls": 5,
+      "n": 120,
+      "rms_deg": 3.6547,
+      "score": 84.72867
+    }
+  },
+  "selected": "o.hook100.hook100.-.touchdown150"
+}

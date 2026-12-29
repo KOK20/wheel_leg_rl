@@ -1,0 +1,7 @@
+mujoco==4.1.0
+numpy==2.5.5
+glfw==2.11.1
+Pillow==13.0.0
+PyOpenGL==4.0.0
+scipy==1.18.1
+imageio-ffmpeg==0.8.2
